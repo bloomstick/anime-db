@@ -1,59 +1,407 @@
 [
   {
     "episode": 1,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1793623195,
-    "durationSec": 1460
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791742806,
+    "durationSec": 1460,
+    "openingTime": 118,
+    "openingLength": 64,
+    "endingTime": 1440,
+    "endingLength": 14
   },
   {
     "episode": 2,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1793623195,
-    "durationSec": 1460
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792329516,
+    "durationSec": 1532,
+    "openingTime": 75,
+    "openingLength": 89,
+    "endingTime": 1358,
+    "endingLength": 89
   },
   {
     "episode": 3,
-    "dub": "Озвучка AniLibria",
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1792932707,
+    "durationSec": 1460,
+    "openingTime": 55,
+    "openingLength": 69,
+    "endingTime": 1418,
+    "endingLength": 29
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793534510,
+    "durationSec": 1460,
+    "openingTime": 258,
+    "openingLength": 89,
+    "endingTime": 1402,
+    "endingLength": 34
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794144570,
+    "durationSec": 1460,
+    "openingTime": 167,
+    "openingLength": 89,
+    "endingTime": 1391,
+    "endingLength": 39
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794753526,
+    "durationSec": 1447,
+    "openingTime": 183,
+    "openingLength": 54,
+    "endingTime": 1347,
+    "endingLength": 89
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795352960,
+    "durationSec": 1460,
+    "openingTime": 67,
+    "openingLength": 69,
+    "endingTime": 1384,
+    "endingLength": 59
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1795953543,
+    "durationSec": 1445,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1361,
+    "endingLength": 89
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка AniStar",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1793623195,
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1791716629,
+    "durationSec": 1493,
+    "openingTime": 119,
+    "openingLength": 89,
+    "endingTime": 1386,
+    "endingLength": 19
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1792932891,
+    "durationSec": 1482
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791742806,
+    "durationSec": 1461,
+    "openingTime": 19,
+    "openingLength": 154,
+    "endingTime": 1355,
+    "endingLength": 89
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792329516,
+    "durationSec": 1461,
+    "openingTime": 74,
+    "openingLength": 64,
+    "endingTime": 1356,
+    "endingLength": 24
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1792932707,
+    "durationSec": 1461,
+    "openingTime": 54,
+    "openingLength": 59,
+    "endingTime": 1398,
+    "endingLength": 54
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793540932,
+    "durationSec": 1461,
+    "openingTime": 257,
+    "openingLength": 69,
+    "endingTime": 1405,
+    "endingLength": 39
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794141800,
+    "durationSec": 1461,
+    "openingTime": 168,
+    "openingLength": 54,
+    "endingTime": 1355,
+    "endingLength": 89
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794748929,
+    "durationSec": 1461,
+    "openingTime": 189,
+    "openingLength": 89,
+    "endingTime": 1435,
+    "endingLength": 14
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795352960,
+    "durationSec": 1461,
+    "openingTime": 67,
+    "openingLength": 59,
+    "endingTime": 1402,
+    "endingLength": 39
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1795957215,
+    "durationSec": 1446
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1791763831,
+    "durationSec": 1461
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1792336428,
+    "durationSec": 1461
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1792933889,
     "durationSec": 1461
   },
   {
     "episode": 4,
-    "dub": "Озвучка AniLibria",
+    "dub": "Озвучка AnimeVost",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1793980610,
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1793531668,
+    "durationSec": 1461
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1794136580,
+    "durationSec": 1461
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1794742399,
+    "durationSec": 1461
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1795344509,
+    "durationSec": 1461
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1795952142,
+    "durationSec": 1446
+  },
+  {
+    "episode": 1,
+    "dub": "Субтитры FSG Sanae",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791742806,
+    "durationSec": 1460,
+    "openingTime": 117,
+    "openingLength": 89,
+    "endingTime": 1355,
+    "endingLength": 89
+  },
+  {
+    "episode": 2,
+    "dub": "Субтитры FSG Sanae",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792610363,
+    "durationSec": 1460
+  },
+  {
+    "episode": 3,
+    "dub": "Субтитры FSG Sanae",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793429854,
+    "durationSec": 1460
+  },
+  {
+    "episode": 4,
+    "dub": "Субтитры FSG Sanae",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1794074835,
     "durationSec": 1460
   },
   {
     "episode": 5,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1795098214,
-    "durationSec": 1460
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1795702376,
+    "dub": "Субтитры FSG Sanae",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794235375,
     "durationSec": 1460
   },
   {
     "episode": 6,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1795703378,
+    "dub": "Субтитры FSG Sanae",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794855770,
     "durationSec": 1460
+  },
+  {
+    "episode": 7,
+    "dub": "Субтитры FSG Sanae",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795859063,
+    "durationSec": 1460
+  },
+  {
+    "episode": 8,
+    "dub": "Субтитры FSG Sanae",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796020509,
+    "durationSec": 1445
+  },
+  {
+    "episode": 1,
+    "dub": "Субтитры Sanae",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=1&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
+    "date": 1791763831,
+    "durationSec": 1460
+  },
+  {
+    "episode": 2,
+    "dub": "Субтитры Sanae",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=2&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
+    "date": 1792947891,
+    "durationSec": 0
+  },
+  {
+    "episode": 3,
+    "dub": "Субтитры Sanae",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=3&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
+    "date": 1793429276,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Субтитры Sanae",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=4&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
+    "date": 1794075996,
+    "durationSec": 1460
+  },
+  {
+    "episode": 5,
+    "dub": "Субтитры Sanae",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=5&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
+    "date": 1794233620,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Субтитры Sanae",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=6&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
+    "date": 1794854628,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Субтитры Sanae",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=7&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
+    "date": 1795860690,
+    "durationSec": 1460
+  },
+  {
+    "episode": 8,
+    "dub": "Субтитры Sanae",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=8&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
+    "date": 1796011078,
+    "durationSec": 0
   },
   {
     "episode": 1,
@@ -141,163 +489,59 @@
   },
   {
     "episode": 1,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791742806,
-    "durationSec": 1460,
-    "openingTime": 118,
-    "openingLength": 64,
-    "endingTime": 1440,
-    "endingLength": 14
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1793623195,
+    "durationSec": 1460
   },
   {
     "episode": 2,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792329516,
-    "durationSec": 1532,
-    "openingTime": 75,
-    "openingLength": 89,
-    "endingTime": 1358,
-    "endingLength": 89
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1793623195,
+    "durationSec": 1460
   },
   {
     "episode": 3,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1792932707,
-    "durationSec": 1460,
-    "openingTime": 55,
-    "openingLength": 69,
-    "endingTime": 1418,
-    "endingLength": 29
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1793623195,
+    "durationSec": 1461
   },
   {
     "episode": 4,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793534510,
-    "durationSec": 1460,
-    "openingTime": 258,
-    "openingLength": 89,
-    "endingTime": 1402,
-    "endingLength": 34
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1793980610,
+    "durationSec": 1460
   },
   {
     "episode": 5,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794144570,
-    "durationSec": 1460,
-    "openingTime": 167,
-    "openingLength": 89,
-    "endingTime": 1391,
-    "endingLength": 39
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794753526,
-    "durationSec": 1447,
-    "openingTime": 183,
-    "openingLength": 54,
-    "endingTime": 1347,
-    "endingLength": 89
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1795098214,
+    "durationSec": 1460
   },
   {
     "episode": 7,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123621/5b4f71ad0be386522548271fe72bc11a/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795352960,
-    "durationSec": 1460,
-    "openingTime": 67,
-    "openingLength": 69,
-    "endingTime": 1384,
-    "endingLength": 59
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniStar",
+    "dub": "Озвучка AniLibria",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
-    "date": 1791716629,
-    "durationSec": 1493,
-    "openingTime": 119,
-    "openingLength": 89,
-    "endingTime": 1386,
-    "endingLength": 19
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
-    "date": 1792932891,
-    "durationSec": 1482
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Dream Cast",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
-    "date": 1792459228,
-    "durationSec": 1467
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Dream Cast",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
-    "date": 1793131014,
-    "durationSec": 1467
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Dream Cast",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
-    "date": 1793526598,
-    "durationSec": 1467
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Dream Cast",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
-    "date": 1793727855,
-    "durationSec": 1467
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Dream Cast",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
-    "date": 1794332324,
-    "durationSec": 1467
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1795702376,
+    "durationSec": 1460
   },
   {
     "episode": 6,
-    "dub": "Озвучка Dream Cast",
+    "dub": "Озвучка AniLibria",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
-    "date": 1794878536,
-    "durationSec": 1467
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Dream Cast",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
-    "date": 1795472406,
-    "durationSec": 1467
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=64503&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1795703378,
+    "durationSec": 1460
   },
   {
     "episode": 1,
@@ -377,147 +621,67 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123707/9c0277f06c71c3a24f994bd7f6918002/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1795486848,
+    "durationSec": 1467,
+    "openingTime": 71,
+    "openingLength": 89,
+    "endingTime": 1361,
+    "endingLength": 89
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Dream Cast",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
+    "date": 1792459228,
+    "durationSec": 1467
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Dream Cast",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
+    "date": 1793131014,
     "durationSec": 1467
   },
   {
     "episode": 1,
-    "dub": "Озвучка AnimeVost",
+    "dub": "Озвучка Dream Cast",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
-    "date": 1791763831,
-    "durationSec": 1461
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AnimeVost",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
-    "date": 1792336428,
-    "durationSec": 1461
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AnimeVost",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
-    "date": 1792933889,
-    "durationSec": 1461
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
+    "date": 1793526598,
+    "durationSec": 1467
   },
   {
     "episode": 4,
-    "dub": "Озвучка AnimeVost",
+    "dub": "Озвучка Dream Cast",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
-    "date": 1793531668,
-    "durationSec": 1461
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
+    "date": 1793727855,
+    "durationSec": 1467
   },
   {
     "episode": 5,
-    "dub": "Озвучка AnimeVost",
+    "dub": "Озвучка Dream Cast",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
-    "date": 1794136580,
-    "durationSec": 1461
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
+    "date": 1794332324,
+    "durationSec": 1467
   },
   {
     "episode": 6,
-    "dub": "Озвучка AnimeVost",
+    "dub": "Озвучка Dream Cast",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
-    "date": 1794742399,
-    "durationSec": 1461
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
+    "date": 1794878536,
+    "durationSec": 1467
   },
   {
     "episode": 7,
-    "dub": "Озвучка AnimeVost",
+    "dub": "Озвучка Dream Cast",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64503&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
-    "date": 1795344509,
-    "durationSec": 1461
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AnimeVost",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791742806,
-    "durationSec": 1461,
-    "openingTime": 19,
-    "openingLength": 154,
-    "endingTime": 1355,
-    "endingLength": 89
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AnimeVost",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792329516,
-    "durationSec": 1461,
-    "openingTime": 74,
-    "openingLength": 64,
-    "endingTime": 1356,
-    "endingLength": 24
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AnimeVost",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1792932707,
-    "durationSec": 1461,
-    "openingTime": 54,
-    "openingLength": 59,
-    "endingTime": 1398,
-    "endingLength": 54
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка AnimeVost",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793540932,
-    "durationSec": 1461,
-    "openingTime": 257,
-    "openingLength": 69,
-    "endingTime": 1405,
-    "endingLength": 39
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка AnimeVost",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794141800,
-    "durationSec": 1461,
-    "openingTime": 168,
-    "openingLength": 54,
-    "endingTime": 1355,
-    "endingLength": 89
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка AnimeVost",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794748929,
-    "durationSec": 1461,
-    "openingTime": 189,
-    "openingLength": 89,
-    "endingTime": 1435,
-    "endingLength": 14
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка AnimeVost",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123617/f0588d4e381c76d356c9dc843a7c147c/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795352960,
-    "durationSec": 1461,
-    "openingTime": 67,
-    "openingLength": 59,
-    "endingTime": 1402,
-    "endingLength": 39
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=64503&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
+    "date": 1795472406,
+    "durationSec": 1467
   },
   {
     "episode": 1,
@@ -585,6 +749,118 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123678/406fac38e09f60da75b425fea85a0264/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1795424480,
+    "durationSec": 1460
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1792342392,
+    "durationSec": 1461
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792860182,
+    "durationSec": 1460
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793526254,
+    "durationSec": 1460
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793986062,
+    "durationSec": 1460
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1795018968,
+    "durationSec": 1460
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1795204690,
+    "durationSec": 1460
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795953543,
+    "durationSec": 1460
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
+    "date": 1792876203,
+    "durationSec": 1460
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
+    "date": 1792933889,
+    "durationSec": 1461
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
+    "date": 1793526598,
+    "durationSec": 1460
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
+    "date": 1793989587,
+    "durationSec": 1460
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
+    "date": 1795023278,
+    "durationSec": 1460
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
+    "date": 1795206014,
+    "durationSec": 1460
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка ТО Дубляжная",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
+    "date": 1795951151,
     "durationSec": 1460
   },
   {
@@ -690,202 +966,6 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9A%D0%BE%D0%BC%D0%BD%D0%B0%D1%82%D0%B0+%D0%94%D0%B8%D0%B4%D0%B8&anime_id=64503&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9A%D0%BE%D0%BC%D0%BD%D0%B0%D1%82%D0%B0+%D0%94%D0%B8%D0%B4%D0%B8",
     "date": 1795445419,
     "durationSec": 1460
-  },
-  {
-    "episode": 1,
-    "dub": "Субтитры FSG Sanae",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791742806,
-    "durationSec": 1460,
-    "openingTime": 117,
-    "openingLength": 89,
-    "endingTime": 1355,
-    "endingLength": 89
-  },
-  {
-    "episode": 2,
-    "dub": "Субтитры FSG Sanae",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792610363,
-    "durationSec": 1460
-  },
-  {
-    "episode": 3,
-    "dub": "Субтитры FSG Sanae",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793429854,
-    "durationSec": 1460
-  },
-  {
-    "episode": 4,
-    "dub": "Субтитры FSG Sanae",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1794074835,
-    "durationSec": 1460
-  },
-  {
-    "episode": 5,
-    "dub": "Субтитры FSG Sanae",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794235375,
-    "durationSec": 1460
-  },
-  {
-    "episode": 6,
-    "dub": "Субтитры FSG Sanae",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123620/a7931cf03ec1c453f791a29f4426884d/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794855770,
-    "durationSec": 1460
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
-    "date": 1792876203,
-    "durationSec": 1460
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
-    "date": 1792933889,
-    "durationSec": 1461
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
-    "date": 1793526598,
-    "durationSec": 1460
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
-    "date": 1793989587,
-    "durationSec": 1460
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
-    "date": 1795023278,
-    "durationSec": 1460
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F&anime_id=64503&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%A2%D0%9E+%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6%D0%BD%D0%B0%D1%8F",
-    "date": 1795206014,
-    "durationSec": 1460
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1792342392,
-    "durationSec": 1461
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792860182,
-    "durationSec": 1460
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793526254,
-    "durationSec": 1460
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793986062,
-    "durationSec": 1460
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1795018968,
-    "durationSec": 1460
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка ТО Дубляжная",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123896/85798285854a76d30dc817c8cff63ad3/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1795204690,
-    "durationSec": 1460
-  },
-  {
-    "episode": 1,
-    "dub": "Субтитры Sanae",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=1&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
-    "date": 1791763831,
-    "durationSec": 1460
-  },
-  {
-    "episode": 2,
-    "dub": "Субтитры Sanae",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=2&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
-    "date": 1792947891,
-    "durationSec": 0
-  },
-  {
-    "episode": 3,
-    "dub": "Субтитры Sanae",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=3&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
-    "date": 1793429276,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Субтитры Sanae",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=4&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
-    "date": 1794075996,
-    "durationSec": 1460
-  },
-  {
-    "episode": 5,
-    "dub": "Субтитры Sanae",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=5&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
-    "date": 1794233620,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Субтитры Sanae",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Sanae&anime_id=64503&episode=6&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+Sanae",
-    "date": 1794854628,
-    "durationSec": 0
   },
   {
     "episode": 1,

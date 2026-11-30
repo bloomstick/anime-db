@@ -1,80 +1,5 @@
 [
   {
-    "id": 22740,
-    "slugUrl": "dream:22740",
-    "name": "Хранители врат OVA",
-    "rusName": "Хранители врат OVA",
-    "engName": "Gatekeepers 21",
-    "coverUrl": "",
-    "coverFallbackUrl": "",
-    "status": "released",
-    "sourceTag": "dream",
-    "rating": 5.58333333333334,
-    "votes": 12,
-    "typeLabel": "ova",
-    "year": "2002",
-    "seasonIndex": 2,
-    "ageRating": "PG-13",
-    "description": "",
-    "genres": [
-      "Экшен",
-      "Драма",
-      "Фантастика",
-      "Меха"
-    ],
-    "genreIds": [
-      1,
-      8,
-      24,
-      18
-    ],
-    "tags": [],
-    "tagIds": [],
-    "anotherName": "Gatekeepers 21",
-    "ruNames": [
-      "Хранители врат OVA",
-      "Хранители врат 21"
-    ],
-    "enNames": [
-      "Gatekeepers 21",
-      "gk21",
-      "Хранители врат 21",
-      "ゲートキーパーズ21",
-      "捍衛者21",
-      "게이트 키퍼즈 21"
-    ],
-    "shikimoriId": 128,
-    "malId": 128,
-    "isAgeRestricted": false,
-    "isLicensed": false,
-    "blockedIn": [],
-    "licenseNameRu": "",
-    "licensors": [],
-    "producers": [
-      "geneon entertainment usa",
-      "gk21 project",
-      "gonzo"
-    ],
-    "updatedAtSec": 1674827035,
-    "lastAirDateSec": 1042027200,
-    "bannerUrl": "",
-    "studio": "Gonzo",
-    "director": "Ямагути Хироси",
-    "sourceWork": "Игра",
-    "releaseDate": "2002-01-01",
-    "episodeDates": [
-      1674827035,
-      1674827035,
-      1674827035,
-      1674827035,
-      1674827035,
-      1674827035
-    ],
-    "totalEpisodes": 6,
-    "airedEpisodes": 6,
-    "yummyAlias": "hraniteli-vrat-ova"
-  },
-  {
     "id": 22741,
     "slugUrl": "dream:22741",
     "name": "Саюки",
@@ -34325,8 +34250,6 @@
       "inonaka music"
     ],
     "officialLinks": {
-      "ivi": "https://www.ivi.ru/watch/chyornyij-klever",
-      "amediateka": "https://www.amediateka.ru/watch/series_63564_chernyj-klever",
       "wink": "https://wink.ru/series/chernyy-klever-year-2017"
     },
     "updatedAtSec": 1678664649,
@@ -36417,8 +36340,6 @@
     "licensors": [],
     "producers": [],
     "officialLinks": {
-      "ivi": "https://www.ivi.ru/watch/voshozhdenie-v-teni",
-      "amediateka": "https://www.amediateka.ru/watch/series_36379_kardinal-tenej",
       "wink": "https://wink.ru/series/kardinal-teney-year-2022"
     },
     "updatedAtSec": 1677777808,
@@ -36788,8 +36709,6 @@
     "licensors": [],
     "producers": [],
     "officialLinks": {
-      "ivi": "https://www.ivi.ru/watch/voshozhdenie-v-teni",
-      "amediateka": "https://www.amediateka.ru/watch/series_36379_kardinal-tenej",
       "wink": "https://wink.ru/series/kardinal-teney-year-2022"
     },
     "updatedAtSec": 1708157097,
@@ -37399,8 +37318,6 @@
     "licensors": [],
     "producers": [],
     "officialLinks": {
-      "ivi": "https://www.ivi.ru/watch/voshozhdenie-v-teni",
-      "amediateka": "https://www.amediateka.ru/watch/series_36379_kardinal-tenej",
       "wink": "https://wink.ru/series/kardinal-teney-year-2022"
     },
     "updatedAtSec": 1674826864,
@@ -38171,8 +38088,6 @@
     "licensors": [],
     "producers": [],
     "officialLinks": {
-      "ivi": "https://www.ivi.ru/watch/voshozhdenie-v-teni",
-      "amediateka": "https://www.amediateka.ru/watch/series_36379_kardinal-tenej",
       "wink": "https://wink.ru/series/kardinal-teney-year-2022"
     },
     "updatedAtSec": 1674826864,
@@ -41310,8 +41225,7 @@
     ],
     "producers": [],
     "officialLinks": {
-      "deep": "https://deep-ent.ru/anime/tensei-shitara-slime-datta-ken",
-      "ivi": "https://www.ivi.ru/watch/o-moyom-pererozhdenii-v-sliz-alyie-uzyi"
+      "deep": "https://deep-ent.ru/anime/tensei-shitara-slime-datta-ken"
     },
     "updatedAtSec": 1677182772,
     "lastAirDateSec": 1553601600,
@@ -42080,5 +41994,85 @@
     "totalEpisodes": 2,
     "airedEpisodes": 13,
     "yummyAlias": "arifureta-sil-nejshij-remeslennik-v-mire-dopolnitel-nye-epizody"
+  },
+  {
+    "id": 23795,
+    "slugUrl": "dream:23795",
+    "name": "Тэнти — лишний! Рё-о-ки 5",
+    "rusName": "Тэнти — лишний! Рё-о-ки 5",
+    "engName": "Tenchi Muyo! Ryo-Ohki 5th Season",
+    "coverUrl": "",
+    "coverFallbackUrl": "",
+    "status": "released",
+    "sourceTag": "dream",
+    "rating": 7.124999999525,
+    "votes": 80,
+    "typeLabel": "ova",
+    "year": "2020",
+    "seasonIndex": 1,
+    "ageRating": "PG-13",
+    "description": "Обычный парень Тэнти снимает печать с космической пиратки — и следом в его дом сваливаются принцесса, гениальная учёная, полицейская и другие гостьи со звёзд. Каждая хочет его внимания, а империи — его крови. Классический гарем, с которого начался жанр.",
+    "genres": [
+      "Экшен",
+      "Комедия",
+      "Фантастика",
+      "Гарем",
+      "Космос"
+    ],
+    "genreIds": [
+      1,
+      4,
+      24,
+      35,
+      29
+    ],
+    "tags": [],
+    "tagIds": [],
+    "anotherName": "Tenchi Muyo! Ryo-Ohki 5th Season / Tenchi Muyou! Ryououki Dai Go-ki",
+    "ruNames": [
+      "Тэнти — лишний! Рё-о-ки 5",
+      "Тэнти — лишний! Рёоки 5"
+    ],
+    "enNames": [
+      "Tenchi Muyo! Ryo-Ohki 5th Season",
+      "Tenchi Muyou! Ryououki Dai Go-ki",
+      "Tenchi Muyo! Ryo-Ohki (Saison 5)",
+      "Tenchi Muyo! Ryo-Ohki 5",
+      "Tenchi Muyo! Ryo-Ohki 5th Season, Tenchi Muyou! Ryououki Dai Go-ki",
+      "Tenchi Muyo! Ryo-Ohki Saison 5",
+      "Tenchi Muyo! Ryo-Ohki Season 5",
+      "Tenchi Muyo! Ryo-Ohki Staffel 5",
+      "Tenchi Muyo! Ryo-Ohki: Temporada 5",
+      "Tenchi Muyou! Ryo-Ohki Temporada 5",
+      "Tenchi Muyou! Ryououki Dai 5-ki",
+      "Tenchi Muyou! Ryououki Season 5"
+    ],
+    "shikimoriId": 40097,
+    "malId": 40097,
+    "isAgeRestricted": false,
+    "isLicensed": false,
+    "blockedIn": [],
+    "licenseNameRu": "Тэнти — лишний! Рёоки 5",
+    "licensors": [
+      "Crunchyroll"
+    ],
+    "producers": [
+      "a line",
+      "a-line",
+      "aic rights",
+      "happinet",
+      "pony canyon enterprises"
+    ],
+    "updatedAtSec": 0,
+    "lastAirDateSec": 1622203200,
+    "bannerUrl": "",
+    "studio": "AIC",
+    "director": "Кадзисима Масаки",
+    "sourceWork": "Оригинальная идея",
+    "releaseDate": "2020-01-01",
+    "episodeDates": [],
+    "totalEpisodes": 6,
+    "airedEpisodes": 6,
+    "yummyAlias": "boevoj-kontinent-5"
   }
 ]
