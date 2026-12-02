@@ -103,7 +103,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123827/266dc9f1cdbe565dc25a69148a9c9a84/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1794497688,
-    "durationSec": 1186
+    "durationSec": 1186,
+    "openingTime": 0,
+    "openingLength": 39,
+    "endingTime": 1027,
+    "endingLength": 139
   },
   {
     "episode": 11,

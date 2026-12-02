@@ -74722,7 +74722,11 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9b17a12a903c39ebcfbcc103aca350&translation=1&season=1&episode=292&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1747428045,
     "durationSec": 1430,
-    "translationId": 1
+    "translationId": 1,
+    "openingTime": 0,
+    "openingLength": 154,
+    "endingTime": 1392,
+    "endingLength": 34
   },
   {
     "episode": 293,
@@ -94802,7 +94806,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9b17a12a903c39ebcfbcc103aca350&translation=340&season=1&episode=31&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1794832157,
-    "durationSec": 0,
+    "durationSec": 1500,
     "translationId": 340
   },
   {
@@ -94962,7 +94966,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=21&episode=24&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
     "date": 1793626152,
-    "durationSec": 0
+    "durationSec": 1500
   },
   {
     "episode": 25,
@@ -95042,7 +95046,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=21&episode=31&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
     "date": 1795097159,
-    "durationSec": 0
+    "durationSec": 1500
   },
   {
     "episode": 33,
@@ -95050,7 +95054,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=21&episode=33&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
     "date": 1795097159,
-    "durationSec": 0
+    "durationSec": 1500
   },
   {
     "episode": 34,
@@ -95082,7 +95086,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=21&episode=37&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
     "date": 1795350536,
-    "durationSec": 0
+    "durationSec": 1500
   },
   {
     "episode": 38,
@@ -95090,6 +95094,38 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=21&episode=38&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
     "date": 1795351538,
+    "durationSec": 0
+  },
+  {
+    "episode": 41,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=21&episode=41&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1796124868,
+    "durationSec": 0
+  },
+  {
+    "episode": 39,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=21&episode=39&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1796125873,
+    "durationSec": 0
+  },
+  {
+    "episode": 40,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=21&episode=40&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1796125873,
+    "durationSec": 0
+  },
+  {
+    "episode": 42,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=21&episode=42&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1796125873,
     "durationSec": 0
   },
   {
