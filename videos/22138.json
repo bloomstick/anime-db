@@ -108,6 +108,14 @@
     "endingLength": 14
   },
   {
+    "episode": 10,
+    "dub": "Озвучка FumoDub",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/122925/141598c308c95d166c51d1a849cf850e/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1796307569,
+    "durationSec": 1425
+  },
+  {
     "episode": 1,
     "dub": "Озвучка FumoDub",
     "player": "Плеер Alloha",
@@ -243,6 +251,14 @@
     "endingLength": 89
   },
   {
+    "episode": 10,
+    "dub": "Озвучка AniMaunt",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123453/692a5ff95995146ad9d86943577f0e12/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1796313997,
+    "durationSec": 1425
+  },
+  {
     "episode": 1,
     "dub": "Субтитры Crunchyroll",
     "player": "Плеер Kodik",
@@ -345,6 +361,14 @@
     "openingLength": 89,
     "endingTime": 1303,
     "endingLength": 109
+  },
+  {
+    "episode": 10,
+    "dub": "Субтитры Crunchyroll",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123046/0cfd7326173886cbae36e6f60c041ce0/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1796304817,
+    "durationSec": 1425
   },
   {
     "episode": 1,
@@ -506,7 +530,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123063/8cdfce2200ec98d08d2ec0396bf0e706/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1795012548,
-    "durationSec": 1425
+    "durationSec": 1425,
+    "openingTime": 71,
+    "openingLength": 89,
+    "endingTime": 1389,
+    "endingLength": 19
   },
   {
     "episode": 1,
@@ -637,20 +665,20 @@
   {
     "episode": 1,
     "dub": "Озвучка OnWave",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=OnWave&anime_id=63337&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+OnWave",
-    "date": 1790550851,
-    "durationSec": 1405
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка OnWave",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/122936/507a894ae91cf9ca1d34eb4d37b9170d/720p?translations=false&only_episode=true&only_season=true&episode=1",
     "date": 1790564813,
     "durationSec": 1405,
     "endingTime": 1411,
     "endingLength": 14
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка OnWave",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=OnWave&anime_id=63337&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+OnWave",
+    "date": 1790550851,
+    "durationSec": 1405
   },
   {
     "episode": 1,
