@@ -4869,7 +4869,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/70705/84ff6a6230ddd514ff448580c5edb908/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1674774663,
-    "durationSec": 309
+    "durationSec": 309,
+    "endingTime": 289,
+    "endingLength": 19
   },
   {
     "episode": 13,
@@ -10014,6 +10016,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=48956&episode=598&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
     "date": 1796019925,
     "durationSec": 328
+  },
+  {
+    "episode": 599,
+    "dub": "Озвучка AniMy / RuChiMe",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=48956&episode=599&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
+    "date": 1796416231,
+    "durationSec": 0
   },
   {
     "episode": 1,

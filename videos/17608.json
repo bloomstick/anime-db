@@ -2607,7 +2607,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/92007/ee316100598e4e7a4479d92102a70864/720p?translations=false&only_episode=true&only_season=true&episode=2",
     "date": 1687767869,
-    "durationSec": 1306
+    "durationSec": 1306,
+    "openingTime": 0,
+    "openingLength": 124,
+    "endingTime": 1163,
+    "endingLength": 124
   },
   {
     "episode": 3,
