@@ -255,7 +255,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/120976/1be159068cb6cbf63a224f8f067b84a2/720p?translations=false&only_episode=true&only_season=true&episode=22",
     "date": 1796418564,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "openingTime": 51,
+    "openingLength": 89,
+    "endingTime": 1334,
+    "endingLength": 89
   },
   {
     "episode": 1,
@@ -809,7 +813,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/120969/6ff8f774e2952501715dfab268c51616/720p?translations=false&only_episode=true&only_season=true&episode=22",
     "date": 1796405722,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "endingTime": 1333,
+    "endingLength": 59
   },
   {
     "episode": 1,
@@ -1161,7 +1167,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=SubVost&anime_id=63061&episode=22&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+SubVost",
     "date": 1796409309,
-    "durationSec": 0
+    "durationSec": 1430
   },
   {
     "episode": 1,
@@ -2371,7 +2377,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/121798/13f899a804cf6381aef617ccce4f5361/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1788273922,
-    "durationSec": 1436
+    "durationSec": 1436,
+    "openingTime": 63,
+    "openingLength": 64,
+    "endingTime": 1389,
+    "endingLength": 29
   },
   {
     "episode": 10,

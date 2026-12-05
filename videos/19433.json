@@ -777,7 +777,11 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=cb51e17861b0b5cd2e854482a2d529&translation=215&season=1&episode=6&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1794997903,
     "durationSec": 1427,
-    "translationId": 215
+    "translationId": 215,
+    "openingTime": 180,
+    "openingLength": 89,
+    "endingTime": 1333,
+    "endingLength": 89
   },
   {
     "episode": 7,
@@ -1686,7 +1690,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123227/147fbb081b49d7e175b956aa0ad8aaca/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1795367618,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 130,
+    "openingLength": 89,
+    "endingTime": 1322,
+    "endingLength": 89
   },
   {
     "episode": 10,

@@ -113,7 +113,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123118/fc236b15b588ac2d13a681d43c749db0/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1796411222,
-    "durationSec": 1392
+    "durationSec": 1392,
+    "openingTime": 70,
+    "openingLength": 69,
+    "endingTime": 1372,
+    "endingLength": 19
   },
   {
     "episode": 1,
@@ -229,7 +233,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123092/07b12cdaa9cbddee00bd4fe175a7875e/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1796405722,
-    "durationSec": 1334
+    "durationSec": 1334,
+    "openingTime": 69,
+    "openingLength": 89,
+    "endingTime": 1314,
+    "endingLength": 19
   },
   {
     "episode": 1,
