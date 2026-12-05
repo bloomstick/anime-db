@@ -32795,7 +32795,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/52814/c6a035d4937d4fbed15d4a52edb38c93/720p?translations=false&only_episode=true&only_season=true&episode=407",
     "date": 1691932538,
-    "durationSec": 1419
+    "durationSec": 1419,
+    "openingTime": 0,
+    "openingLength": 134,
+    "endingTime": 1377,
+    "endingLength": 29
   },
   {
     "episode": 408,
@@ -61573,7 +61577,11 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9b17a12a903c39ebcfbcc103aca350&translation=103&season=1&episode=828&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1691932850,
     "durationSec": 1448,
-    "translationId": 103
+    "translationId": 103,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1418,
+    "endingLength": 19
   },
   {
     "episode": 829,
