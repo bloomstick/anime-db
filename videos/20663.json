@@ -2466,6 +2466,14 @@
     "endingLength": 19
   },
   {
+    "episode": 111,
+    "dub": "Озвучка HORIZON",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/105405/07c0f9b552cd583c820414be6d76b735/720p?translations=false&only_episode=true&only_season=true&episode=111",
+    "date": 1796485049,
+    "durationSec": 1314
+  },
+  {
     "episode": 1,
     "dub": "Озвучка ПВА ШОУ",
     "player": "Плеер Kodik",
@@ -3387,7 +3395,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/105424/1c1cc0215e22b9c1a08b3bdb33b0e9c6/720p?translations=false&only_episode=true&only_season=true&episode=111",
     "date": 1796411218,
-    "durationSec": 1314
+    "durationSec": 1314,
+    "openingTime": 0,
+    "openingLength": 99,
+    "endingTime": 1256,
+    "endingLength": 24
   },
   {
     "episode": 1,

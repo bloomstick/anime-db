@@ -49,7 +49,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/83732/1a6a97782d697939a1e5767c40d612ee/720p?translations=false&only_episode=true&only_season=true&episode=64",
     "date": 1703277270,
-    "durationSec": 1311
+    "durationSec": 1311,
+    "openingTime": 0,
+    "openingLength": 69,
+    "endingTime": 1126,
+    "endingLength": 164
   },
   {
     "episode": 6,
@@ -57,7 +61,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/83732/1a6a97782d697939a1e5767c40d612ee/720p?translations=false&only_episode=true&only_season=true&episode=65",
     "date": 1703277270,
-    "durationSec": 1312
+    "durationSec": 1312,
+    "openingTime": 0,
+    "openingLength": 129,
+    "endingTime": 1089,
+    "endingLength": 204
   },
   {
     "episode": 7,

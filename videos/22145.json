@@ -281,7 +281,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123670/b2961ecfc6a93cc0e276c2d695d4b7a0/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1796013170,
-    "durationSec": 1397
+    "durationSec": 1397,
+    "openingTime": 0,
+    "openingLength": 89
   },
   {
     "episode": 8,
@@ -289,7 +291,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123670/b2961ecfc6a93cc0e276c2d695d4b7a0/720p?translations=false&only_episode=true&only_season=true&episode=8",
     "date": 1796013170,
-    "durationSec": 1398
+    "durationSec": 1398,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1324,
+    "endingLength": 64
   },
   {
     "episode": 1,
