@@ -3985,7 +3985,7 @@
     "producers": [
       "aniplex"
     ],
-    "updatedAtSec": 1795886488,
+    "updatedAtSec": 1796490545,
     "lastAirDateSec": 0,
     "bannerUrl": "",
     "studio": "White Fox",
@@ -4002,10 +4002,11 @@
       1794071877,
       1794675615,
       1795280696,
-      1795886488
+      1795886488,
+      1796490545
     ],
     "totalEpisodes": 0,
-    "airedEpisodes": 10,
+    "airedEpisodes": 11,
     "yummyAlias": "magicheskiy-issledovatel-pererodivshis-druga-glavnogo-geroya-eroge-ya-budu-zhit-svobodno-ispolzuya-moi-znaniya-eroge"
   },
   {
@@ -37813,7 +37814,7 @@
       "iqiyi",
       "soyep"
     ],
-    "updatedAtSec": 1796377273,
+    "updatedAtSec": 1796632183,
     "lastAirDateSec": 0,
     "bannerUrl": "",
     "studio": "Suoyi Technology",
@@ -38058,10 +38059,11 @@
       1795417302,
       1795781131,
       1796021935,
-      1796377273
+      1796377273,
+      1796632183
     ],
     "totalEpisodes": 300,
-    "airedEpisodes": 238,
+    "airedEpisodes": 239,
     "yummyAlias": "kontinent-sily-i-duha"
   },
   {
@@ -41024,63 +41026,6 @@
     "yummyAlias": "devushki-poni-zolushka-grey"
   },
   {
-    "id": 20508,
-    "slugUrl": "dream:20508",
-    "name": "Пылающий огонь",
-    "rusName": "Пылающий огонь",
-    "engName": "Путь удивительного небожителя",
-    "coverUrl": "",
-    "coverFallbackUrl": "",
-    "status": "announcement",
-    "sourceTag": "dream",
-    "rating": 0.0,
-    "votes": 3,
-    "typeLabel": "ona",
-    "year": "2026",
-    "seasonIndex": 0,
-    "ageRating": "R-17+",
-    "description": "",
-    "genres": [],
-    "genreIds": [],
-    "tags": [],
-    "tagIds": [],
-    "anotherName": "Путь удивительного небожителя / Путь бессмертного / Причудливый мир Дао / Dao of the Bizarre Immortal / Dao Gui Yi Xian",
-    "ruNames": [
-      "Пылающий огонь"
-    ],
-    "enNames": [
-      "Путь удивительного небожителя",
-      "Путь бессмертного",
-      "Причудливый мир Дао",
-      "Dao of the Bizarre Immortal",
-      "Dao Gui Yi Xian",
-      "火旺",
-      "道诡异仙"
-    ],
-    "shikimoriId": 59637,
-    "malId": 59637,
-    "isAgeRestricted": true,
-    "isLicensed": false,
-    "blockedIn": [],
-    "licenseNameRu": "",
-    "licensors": [],
-    "producers": [
-      "tencent penguin pictures",
-      "tencent video"
-    ],
-    "updatedAtSec": 0,
-    "lastAirDateSec": 0,
-    "bannerUrl": "",
-    "studio": "D.ROCK-ART",
-    "director": "",
-    "sourceWork": "Новелла",
-    "releaseDate": "",
-    "episodeDates": [],
-    "totalEpisodes": 0,
-    "airedEpisodes": 0,
-    "yummyAlias": "huo-wang"
-  },
-  {
     "id": 20510,
     "slugUrl": "dream:20510",
     "name": "Шальной последний босс явился!",
@@ -41295,5 +41240,100 @@
     "totalEpisodes": 1,
     "airedEpisodes": 1,
     "yummyAlias": "jujutsu-kaisen-kaigyoku-gyokusetsu"
+  },
+  {
+    "id": 20517,
+    "slugUrl": "dream:20517",
+    "name": "Дракон Раджа 2",
+    "rusName": "Дракон Раджа 2",
+    "engName": "Dragon Raja II: The Mourner's Eyes",
+    "coverUrl": "",
+    "coverFallbackUrl": "",
+    "status": "released",
+    "sourceTag": "dream",
+    "rating": 8.21818181767673,
+    "votes": 495,
+    "typeLabel": "ona",
+    "year": "2025",
+    "seasonIndex": 3,
+    "ageRating": "PG-13",
+    "description": "Неприметный парень узнаёт, что в его крови — сила охотников на драконов, и поступает в тайную академию Кассел. Древние ящеры пробуждаются, однокашники скрывают клыки, а мир балансирует на грани пламени. Китайское городское фэнтези о взрослении и драконьей крови тянется через все сезоны.",
+    "genres": [
+      "Приключения",
+      "Фэнтези",
+      "Не японское"
+    ],
+    "genreIds": [
+      32,
+      42,
+      101
+    ],
+    "tags": [],
+    "tagIds": [],
+    "anotherName": "Long Zu 2nd Season / Dragon Raja Season 2 / 龙族 第2季 / 龙族2 悼亡者之瞳 / 龙族II: 悼亡者之瞳",
+    "ruNames": [
+      "Дракон Раджа 2"
+    ],
+    "enNames": [
+      "Dragon Raja II: The Mourner's Eyes",
+      "Long Zu 2nd Season",
+      "Dragon Raja Season 2",
+      "龙族 第2季",
+      "龙族2 悼亡者之瞳",
+      "龙族II: 悼亡者之瞳",
+      "Dragon Raja 2",
+      "Dragon Raja 2 : The Mourner’s Eyes",
+      "Dragon Raja 2: The Mourner’s Eyes",
+      "Dragon Raja II -The Mourner's Eyes-",
+      "Dragon Raja II -The Mourner’s Eyes-",
+      "Dragon Raja II: The Mourner’s Eyes"
+    ],
+    "shikimoriId": 59662,
+    "malId": 59662,
+    "isAgeRestricted": false,
+    "isLicensed": false,
+    "blockedIn": [],
+    "licenseNameRu": "",
+    "licensors": [],
+    "producers": [
+      "tencent penguin pictures",
+      "tencent video"
+    ],
+    "updatedAtSec": 1765521055,
+    "lastAirDateSec": 1765540800,
+    "bannerUrl": "",
+    "studio": "Garden Culture",
+    "director": "Ван Синь",
+    "sourceWork": "Новелла",
+    "releaseDate": "2025-01-01",
+    "episodeDates": [
+      1752864626,
+      1752864626,
+      1752864626,
+      1753443594,
+      1754038060,
+      1754660248,
+      1755255487,
+      1755846811,
+      1756461075,
+      1757061387,
+      1757661475,
+      1758268965,
+      1758875960,
+      1759480885,
+      1760088532,
+      1760690459,
+      1761286760,
+      1761896976,
+      1762488708,
+      1763104052,
+      1763707265,
+      1764319445,
+      1764917137,
+      1765521055
+    ],
+    "totalEpisodes": 24,
+    "airedEpisodes": 24,
+    "yummyAlias": "drakon-radzha-2"
   }
 ]

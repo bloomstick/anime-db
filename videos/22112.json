@@ -317,7 +317,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/119217/df20771a27bee6a84f4552b4dba0294a/720p?translations=false&only_episode=true&only_season=true&episode=27",
     "date": 1796474496,
-    "durationSec": 1226
+    "durationSec": 1226,
+    "openingTime": 0,
+    "openingLength": 114,
+    "endingTime": 1132,
+    "endingLength": 89
   },
   {
     "episode": 1,
@@ -629,7 +633,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/119291/aa6106c9cddfe1a84241928b06df80d0/720p?translations=false&only_episode=true&only_season=true&episode=27",
     "date": 1796479080,
-    "durationSec": 1229
+    "durationSec": 1229,
+    "openingTime": 20,
+    "openingLength": 89,
+    "endingTime": 1209,
+    "endingLength": 19
   },
   {
     "episode": 1,
@@ -945,6 +953,10 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/119219/45fe2e454241fd4c884f14190bbdfd52/720p?translations=false&only_episode=true&only_season=true&episode=27",
     "date": 1796473578,
-    "durationSec": 1228
+    "durationSec": 1228,
+    "openingTime": 0,
+    "openingLength": 114,
+    "endingTime": 1131,
+    "endingLength": 19
   }
 ]
