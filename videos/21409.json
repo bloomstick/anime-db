@@ -345,7 +345,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/121730/3f39c7f30f2989b645e416467ed64730/720p?translations=false&only_episode=true&only_season=true&episode=14",
     "date": 1791162695,
-    "durationSec": 1224
+    "durationSec": 1224,
+    "openingTime": 0,
+    "openingLength": 64,
+    "endingTime": 1036,
+    "endingLength": 34
   },
   {
     "episode": 15,
@@ -601,7 +605,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=MDA&anime_id=61619&episode=23&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+MDA",
     "date": 1796582493,
-    "durationSec": 0
+    "durationSec": 1381
   },
   {
     "episode": 1,

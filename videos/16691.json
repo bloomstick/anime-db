@@ -4784,6 +4784,14 @@
     "durationSec": 321
   },
   {
+    "episode": 600,
+    "dub": "Озвучка ПВА ШОУ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=48956&episode=600&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
+    "date": 1796736472,
+    "durationSec": 320
+  },
+  {
     "episode": 1,
     "dub": "Озвучка ПВА ШОУ",
     "player": "Плеер Kodik",
@@ -5027,7 +5035,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/70705/84ff6a6230ddd514ff448580c5edb908/720p?translations=false&only_episode=true&only_season=true&episode=29",
     "date": 1674774663,
-    "durationSec": 315
+    "durationSec": 315,
+    "endingTime": 295,
+    "endingLength": 19
   },
   {
     "episode": 30,
@@ -5043,7 +5053,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/70705/84ff6a6230ddd514ff448580c5edb908/720p?translations=false&only_episode=true&only_season=true&episode=31",
     "date": 1674774663,
-    "durationSec": 311
+    "durationSec": 311,
+    "endingTime": 291,
+    "endingLength": 14
   },
   {
     "episode": 32,
@@ -5131,7 +5143,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/70705/84ff6a6230ddd514ff448580c5edb908/720p?translations=false&only_episode=true&only_season=true&episode=42",
     "date": 1674774663,
-    "durationSec": 311
+    "durationSec": 311,
+    "endingTime": 291,
+    "endingLength": 19
   },
   {
     "episode": 43,
