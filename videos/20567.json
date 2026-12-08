@@ -213,7 +213,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Flowers+Media&anime_id=59787&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Flowers+Media",
     "date": 1796497238,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 33,
+    "openingLength": 89,
+    "endingTime": 1343,
+    "endingLength": 44
   },
   {
     "episode": 1,
@@ -445,7 +449,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=59787&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
     "date": 1796575519,
-    "durationSec": 1428
+    "durationSec": 1428,
+    "openingTime": 40,
+    "openingLength": 59,
+    "endingTime": 1318,
+    "endingLength": 89
   },
   {
     "episode": 1,
@@ -1061,7 +1069,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123181/dfd7c932a7a4654f08c5e63868c073bc/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1796568903,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 34,
+    "openingLength": 89,
+    "endingTime": 1285,
+    "endingLength": 99
   },
   {
     "episode": 1,
@@ -1648,6 +1660,152 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка JAM",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791420084,
+    "durationSec": 1442,
+    "openingTime": 272,
+    "openingLength": 89
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка JAM",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792818872,
+    "durationSec": 1444
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка JAM",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1792865699,
+    "durationSec": 1444
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка JAM",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793640009,
+    "durationSec": 1444
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка JAM",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794077585,
+    "durationSec": 1444
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка JAM",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1795196427,
+    "durationSec": 1444
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка JAM",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795330817,
+    "durationSec": 1444
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка JAM",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1795934284,
+    "durationSec": 1444
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка JAM",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796676209,
+    "durationSec": 1464
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка JAM",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
+    "date": 1791445192,
+    "durationSec": 1427
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка JAM",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
+    "date": 1792795502,
+    "durationSec": 1444
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка JAM",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
+    "date": 1792866195,
+    "durationSec": 1444
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка JAM",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
+    "date": 1793640162,
+    "durationSec": 1444
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка JAM",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
+    "date": 1794078949,
+    "durationSec": 1444
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка JAM",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
+    "date": 1795195950,
+    "durationSec": 1444
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка JAM",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
+    "date": 1795318539,
+    "durationSec": 1444
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка JAM",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
+    "date": 1795935157,
+    "durationSec": 1444
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка JAM",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
+    "date": 1796675002,
+    "durationSec": 1464
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка AniBaza",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123308/42a7da11ed5c710927e0a1a9208de7ff/720p?translations=false&only_episode=true&only_season=true&episode=1",
@@ -1807,136 +1965,6 @@
     "date": 1792072023,
     "durationSec": 1420,
     "translationId": 271
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка JAM",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791420084,
-    "durationSec": 1442,
-    "openingTime": 272,
-    "openingLength": 89
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка JAM",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792818872,
-    "durationSec": 1444
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка JAM",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1792865699,
-    "durationSec": 1444
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка JAM",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793640009,
-    "durationSec": 1444
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка JAM",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794077585,
-    "durationSec": 1444
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка JAM",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1795196427,
-    "durationSec": 1444
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка JAM",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795330817,
-    "durationSec": 1444
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка JAM",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123422/ab6c307f9b6e2ae6a431c446a7cd90bf/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1795934284,
-    "durationSec": 1444
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка JAM",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
-    "date": 1791445192,
-    "durationSec": 1427
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка JAM",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
-    "date": 1792795502,
-    "durationSec": 1444
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка JAM",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
-    "date": 1792866195,
-    "durationSec": 1444
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка JAM",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
-    "date": 1793640162,
-    "durationSec": 1444
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка JAM",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
-    "date": 1794078949,
-    "durationSec": 1444
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка JAM",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
-    "date": 1795195950,
-    "durationSec": 1444
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка JAM",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
-    "date": 1795318539,
-    "durationSec": 1444
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка JAM",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=59787&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
-    "date": 1795935157,
-    "durationSec": 1444
   },
   {
     "episode": 1,
