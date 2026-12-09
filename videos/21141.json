@@ -255,7 +255,11 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=340&season=1&episode=10&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1796718993,
     "durationSec": 1422,
-    "translationId": 340
+    "translationId": 340,
+    "openingTime": 137,
+    "openingLength": 89,
+    "endingTime": 1367,
+    "endingLength": 44
   },
   {
     "episode": 1,
@@ -725,7 +729,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=60948&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
     "date": 1796678020,
-    "durationSec": 1426
+    "durationSec": 1426,
+    "openingTime": 144,
+    "openingLength": 39,
+    "endingTime": 1358,
+    "endingLength": 44
   },
   {
     "episode": 1,
@@ -1292,6 +1300,166 @@
   {
     "episode": 1,
     "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1792696708,
+    "durationSec": 1420
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1793047029,
+    "durationSec": 1420
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793047029,
+    "durationSec": 1420
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793227999,
+    "durationSec": 1420
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1793722702,
+    "durationSec": 1420
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794468335,
+    "durationSec": 1420
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795029560,
+    "durationSec": 1422
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1795811407,
+    "durationSec": 1422
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796224111,
+    "durationSec": 1421
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1796839064,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1792734551,
+    "durationSec": 1420
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1793048823,
+    "durationSec": 1420
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1793049825,
+    "durationSec": 1420
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1793224752,
+    "durationSec": 1420
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1793721880,
+    "durationSec": 1420
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1794437104,
+    "durationSec": 1420
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1795028972,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1795819064,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1796219493,
+    "durationSec": 1421
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
+    "date": 1796841191,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Amazing Dubbing",
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1792749557,
@@ -1369,150 +1537,6 @@
     "date": 1796225136,
     "durationSec": 1421,
     "translationId": 197
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1792696708,
-    "durationSec": 1420
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1793047029,
-    "durationSec": 1420
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793047029,
-    "durationSec": 1420
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793227999,
-    "durationSec": 1420
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1793722702,
-    "durationSec": 1420
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794468335,
-    "durationSec": 1420
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795029560,
-    "durationSec": 1422
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1795811407,
-    "durationSec": 1422
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=9",
-    "date": 1796224111,
-    "durationSec": 1421
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
-    "date": 1792734551,
-    "durationSec": 1420
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
-    "date": 1793048823,
-    "durationSec": 1420
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
-    "date": 1793049825,
-    "durationSec": 1420
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
-    "date": 1793224752,
-    "durationSec": 1420
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
-    "date": 1793721880,
-    "durationSec": 1420
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
-    "date": 1794437104,
-    "durationSec": 1420
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
-    "date": 1795028972,
-    "durationSec": 0
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
-    "date": 1795819064,
-    "durationSec": 0
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
-    "date": 1796219493,
-    "durationSec": 1421
   },
   {
     "episode": 1,

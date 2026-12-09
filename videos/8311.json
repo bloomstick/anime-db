@@ -953,6 +953,8 @@
     "iframeUrl": "https://kodikplayer.com/season/46882/d3a610fc9bee08db0122a733c6117f75/720p?translations=false&only_episode=true&only_season=true&episode=1",
     "date": 1674827225,
     "durationSec": 1266,
+    "openingTime": 118,
+    "openingLength": 44,
     "endingTime": 1202,
     "endingLength": 44
   },
@@ -1342,7 +1344,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/46882/d3a610fc9bee08db0122a733c6117f75/720p?translations=false&only_episode=true&only_season=true&episode=39",
     "date": 1674827225,
-    "durationSec": 1281
+    "durationSec": 1281,
+    "openingTime": 0,
+    "openingLength": 104,
+    "endingTime": 1218,
+    "endingLength": 19
   },
   {
     "episode": 40,
@@ -1414,7 +1420,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/46882/d3a610fc9bee08db0122a733c6117f75/720p?translations=false&only_episode=true&only_season=true&episode=51",
     "date": 1674827225,
-    "durationSec": 1274
+    "durationSec": 1274,
+    "endingTime": 1211,
+    "endingLength": 54
   },
   {
     "episode": 1,

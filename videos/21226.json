@@ -334,7 +334,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ea4f1657a7272f70bf60a7180a1c4b&translation=215&season=1&episode=10&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1796746909,
-    "durationSec": 0,
+    "durationSec": 1422,
     "translationId": 215
   },
   {
@@ -343,7 +343,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ea4f1657a7272f70bf60a7180a1c4b&translation=215&season=1&episode=11&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1796747838,
-    "durationSec": 0,
+    "durationSec": 1422,
     "translationId": 215
   },
   {
@@ -1186,7 +1186,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123304/77734958fdbc3c869fbc910946cbdd5c/720p?translations=false&only_episode=true&only_season=true&episode=6",
     "date": 1793633524,
-    "durationSec": 1422
+    "durationSec": 1422,
+    "openingTime": 0,
+    "openingLength": 304,
+    "endingTime": 1390,
+    "endingLength": 19
   },
   {
     "episode": 7,
