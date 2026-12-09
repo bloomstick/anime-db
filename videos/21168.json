@@ -201,7 +201,94 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Flowers+Media&anime_id=61014&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Flowers+Media",
     "date": 1796417253,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 157,
+    "openingLength": 89,
+    "endingTime": 1318,
+    "endingLength": 89
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1791989090,
+    "durationSec": 1423,
+    "translationId": 340,
+    "endingTime": 1379,
+    "endingLength": 24
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1792574955,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=3&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1793722457,
+    "durationSec": 1424,
+    "translationId": 340
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=4&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1793722457,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=5&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1794405560,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=6&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1794998852,
+    "durationSec": 1424,
+    "translationId": 340
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=7&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1795541360,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=8&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1796290399,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=9&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1796822376,
+    "durationSec": 1421,
+    "translationId": 340
   },
   {
     "episode": 1,
@@ -302,80 +389,6 @@
     "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1796737635,
     "durationSec": 1421
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1791989090,
-    "durationSec": 1423,
-    "translationId": 340,
-    "endingTime": 1379,
-    "endingLength": 24
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1792574955,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=3&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1793722457,
-    "durationSec": 1424,
-    "translationId": 340
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=4&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1793722457,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=5&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1794405560,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=6&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1794998852,
-    "durationSec": 1424,
-    "translationId": 340
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=7&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1795541360,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=8&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1796290399,
-    "durationSec": 1421,
-    "translationId": 340
   },
   {
     "episode": 1,
@@ -1566,6 +1579,78 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791789895,
+    "durationSec": 1422
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792469269,
+    "durationSec": 1420
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793022237,
+    "durationSec": 1423
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793627981,
+    "durationSec": 1420
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794294058,
+    "durationSec": 1420
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794899863,
+    "durationSec": 1423
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795633539,
+    "durationSec": 1420
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796109458,
+    "durationSec": 1420
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796798159,
+    "durationSec": 1420
+  },
+  {
+    "episode": 1,
     "dub": "Субтитры Kazoku Project",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123549/080d99177a76a1ba9dadcc311b29967a/720p?translations=false&only_episode=true&only_season=true&episode=1",
@@ -2015,6 +2100,78 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка BlackCat",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1792180682,
+    "durationSec": 0
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка BlackCat",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792528092,
+    "durationSec": 0
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка BlackCat",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793130582,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка BlackCat",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793889957,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка BlackCat",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794586716,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка BlackCat",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794913642,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка BlackCat",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795573024,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка BlackCat",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796220438,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка BlackCat",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796832993,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
     "dub": "Субтитры Манипулятор",
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80&anime_id=61014&episode=1&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
@@ -2086,68 +2243,148 @@
     "durationSec": 1420
   },
   {
+    "episode": 3,
+    "dub": "Дубляж BlackCat",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=3&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
+    "date": 1793188787,
+    "durationSec": 1428
+  },
+  {
     "episode": 1,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791789895,
-    "durationSec": 1422
+    "dub": "Дубляж BlackCat",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=1&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
+    "date": 1793337189,
+    "durationSec": 0
   },
   {
     "episode": 2,
-    "dub": "Озвучка New Horizons Studio",
+    "dub": "Дубляж BlackCat",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=2&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
+    "date": 1793337189,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Дубляж BlackCat",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=4&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
+    "date": 1793890507,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Дубляж BlackCat",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=5&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
+    "date": 1794591368,
+    "durationSec": 1427
+  },
+  {
+    "episode": 6,
+    "dub": "Дубляж BlackCat",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=6&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
+    "date": 1794915973,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Дубляж BlackCat",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=7&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
+    "date": 1795555004,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Дубляж BlackCat",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=8&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
+    "date": 1796218471,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Дубляж BlackCat",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=9&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
+    "date": 1796836822,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Youkai Studio",
     "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792469269,
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791977604,
+    "durationSec": 1425
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792605760,
     "durationSec": 1420
   },
   {
     "episode": 3,
-    "dub": "Озвучка New Horizons Studio",
+    "dub": "Озвучка Youkai Studio",
     "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793022237,
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793198507,
     "durationSec": 1423
   },
   {
     "episode": 4,
-    "dub": "Озвучка New Horizons Studio",
+    "dub": "Озвучка Youkai Studio",
     "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793627981,
-    "durationSec": 1420
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793825607,
+    "durationSec": 0
   },
   {
     "episode": 5,
-    "dub": "Озвучка New Horizons Studio",
+    "dub": "Озвучка Youkai Studio",
     "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794294058,
-    "durationSec": 1420
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794330751,
+    "durationSec": 0
   },
   {
     "episode": 6,
-    "dub": "Озвучка New Horizons Studio",
+    "dub": "Озвучка Youkai Studio",
     "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794899863,
-    "durationSec": 1423
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1795030476,
+    "durationSec": 0
   },
   {
     "episode": 7,
-    "dub": "Озвучка New Horizons Studio",
+    "dub": "Озвучка Youkai Studio",
     "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795633539,
-    "durationSec": 1420
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795550106,
+    "durationSec": 0
   },
   {
     "episode": 8,
-    "dub": "Озвучка New Horizons Studio",
+    "dub": "Озвучка Youkai Studio",
     "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1796109458,
-    "durationSec": 1420
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796214016,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796835743,
+    "durationSec": 0
   },
   {
     "episode": 1,
@@ -2267,198 +2504,6 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Kazoku+Project&anime_id=61014&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Kazoku+Project",
     "date": 1796511255,
-    "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка BlackCat",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1792180682,
-    "durationSec": 0
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка BlackCat",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792528092,
-    "durationSec": 0
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка BlackCat",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793130582,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка BlackCat",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793889957,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка BlackCat",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794586716,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка BlackCat",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794913642,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка BlackCat",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795573024,
-    "durationSec": 0
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка BlackCat",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123849/082feb6578592334af1ef41c9af2cf97/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1796220438,
-    "durationSec": 0
-  },
-  {
-    "episode": 3,
-    "dub": "Дубляж BlackCat",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=3&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
-    "date": 1793188787,
-    "durationSec": 1428
-  },
-  {
-    "episode": 1,
-    "dub": "Дубляж BlackCat",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=1&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
-    "date": 1793337189,
-    "durationSec": 0
-  },
-  {
-    "episode": 2,
-    "dub": "Дубляж BlackCat",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=2&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
-    "date": 1793337189,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Дубляж BlackCat",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=4&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
-    "date": 1793890507,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Дубляж BlackCat",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=5&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
-    "date": 1794591368,
-    "durationSec": 1427
-  },
-  {
-    "episode": 6,
-    "dub": "Дубляж BlackCat",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=6&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
-    "date": 1794915973,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Дубляж BlackCat",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=7&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
-    "date": 1795555004,
-    "durationSec": 0
-  },
-  {
-    "episode": 8,
-    "dub": "Дубляж BlackCat",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=BlackCat&anime_id=61014&episode=8&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+BlackCat",
-    "date": 1796218471,
-    "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791977604,
-    "durationSec": 1425
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792605760,
-    "durationSec": 1420
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793198507,
-    "durationSec": 1423
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793825607,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794330751,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1795030476,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795550106,
-    "durationSec": 0
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1796214016,
     "durationSec": 0
   },
   {

@@ -325,7 +325,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123670/b2961ecfc6a93cc0e276c2d695d4b7a0/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1796631268,
-    "durationSec": 1398
+    "durationSec": 1398,
+    "openingTime": 15,
+    "openingLength": 89,
+    "endingTime": 1323,
+    "endingLength": 64
   },
   {
     "episode": 1,
@@ -416,84 +420,6 @@
     "iframeUrl": "https://kodikplayer.com/season/123664/f6a52d24b559efe9373ecb6cd37b16b7/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1796628516,
     "durationSec": 1398
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniMaunt",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMaunt&anime_id=63367&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMaunt",
-    "date": 1791763786,
-    "durationSec": 1428,
-    "endingTime": 1359,
-    "endingLength": 69
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AniMaunt",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMaunt&anime_id=63367&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMaunt",
-    "date": 1792368581,
-    "durationSec": 1413
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AniMaunt",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMaunt&anime_id=63367&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMaunt",
-    "date": 1792961911,
-    "durationSec": 1413
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка AniMaunt",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMaunt&anime_id=63367&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMaunt",
-    "date": 1793558805,
-    "durationSec": 1413
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка AniMaunt",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMaunt&anime_id=63367&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMaunt",
-    "date": 1794162584,
-    "durationSec": 1413,
-    "openingTime": 0,
-    "openingLength": 89,
-    "endingTime": 1340,
-    "endingLength": 24
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка AniMaunt",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMaunt&anime_id=63367&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMaunt",
-    "date": 1794771340,
-    "durationSec": 1413
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка AniMaunt",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMaunt&anime_id=63367&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMaunt",
-    "date": 1795376609,
-    "durationSec": 1414
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка AniMaunt",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMaunt&anime_id=63367&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMaunt",
-    "date": 1795982332,
-    "durationSec": 1413
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка AniMaunt",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMaunt&anime_id=63367&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMaunt",
-    "date": 1796584495,
-    "durationSec": 1413
   },
   {
     "episode": 1,
@@ -638,6 +564,78 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80&anime_id=63367&episode=9&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
     "date": 1796656151,
     "durationSec": 1398
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Animaunt",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=63367&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
+    "date": 1796800071,
+    "durationSec": 0
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Animaunt",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=63367&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
+    "date": 1796800071,
+    "durationSec": 1413
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Animaunt",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=63367&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
+    "date": 1796800071,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Animaunt",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=63367&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
+    "date": 1796800071,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Animaunt",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=63367&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
+    "date": 1796800071,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Animaunt",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=63367&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
+    "date": 1796800071,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Animaunt",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=63367&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
+    "date": 1796800071,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Animaunt",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=63367&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
+    "date": 1796800071,
+    "durationSec": 1413
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Animaunt",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=63367&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
+    "date": 1796800071,
+    "durationSec": 1413
   },
   {
     "episode": 1,
