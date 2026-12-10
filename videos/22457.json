@@ -211,7 +211,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/119238/166a3f4d4d3638145d5fb5e34a84e9a1/720p?translations=false&only_episode=true&only_season=true&episode=20",
     "date": 1791995122,
-    "durationSec": 1202
+    "durationSec": 1202,
+    "endingTime": 1096,
+    "endingLength": 19
   },
   {
     "episode": 21,
@@ -227,7 +229,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/119238/166a3f4d4d3638145d5fb5e34a84e9a1/720p?translations=false&only_episode=true&only_season=true&episode=22",
     "date": 1793277501,
-    "durationSec": 1178
+    "durationSec": 1178,
+    "openingTime": 0,
+    "openingLength": 44,
+    "endingTime": 1072,
+    "endingLength": 89
   },
   {
     "episode": 23,

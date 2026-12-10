@@ -1511,7 +1511,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123032/adc4de1760f0ccc978f1505dc50e0e0b/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1796441476,
-    "durationSec": 1566
+    "durationSec": 1566,
+    "openingTime": 109,
+    "openingLength": 89,
+    "endingTime": 1546,
+    "endingLength": 19
   },
   {
     "episode": 1,
@@ -3359,7 +3363,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/117758/f417fc969092a923bb2196abab96a235/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1795457504,
-    "durationSec": 1508
+    "durationSec": 1508,
+    "openingTime": 69,
+    "openingLength": 89,
+    "endingTime": 1319,
+    "endingLength": 24
   },
   {
     "episode": 11,
@@ -3807,7 +3815,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/117725/e6ba2de6cd3a83b622de85ab7bd97f5e/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1796808237,
-    "durationSec": 0
+    "durationSec": 1410
   },
   {
     "episode": 11,
@@ -3934,6 +3942,216 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80&anime_id=61469&episode=12&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
     "date": 1796383363,
     "durationSec": 1510
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1774197078,
+    "durationSec": 2924,
+    "endingTime": 2897,
+    "endingLength": 14
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1790495984,
+    "durationSec": 1516,
+    "endingTime": 1483,
+    "endingLength": 24
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1791203593,
+    "durationSec": 1512,
+    "openingTime": 182,
+    "openingLength": 89,
+    "endingTime": 1468,
+    "endingLength": 24
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1791672138,
+    "durationSec": 1502,
+    "openingTime": 101,
+    "openingLength": 89,
+    "endingTime": 1433,
+    "endingLength": 49
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1792356903,
+    "durationSec": 1510,
+    "endingTime": 1410,
+    "endingLength": 89
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1792939132,
+    "durationSec": 1514,
+    "openingTime": 147,
+    "openingLength": 89,
+    "endingTime": 1486,
+    "endingLength": 19
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1793543683,
+    "durationSec": 1504
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1794171193,
+    "durationSec": 1506
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1794773726,
+    "durationSec": 1512
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1795352955,
+    "durationSec": 1508
+  },
+  {
+    "episode": 11,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=11",
+    "date": 1796115878,
+    "durationSec": 1508
+  },
+  {
+    "episode": 12,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=12",
+    "date": 1796847324,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1774111995,
+    "durationSec": 2924
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1791212322,
+    "durationSec": 1512
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1791259148,
+    "durationSec": 1516
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1791683745,
+    "durationSec": 1502
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1792358616,
+    "durationSec": 1510
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1792936857,
+    "durationSec": 1514
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1793542728,
+    "durationSec": 1504
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1794171606,
+    "durationSec": 1506
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1794773308,
+    "durationSec": 1512
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1795351552,
+    "durationSec": 1508
+  },
+  {
+    "episode": 11,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=11&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1796115861,
+    "durationSec": 0
+  },
+  {
+    "episode": 12,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=12&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
+    "date": 1796848079,
+    "durationSec": 0
   },
   {
     "episode": 1,
@@ -4227,6 +4445,198 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1796847324,
+    "durationSec": 2826
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1796847324,
+    "durationSec": 0
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1796847324,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1796847324,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1796847324,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1796847324,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1796847324,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796847324,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796848242,
+    "durationSec": 0
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1796848242,
+    "durationSec": 0
+  },
+  {
+    "episode": 11,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=11",
+    "date": 1796848242,
+    "durationSec": 0
+  },
+  {
+    "episode": 12,
+    "dub": "Озвучка Люб. Одноголосый",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=12",
+    "date": 1796849158,
+    "durationSec": 1417
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1796885799,
+    "durationSec": 2826
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 11,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=11",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 12,
+    "dub": "Озвучка Chakapuray",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/125056/953883b91c057a9ae0d2cefd3ba0e553/720p?translations=false&only_episode=true&only_season=true&episode=12",
+    "date": 1796885799,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка JAM",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/117854/d41d2585b3c241a6ee56b22f301bdbf7/720p?translations=false&only_episode=true&only_season=true&episode=1",
@@ -4424,200 +4834,6 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=61469&episode=11&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
     "date": 1796582490,
     "durationSec": 1530
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1774197078,
-    "durationSec": 2924,
-    "endingTime": 2897,
-    "endingLength": 14
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1790495984,
-    "durationSec": 1516,
-    "endingTime": 1483,
-    "endingLength": 24
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1791203593,
-    "durationSec": 1512,
-    "openingTime": 182,
-    "openingLength": 89,
-    "endingTime": 1468,
-    "endingLength": 24
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1791672138,
-    "durationSec": 1502,
-    "openingTime": 101,
-    "openingLength": 89,
-    "endingTime": 1433,
-    "endingLength": 49
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1792356903,
-    "durationSec": 1510,
-    "endingTime": 1410,
-    "endingLength": 89
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1792939132,
-    "durationSec": 1514,
-    "openingTime": 147,
-    "openingLength": 89,
-    "endingTime": 1486,
-    "endingLength": 19
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1793543683,
-    "durationSec": 1504
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1794171193,
-    "durationSec": 1506
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=9",
-    "date": 1794773726,
-    "durationSec": 1512
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=10",
-    "date": 1795352955,
-    "durationSec": 1508
-  },
-  {
-    "episode": 11,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/117749/2388a5cffbb1515b2c144b6899e1194c/720p?translations=false&only_episode=true&only_season=true&episode=11",
-    "date": 1796115878,
-    "durationSec": 1508
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1774111995,
-    "durationSec": 2924
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1791212322,
-    "durationSec": 1512
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1791259148,
-    "durationSec": 1516
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1791683745,
-    "durationSec": 1502
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1792358616,
-    "durationSec": 1510
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1792936857,
-    "durationSec": 1514
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1793542728,
-    "durationSec": 1504
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1794171606,
-    "durationSec": 1506
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1794773308,
-    "durationSec": 1512
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1795351552,
-    "durationSec": 1508
-  },
-  {
-    "episode": 11,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Youkai+Studio&anime_id=61469&episode=11&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Youkai+Studio",
-    "date": 1796115861,
-    "durationSec": 0
   },
   {
     "episode": 1,

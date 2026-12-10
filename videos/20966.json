@@ -143,7 +143,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123827/266dc9f1cdbe565dc25a69148a9c9a84/720p?translations=false&only_episode=true&only_season=true&episode=13",
     "date": 1795101988,
-    "durationSec": 1235
+    "durationSec": 1235,
+    "openingTime": 0,
+    "openingLength": 99,
+    "endingTime": 1172,
+    "endingLength": 44
   },
   {
     "episode": 14,
@@ -163,7 +167,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123827/266dc9f1cdbe565dc25a69148a9c9a84/720p?translations=false&only_episode=true&only_season=true&episode=15",
     "date": 1795703204,
-    "durationSec": 1180
+    "durationSec": 1180,
+    "endingTime": 1114,
+    "endingLength": 49
   },
   {
     "episode": 16,

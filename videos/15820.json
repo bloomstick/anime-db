@@ -4256,6 +4256,8 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=47405&episode=79&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1751849653,
     "durationSec": 1284,
+    "openingTime": 0,
+    "openingLength": 49,
     "endingTime": 1056,
     "endingLength": 19
   },
@@ -15451,7 +15453,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=88ecdf40673e7c5e905838dc9f5413&translation=259&season=1&episode=5&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1685089245,
-    "durationSec": 0,
+    "durationSec": 855,
     "translationId": 259
   },
   {
@@ -19564,7 +19566,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/107924/45485e1a6350ef4094ac304a171c5a4b/720p?translations=false&only_episode=true&only_season=true&episode=199",
     "date": 1788105342,
-    "durationSec": 1265
+    "durationSec": 1265,
+    "endingTime": 1061,
+    "endingLength": 24
   },
   {
     "episode": 200,

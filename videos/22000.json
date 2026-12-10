@@ -1710,6 +1710,8 @@
     "iframeUrl": "https://kodikplayer.com/season/123314/dca05b49cdb34eb7b946e243c61bcc49/720p?translations=false&only_episode=true&only_season=true&episode=6",
     "date": 1794506868,
     "durationSec": 1394,
+    "openingTime": 87,
+    "openingLength": 44,
     "endingTime": 1362,
     "endingLength": 19
   },
@@ -1729,7 +1731,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123314/dca05b49cdb34eb7b946e243c61bcc49/720p?translations=false&only_episode=true&only_season=true&episode=8",
     "date": 1795465764,
-    "durationSec": 1394
+    "durationSec": 1394,
+    "endingTime": 1325,
+    "endingLength": 49
   },
   {
     "episode": 9,
@@ -1745,7 +1749,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123314/dca05b49cdb34eb7b946e243c61bcc49/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1796761499,
-    "durationSec": 0
+    "durationSec": 1394
   },
   {
     "episode": 1,
@@ -1825,7 +1829,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Jam+Club&anime_id=62922&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+JAM",
     "date": 1796758435,
-    "durationSec": 0
+    "durationSec": 1394
   },
   {
     "episode": 1,
