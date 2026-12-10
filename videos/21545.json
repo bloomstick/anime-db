@@ -788,7 +788,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123224/0ce8a655c5969e2c7d7565ef8069bd12/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1796627595,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "openingTime": 65,
+    "openingLength": 49,
+    "endingTime": 1333,
+    "endingLength": 34
   },
   {
     "episode": 1,
@@ -909,7 +913,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=bfbe2595353b6e21c502eeb82ffae3&translation=167&season=2&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1795354999,
-    "durationSec": 0,
+    "durationSec": 1430,
     "translationId": 167
   },
   {
@@ -1619,7 +1623,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123217/e8ae342f5cf737e49743f4fc0eeb9eca/720p?translations=false&only_episode=true&only_season=true&episode=8",
     "date": 1796656028,
-    "durationSec": 0
+    "durationSec": 1430
   },
   {
     "episode": 1,
@@ -1812,6 +1816,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Mirano&anime_id=61967&episode=7&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+Mirano",
     "date": 1795981322,
     "durationSec": 1431
+  },
+  {
+    "episode": 8,
+    "dub": "Дубляж Mirano",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Mirano&anime_id=61967&episode=8&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+Mirano",
+    "date": 1796815953,
+    "durationSec": 0
   },
   {
     "episode": 1,

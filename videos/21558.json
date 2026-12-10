@@ -754,7 +754,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123629/0ed734887c4e2222054a0a272abde457/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1796673457,
-    "durationSec": 1437
+    "durationSec": 1437,
+    "openingTime": 110,
+    "openingLength": 89,
+    "endingTime": 1311,
+    "endingLength": 89
   },
   {
     "episode": 1,
@@ -1594,7 +1598,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123638/57ac34383c31ecd40662e991c85b8d53/720p?translations=false&only_episode=true&only_season=true&episode=8",
     "date": 1795973728,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "openingTime": 78,
+    "openingLength": 89,
+    "endingTime": 1304,
+    "endingLength": 114
   },
   {
     "episode": 9,
@@ -2174,7 +2182,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123593/3ab294abd5f7b1e7b55fb5a5b8a8d0d5/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1795520755,
-    "durationSec": 0
+    "durationSec": 1430
   },
   {
     "episode": 8,
@@ -2182,7 +2190,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123593/3ab294abd5f7b1e7b55fb5a5b8a8d0d5/720p?translations=false&only_episode=true&only_season=true&episode=8",
     "date": 1795973728,
-    "durationSec": 0
+    "durationSec": 1430
   },
   {
     "episode": 9,
@@ -2190,7 +2198,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123593/3ab294abd5f7b1e7b55fb5a5b8a8d0d5/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1796571658,
-    "durationSec": 0
+    "durationSec": 1430
   },
   {
     "episode": 1,
@@ -3346,6 +3354,70 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка RedMic Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1792007065,
+    "durationSec": 0
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка RedMic Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792702302,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка RedMic Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1794248218,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка RedMic Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794596819,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка RedMic Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1795370386,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка RedMic Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1796844569,
+    "durationSec": 0
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка RedMic Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=RedMic+Studio&anime_id=61999&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+RedMic+Studio",
+    "date": 1792702728,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка RedMic Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=RedMic+Studio&anime_id=61999&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+RedMic+Studio",
+    "date": 1792742519,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка Логово Любви",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123924/3d1ad9b4d4dd4ee63e622adfb3b13195/720p?translations=false&only_episode=true&only_season=true&episode=1",
@@ -3470,62 +3542,6 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123842/150c9fbaa2effcd2273531c52c828506/720p?translations=false&only_episode=true&only_season=true&episode=5",
     "date": 1795573939,
-    "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка RedMic Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1792007065,
-    "durationSec": 0
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка RedMic Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792702302,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка RedMic Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1794248218,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка RedMic Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794596819,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка RedMic Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123786/e5d6593e11d4e86464fd02ba9584aef0/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1795370386,
-    "durationSec": 0
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка RedMic Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=RedMic+Studio&anime_id=61999&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+RedMic+Studio",
-    "date": 1792702728,
-    "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка RedMic Studio",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=RedMic+Studio&anime_id=61999&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+RedMic+Studio",
-    "date": 1792742519,
     "durationSec": 0
   },
   {

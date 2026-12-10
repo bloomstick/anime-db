@@ -13889,7 +13889,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9b17a12a903c39ebcfbcc103aca350&translation=79&season=1&episode=1062&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1699960307,
-    "durationSec": 0,
+    "durationSec": 1431,
     "translationId": 79
   },
   {
@@ -60391,7 +60391,11 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9b17a12a903c39ebcfbcc103aca350&translation=103&season=1&episode=727&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1691932850,
     "durationSec": 1439,
-    "translationId": 103
+    "translationId": 103,
+    "openingTime": 15,
+    "openingLength": 124,
+    "endingTime": 1394,
+    "endingLength": 24
   },
   {
     "episode": 728,

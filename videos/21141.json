@@ -495,7 +495,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=60948&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
     "date": 1796719627,
-    "durationSec": 1422
+    "durationSec": 1422,
+    "openingTime": 138,
+    "openingLength": 89,
+    "endingTime": 1301,
+    "endingLength": 89
   },
   {
     "episode": 1,
@@ -1210,6 +1214,8 @@
     "iframeUrl": "https://kodikplayer.com/season/123275/f5b36c1ca8a5cfd60a31842a7311c9f0/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1796671630,
     "durationSec": 1420,
+    "openingTime": 139,
+    "openingLength": 44,
     "endingTime": 1364,
     "endingLength": 34
   },
@@ -1300,6 +1306,96 @@
   {
     "episode": 1,
     "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1792749557,
+    "durationSec": 1420,
+    "translationId": 197
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1793097257,
+    "durationSec": 1420,
+    "translationId": 197
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=3&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1793097257,
+    "durationSec": 1420,
+    "translationId": 197
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=4&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1793271604,
+    "durationSec": 1420,
+    "translationId": 197
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=5&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1793720607,
+    "durationSec": 1420,
+    "translationId": 197
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=6&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1794484448,
+    "durationSec": 1420,
+    "translationId": 197
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=7&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1795085248,
+    "durationSec": 1422,
+    "translationId": 197
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=8&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1795962423,
+    "durationSec": 1422,
+    "translationId": 197
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=9&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1796225136,
+    "durationSec": 1421,
+    "translationId": 197
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=10&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1796914457,
+    "durationSec": 0,
+    "translationId": 197
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Amazing Dubbing",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=1",
     "date": 1792696708,
@@ -1375,7 +1471,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/124002/7e03b352e0508c9d524994b208a6eb89/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1796839064,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 1,
@@ -1456,87 +1552,6 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amazing+Dubbing&anime_id=60948&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Amazing+Dubbing",
     "date": 1796841191,
     "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1792749557,
-    "durationSec": 1420,
-    "translationId": 197
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1793097257,
-    "durationSec": 1420,
-    "translationId": 197
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=3&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1793097257,
-    "durationSec": 1420,
-    "translationId": 197
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=4&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1793271604,
-    "durationSec": 1420,
-    "translationId": 197
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=5&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1793720607,
-    "durationSec": 1420,
-    "translationId": 197
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=6&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1794484448,
-    "durationSec": 1420,
-    "translationId": 197
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=7&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1795085248,
-    "durationSec": 1422,
-    "translationId": 197
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=8&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1795962423,
-    "durationSec": 1422,
-    "translationId": 197
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=f2dc87d0a9b58ec9e51ed843c11c58&translation=197&season=1&episode=9&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1796225136,
-    "durationSec": 1421,
-    "translationId": 197
   },
   {
     "episode": 1,
