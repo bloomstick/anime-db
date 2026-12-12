@@ -229,7 +229,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123333/52b0370e03dc50e1835e58fd627deb96/720p?translations=false&only_episode=true&only_season=true&episode=5",
     "date": 1796820147,
-    "durationSec": 1411
+    "durationSec": 1411,
+    "openingTime": 112,
+    "openingLength": 89,
+    "endingTime": 1312,
+    "endingLength": 89
   },
   {
     "episode": 6,
@@ -465,7 +469,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Animaunt&anime_id=62696&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Animaunt",
     "date": 1796800067,
-    "durationSec": 0
+    "durationSec": 1410
   },
   {
     "episode": 2,

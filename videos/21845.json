@@ -95,7 +95,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123267/e0e8308251b7b12b11b8613a1ef15c39/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1796253464,
-    "durationSec": 1416
+    "durationSec": 1416,
+    "openingTime": 206,
+    "openingLength": 89,
+    "endingTime": 1343,
+    "endingLength": 54
   },
   {
     "episode": 10,
@@ -168,6 +172,22 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=62590&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
     "date": 1795702355,
     "durationSec": 1417
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=62590&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1797087882,
+    "durationSec": 0
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=62590&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1797087882,
+    "durationSec": 0
   },
   {
     "episode": 1,
@@ -1097,7 +1117,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123306/386622e2400ec0b6c5a74b4d38aedf63/720p?translations=false&only_episode=true&only_season=true&episode=6",
     "date": 1796736718,
-    "durationSec": 0
+    "durationSec": 1438
   },
   {
     "episode": 1,

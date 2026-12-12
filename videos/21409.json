@@ -188,6 +188,14 @@
     "durationSec": 1073
   },
   {
+    "episode": 24,
+    "dub": "Озвучка Animy",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/121709/1cddb5c2513ae91c575a8ec5944e33eb/720p?translations=false&only_episode=true&only_season=true&episode=24",
+    "date": 1797066448,
+    "durationSec": 940
+  },
+  {
     "episode": 1,
     "dub": "Озвучка MDA",
     "player": "Плеер Kodik",
@@ -357,7 +365,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/121730/3f39c7f30f2989b645e416467ed64730/720p?translations=false&only_episode=true&only_season=true&episode=15",
     "date": 1791788055,
-    "durationSec": 1113
+    "durationSec": 1113,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 998,
+    "endingLength": 29
   },
   {
     "episode": 16,
@@ -422,6 +434,14 @@
     "iframeUrl": "https://kodikplayer.com/season/121730/3f39c7f30f2989b645e416467ed64730/720p?translations=false&only_episode=true&only_season=true&episode=23",
     "date": 1796585344,
     "durationSec": 1201
+  },
+  {
+    "episode": 24,
+    "dub": "Озвучка MDA",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/121730/3f39c7f30f2989b645e416467ed64730/720p?translations=false&only_episode=true&only_season=true&episode=24",
+    "date": 1797110481,
+    "durationSec": 1189
   },
   {
     "episode": 1,
@@ -606,6 +626,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=MDA&anime_id=61619&episode=23&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+MDA",
     "date": 1796582493,
     "durationSec": 1381
+  },
+  {
+    "episode": 24,
+    "dub": "Озвучка MDA",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=MDA&anime_id=61619&episode=24&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+MDA",
+    "date": 1797107799,
+    "durationSec": 965
   },
   {
     "episode": 1,
@@ -844,6 +872,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=61619&episode=23&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
     "date": 1796492279,
     "durationSec": 1097
+  },
+  {
+    "episode": 24,
+    "dub": "Озвучка AniMy / RuChiMe",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=61619&episode=24&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
+    "date": 1797073985,
+    "durationSec": 965
   },
   {
     "episode": 1,
