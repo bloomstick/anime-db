@@ -303,7 +303,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123380/cdbd29b0fe4f01cfb17c1c58bd37fa08/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1797007780,
-    "durationSec": 1421
+    "durationSec": 1421,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1319,
+    "endingLength": 24
   },
   {
     "episode": 1,

@@ -5649,7 +5649,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/92003/2cd4f6687e4b073421ca9f0d59d65de7/720p?translations=false&only_episode=true&only_season=true&episode=51",
     "date": 1717236107,
-    "durationSec": 1250
+    "durationSec": 1250,
+    "endingTime": 1104,
+    "endingLength": 24
   },
   {
     "episode": 52,
@@ -5809,7 +5811,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/92003/2cd4f6687e4b073421ca9f0d59d65de7/720p?translations=false&only_episode=true&only_season=true&episode=67",
     "date": 1726868077,
-    "durationSec": 0
+    "durationSec": 0,
+    "openingTime": 0,
+    "openingLength": 129,
+    "endingTime": 1148,
+    "endingLength": 134
   },
   {
     "episode": 68,
@@ -5865,7 +5871,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/92003/2cd4f6687e4b073421ca9f0d59d65de7/720p?translations=false&only_episode=true&only_season=true&episode=74",
     "date": 1731147702,
-    "durationSec": 0
+    "durationSec": 1252
   },
   {
     "episode": 75,
@@ -5873,7 +5879,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/92003/2cd4f6687e4b073421ca9f0d59d65de7/720p?translations=false&only_episode=true&only_season=true&episode=75",
     "date": 1731760334,
-    "durationSec": 1276
+    "durationSec": 1276,
+    "openingTime": 0,
+    "openingLength": 124,
+    "endingTime": 1116,
+    "endingLength": 39
   },
   {
     "episode": 76,

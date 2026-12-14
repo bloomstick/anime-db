@@ -1963,7 +1963,9 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=59953&episode=112&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
     "date": 1796832830,
-    "durationSec": 1006
+    "durationSec": 1006,
+    "endingTime": 990,
+    "endingLength": 14
   },
   {
     "episode": 1,
@@ -6708,6 +6710,14 @@
     "durationSec": 0
   },
   {
+    "episode": 113,
+    "dub": "Озвучка MDA",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=MDA&anime_id=59953&episode=113&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+MDA",
+    "date": 1797196928,
+    "durationSec": 0
+  },
+  {
     "episode": 1,
     "dub": "Озвучка MDA",
     "player": "Плеер Kodik",
@@ -7034,6 +7044,14 @@
     "durationSec": 1015
   },
   {
+    "episode": 113,
+    "dub": "Озвучка Animy",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/118618/573fb583f6036c355d8473be53e91ba5/720p?translations=false&only_episode=true&only_season=true&episode=113",
+    "date": 1797150792,
+    "durationSec": 1044
+  },
+  {
     "episode": 79,
     "dub": "Озвучка AniMy / RuChiMe",
     "player": "Плеер CVH",
@@ -7312,6 +7330,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=59953&episode=112&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
     "date": 1796550742,
     "durationSec": 1040
+  },
+  {
+    "episode": 113,
+    "dub": "Озвучка AniMy / RuChiMe",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=59953&episode=113&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
+    "date": 1797146426,
+    "durationSec": 1044
   },
   {
     "episode": 1,

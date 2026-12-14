@@ -2034,6 +2034,18 @@
     "endingLength": 99
   },
   {
+    "episode": 171,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/94662/84533ef33be581b4568c346adcd59051/720p?translations=false&only_episode=true&only_season=true&episode=171",
+    "date": 1797177386,
+    "durationSec": 1352,
+    "openingTime": 0,
+    "openingLength": 119,
+    "endingTime": 1332,
+    "endingLength": 19
+  },
+  {
     "episode": 1,
     "dub": "Озвучка AniStar",
     "player": "Плеер CVH",
@@ -3623,7 +3635,9 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=55809&episode=138&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1777224590,
-    "durationSec": 1202
+    "durationSec": 1202,
+    "endingTime": 1180,
+    "endingLength": 29
   },
   {
     "episode": 139,
@@ -3905,7 +3919,9 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=55809&episode=169&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1795959020,
-    "durationSec": 1223
+    "durationSec": 1223,
+    "endingTime": 1457,
+    "endingLength": 19
   },
   {
     "episode": 170,
@@ -3914,6 +3930,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=55809&episode=170&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1796566546,
     "durationSec": 1261
+  },
+  {
+    "episode": 171,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=55809&episode=171&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1797172134,
+    "durationSec": 1190
   },
   {
     "episode": 1,
@@ -5378,6 +5402,14 @@
     "durationSec": 1147
   },
   {
+    "episode": 171,
+    "dub": "Озвучка Animy",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/95385/90acb94340bf5941cf0415fef97805c9/720p?translations=false&only_episode=true&only_season=true&episode=171",
+    "date": 1797174636,
+    "durationSec": 1069
+  },
+  {
     "episode": 140,
     "dub": "Озвучка AniMy / RuChiMe",
     "player": "Плеер CVH",
@@ -6434,6 +6466,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=55809&episode=170&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
     "date": 1796580469,
     "durationSec": 1261
+  },
+  {
+    "episode": 171,
+    "dub": "Озвучка AniMy / RuChiMe",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=55809&episode=171&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
+    "date": 1797168164,
+    "durationSec": 1093
   },
   {
     "episode": 1,
@@ -10413,7 +10453,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amber&anime_id=55809&episode=15&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+Amber",
     "date": 1796615241,
-    "durationSec": 0
+    "durationSec": 1211
   },
   {
     "episode": 17,
@@ -10453,7 +10493,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Amber&anime_id=55809&episode=23&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+Amber",
     "date": 1796615241,
-    "durationSec": 0
+    "durationSec": 1198
   },
   {
     "episode": 1,
