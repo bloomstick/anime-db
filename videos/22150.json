@@ -1455,7 +1455,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123481/edfd5e8e034bf7f329f6a07776434251/720p?translations=false&only_episode=true&only_season=true&episode=4",
     "date": 1793376592,
-    "durationSec": 1443
+    "durationSec": 1443,
+    "openingTime": 108,
+    "openingLength": 89,
+    "endingTime": 1398,
+    "endingLength": 24
   },
   {
     "episode": 5,
@@ -2078,24 +2082,6 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=KoeKak&anime_id=63382&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+KoeKak",
     "date": 1794315256,
     "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Субтитры",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=bb5c729b2ada5aa7f56fb7c126d3ee&translation=79&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1792144355,
-    "durationSec": 1442,
-    "translationId": 79
-  },
-  {
-    "episode": 2,
-    "dub": "Субтитры",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=bb5c729b2ada5aa7f56fb7c126d3ee&translation=79&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1792144355,
-    "durationSec": 1442,
-    "translationId": 79
   },
   {
     "episode": 1,

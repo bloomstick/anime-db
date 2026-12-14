@@ -5071,7 +5071,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/70705/84ff6a6230ddd514ff448580c5edb908/720p?translations=false&only_episode=true&only_season=true&episode=33",
     "date": 1674774663,
-    "durationSec": 312
+    "durationSec": 312,
+    "endingTime": 292,
+    "endingLength": 19
   },
   {
     "episode": 34,
@@ -5161,7 +5163,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/70705/84ff6a6230ddd514ff448580c5edb908/720p?translations=false&only_episode=true&only_season=true&episode=44",
     "date": 1674774663,
-    "durationSec": 314
+    "durationSec": 314,
+    "endingTime": 294,
+    "endingLength": 19
   },
   {
     "episode": 45,
@@ -10073,6 +10077,14 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=48956&episode=601&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
     "date": 1796983605,
+    "durationSec": 327
+  },
+  {
+    "episode": 602,
+    "dub": "Озвучка AniMy / RuChiMe",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=48956&episode=602&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
+    "date": 1797240554,
     "durationSec": 327
   },
   {
