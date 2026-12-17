@@ -125,7 +125,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123234/608cb5fceb8778efd629a2762356dabb/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1797184740,
-    "durationSec": 1487
+    "durationSec": 1487,
+    "openingTime": 90,
+    "openingLength": 89,
+    "endingTime": 1342,
+    "endingLength": 134
   },
   {
     "episode": 1,

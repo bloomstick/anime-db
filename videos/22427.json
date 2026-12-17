@@ -351,7 +351,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123574/c02b16f510a898d89afdb1ba39c7b0b7/720p?translations=false&only_episode=true&only_season=true&episode=5",
     "date": 1793812600,
-    "durationSec": 1581
+    "durationSec": 1581,
+    "openingTime": 65,
+    "openingLength": 89,
+    "endingTime": 1391,
+    "endingLength": 89
   },
   {
     "episode": 6,

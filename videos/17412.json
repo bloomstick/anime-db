@@ -2308,6 +2308,18 @@
     "endingLength": 29
   },
   {
+    "episode": 194,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/90888/771e2fe28ae5e4cfc49cdf2cda9648b4/720p?translations=false&only_episode=true&only_season=true&episode=194",
+    "date": 1797358925,
+    "durationSec": 1319,
+    "openingTime": 0,
+    "openingLength": 134,
+    "endingTime": 1167,
+    "endingLength": 39
+  },
+  {
     "episode": 1,
     "dub": "Озвучка AniStar",
     "player": "Плеер CVH",
@@ -4341,7 +4353,9 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=51289&episode=188&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1793732827,
-    "durationSec": 1231
+    "durationSec": 1231,
+    "endingTime": 1199,
+    "endingLength": 29
   },
   {
     "episode": 189,
@@ -4384,6 +4398,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=51289&episode=193&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1796750411,
     "durationSec": 1042
+  },
+  {
+    "episode": 194,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=51289&episode=194&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1797357189,
+    "durationSec": 1053
   },
   {
     "episode": 159,
@@ -4666,6 +4688,14 @@
     "durationSec": 949
   },
   {
+    "episode": 194,
+    "dub": "Озвучка Animy",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/118649/e4a0cbe05a6a20992fb5eac2f3106892/720p?translations=false&only_episode=true&only_season=true&episode=194",
+    "date": 1797344244,
+    "durationSec": 905
+  },
+  {
     "episode": 159,
     "dub": "Озвучка AniMy / RuChiMe",
     "player": "Плеер CVH",
@@ -4944,5 +4974,13 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=51289&episode=193&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
     "date": 1796734481,
     "durationSec": 973
+  },
+  {
+    "episode": 194,
+    "dub": "Озвучка AniMy / RuChiMe",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=51289&episode=194&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
+    "date": 1797382977,
+    "durationSec": 929
   }
 ]
