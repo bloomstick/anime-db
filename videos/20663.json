@@ -4469,7 +4469,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=HORIZON&anime_id=59953&episode=112&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+HORIZON",
     "date": 1796884751,
-    "durationSec": 1245
+    "durationSec": 1245,
+    "openingTime": 0,
+    "openingLength": 44,
+    "endingTime": 1111,
+    "endingLength": 44
   },
   {
     "episode": 1,
@@ -5191,7 +5195,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/105423/9249a6ba43db1f090501745d37cce805/720p?translations=false&only_episode=true&only_season=true&episode=61",
     "date": 1770098146,
-    "durationSec": 1276
+    "durationSec": 1276,
+    "openingTime": 0,
+    "openingLength": 139,
+    "endingTime": 1085,
+    "endingLength": 24
   },
   {
     "episode": 62,
@@ -5199,7 +5207,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/105423/9249a6ba43db1f090501745d37cce805/720p?translations=false&only_episode=true&only_season=true&episode=62",
     "date": 1770152448,
-    "durationSec": 1248
+    "durationSec": 1248,
+    "openingTime": 0,
+    "openingLength": 114,
+    "endingTime": 1099,
+    "endingLength": 39
   },
   {
     "episode": 63,
@@ -5207,7 +5219,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/105423/9249a6ba43db1f090501745d37cce805/720p?translations=false&only_episode=true&only_season=true&episode=63",
     "date": 1770157222,
-    "durationSec": 1250
+    "durationSec": 1250,
+    "openingTime": 0,
+    "openingLength": 114,
+    "endingTime": 1118,
+    "endingLength": 34
   },
   {
     "episode": 64,
@@ -6715,7 +6731,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=MDA&anime_id=59953&episode=113&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+MDA",
     "date": 1797196928,
-    "durationSec": 0
+    "durationSec": 1295
   },
   {
     "episode": 1,

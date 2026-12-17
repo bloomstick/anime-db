@@ -387,7 +387,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123147/69471c3d6c965768792ed45447239352/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1797175567,
-    "durationSec": 1399
+    "durationSec": 1399,
+    "openingTime": 63,
+    "openingLength": 89,
+    "endingTime": 1298,
+    "endingLength": 89
   },
   {
     "episode": 1,
@@ -643,7 +647,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123093/f3cc692b65f024f8220832efada961a3/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1797010534,
-    "durationSec": 1392
+    "durationSec": 1392,
+    "openingTime": 55,
+    "openingLength": 59,
+    "endingTime": 1366,
+    "endingLength": 14
   },
   {
     "episode": 1,
@@ -733,7 +741,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123123/9b8d0cd2dd1a3ed6040a6d4953a349e2/720p?translations=false&only_episode=true&only_season=true&episode=8",
     "date": 1795285869,
-    "durationSec": 1392
+    "durationSec": 1392,
+    "endingTime": 1292,
+    "endingLength": 34
   },
   {
     "episode": 9,
@@ -957,6 +967,78 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка Silver AniAge",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791687761,
+    "durationSec": 1401
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Silver AniAge",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792000633,
+    "durationSec": 1334
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Silver AniAge",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1792949242,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Silver AniAge",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1794145488,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Silver AniAge",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1795000621,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Silver AniAge",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1795813241,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Silver AniAge",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795891196,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Silver AniAge",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1797231483,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Silver AniAge",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1797451737,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка AniLibria",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123197/22d2bd2bd418e82c08f7807651c9e521/720p?translations=false&only_episode=true&only_season=true&episode=1",
@@ -1046,69 +1128,5 @@
     "durationSec": 1392,
     "endingTime": 1372,
     "endingLength": 19
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Silver AniAge",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791687761,
-    "durationSec": 1401
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Silver AniAge",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792000633,
-    "durationSec": 1334
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Silver AniAge",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1792949242,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Silver AniAge",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1794145488,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Silver AniAge",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1795000621,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Silver AniAge",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1795813241,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Silver AniAge",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795891196,
-    "durationSec": 0
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Silver AniAge",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1797231483,
-    "durationSec": 0
   }
 ]

@@ -197,7 +197,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123245/970a8edce7800f7de66814638cb88af0/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1795573941,
-    "durationSec": 1418
+    "durationSec": 1418,
+    "openingTime": 126,
+    "openingLength": 89,
+    "endingTime": 1322,
+    "endingLength": 24
   },
   {
     "episode": 8,
@@ -221,7 +225,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123245/970a8edce7800f7de66814638cb88af0/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1797197579,
-    "durationSec": 1418
+    "durationSec": 1418,
+    "openingTime": 20,
+    "openingLength": 69,
+    "endingTime": 1398,
+    "endingLength": 19
   },
   {
     "episode": 1,

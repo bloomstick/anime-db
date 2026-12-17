@@ -1,70 +1,5 @@
 [
   {
-    "id": 22744,
-    "slugUrl": "dream:22744",
-    "name": "Ультраманьяк OVA",
-    "rusName": "Ультраманьяк OVA",
-    "engName": "Tokimeki Fushigi Diary: Ultra Maniac",
-    "coverUrl": "",
-    "coverFallbackUrl": "",
-    "status": "released",
-    "sourceTag": "dream",
-    "rating": 4.88888888844444,
-    "votes": 9,
-    "typeLabel": "ova",
-    "year": "2002",
-    "seasonIndex": 3,
-    "ageRating": "G",
-    "description": "",
-    "genres": [
-      "Комедия",
-      "Романтика",
-      "Школа"
-    ],
-    "genreIds": [
-      4,
-      22,
-      23
-    ],
-    "tags": [],
-    "tagIds": [],
-    "anotherName": "Tokimeki Fushigi Diary: Ultra Maniac",
-    "ruNames": [
-      "Ультраманьяк OVA"
-    ],
-    "enNames": [
-      "Tokimeki Fushigi Diary: Ultra Maniac",
-      "Tokimeki Fushigi Diary★Ultra Maniac",
-      "umova",
-      "ときめき不思議ダイアリー★ウルトラマニアック",
-      "ウルトラマニアック",
-      "ウルトラマニアック OVA版"
-    ],
-    "shikimoriId": 179,
-    "malId": 179,
-    "isAgeRestricted": false,
-    "isLicensed": false,
-    "blockedIn": [],
-    "licenseNameRu": "",
-    "licensors": [],
-    "producers": [
-      "production reed"
-    ],
-    "updatedAtSec": 1719135924,
-    "lastAirDateSec": 1028635200,
-    "bannerUrl": "",
-    "studio": "Ashi Productions",
-    "director": "Симадзаки Накано",
-    "sourceWork": "Манга",
-    "releaseDate": "2002-01-01",
-    "episodeDates": [
-      1719135924
-    ],
-    "totalEpisodes": 1,
-    "airedEpisodes": 1,
-    "yummyAlias": "ultramanyak-ova"
-  },
-  {
     "id": 22745,
     "slugUrl": "dream:22745",
     "name": "Проект А-ко",
@@ -42041,5 +41976,103 @@
     "totalEpisodes": 1,
     "airedEpisodes": 1,
     "yummyAlias": "zakrytye-v-ramkah-ova"
+  },
+  {
+    "id": 23801,
+    "slugUrl": "dream:23801",
+    "name": "Удар крови 4",
+    "rusName": "Удар крови 4",
+    "engName": "Strike the Blood Fourth",
+    "coverUrl": "",
+    "coverFallbackUrl": "",
+    "status": "released",
+    "sourceTag": "dream",
+    "rating": 7.22685185132407,
+    "votes": 216,
+    "typeLabel": "ova",
+    "year": "2020",
+    "seasonIndex": 2,
+    "ageRating": "R+",
+    "description": "На искусственном острове для демонов и вампиров живёт обычный с виду школьник Кодзё — на деле сильнейший вампир-прародитель с дюжиной фамильяров. Присматривать за ним приставляют юную мечницу-шаманку Юкину с копьём. Боевое городское фэнтези с гаремом, заговорами и островом, где каждый семестр грозит концом света.",
+    "genres": [
+      "Экшен",
+      "Фэнтези",
+      "Сверхъестественное",
+      "Этти",
+      "Гарем",
+      "Вампиры"
+    ],
+    "genreIds": [
+      1,
+      10,
+      37,
+      9,
+      35,
+      32
+    ],
+    "tags": [],
+    "tagIds": [],
+    "anotherName": "Strike the Blood Fourth",
+    "ruNames": [
+      "Удар крови 4",
+      "Удар крови IV"
+    ],
+    "enNames": [
+      "Strike the Blood Fourth",
+      "ストライク・ザ・ブラッドIV",
+      "StB 4",
+      "Strike the Blood Season 4",
+      "stb4",
+      "ราชันย์โลหิตรัตติกาล ภาค 4",
+      "ストライク・ザ・ブラッド IV",
+      "ストライク・ザ・ブラッドⅣ",
+      "噬血狂袭IV",
+      "스트라이크 더 블러드 IV"
+    ],
+    "shikimoriId": 40485,
+    "malId": 40485,
+    "isAgeRestricted": true,
+    "isLicensed": false,
+    "blockedIn": [],
+    "licenseNameRu": "",
+    "licensors": [],
+    "producers": [
+      "hakuhodo dy music & pictures",
+      "kadokawa",
+      "movic",
+      "project stb ova",
+      "the klockworx co., ltd.",
+      "warner bros.",
+      "klockworx",
+      "magic capsule",
+      "q-tec",
+      "real-t",
+      "warner bros. japan",
+      "wired"
+    ],
+    "updatedAtSec": 1674776262,
+    "lastAirDateSec": 1625054400,
+    "bannerUrl": "",
+    "studio": "Connect",
+    "director": "Ямамото Хидэё",
+    "sourceWork": "Ранобэ",
+    "releaseDate": "2020-01-01",
+    "episodeDates": [
+      1674776262,
+      1674776262,
+      1674776262,
+      1674776262,
+      1674776262,
+      1674776262,
+      1674776262,
+      1674776262,
+      1674776262,
+      1674776262,
+      1674776262,
+      1674776262
+    ],
+    "totalEpisodes": 12,
+    "airedEpisodes": 12,
+    "yummyAlias": "udar-krovi-ova-4"
   }
 ]

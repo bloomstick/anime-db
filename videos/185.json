@@ -17677,7 +17677,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/51993/8ed57a3fc9bd74078dfd56a258aa5f9d/720p?translations=false&only_episode=true&only_season=true&episode=806",
     "date": 1693840628,
-    "durationSec": 1480
+    "durationSec": 1480,
+    "openingTime": 111,
+    "openingLength": 59,
+    "endingTime": 1460,
+    "endingLength": 19
   },
   {
     "episode": 807,
@@ -17686,6 +17690,8 @@
     "iframeUrl": "https://kodikplayer.com/season/51993/8ed57a3fc9bd74078dfd56a258aa5f9d/720p?translations=false&only_episode=true&only_season=true&episode=807",
     "date": 1693840628,
     "durationSec": 1480,
+    "openingTime": 68,
+    "openingLength": 104,
     "endingTime": 1444,
     "endingLength": 24
   },
@@ -20457,7 +20463,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=343&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792260708,
-    "durationSec": 0
+    "durationSec": 1427
   },
   {
     "episode": 344,
@@ -20465,7 +20471,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=344&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792260708,
-    "durationSec": 0
+    "durationSec": 1426
   },
   {
     "episode": 346,
@@ -20473,7 +20479,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=346&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792260708,
-    "durationSec": 0
+    "durationSec": 1427
   },
   {
     "episode": 347,
@@ -20497,7 +20503,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=349&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792260708,
-    "durationSec": 0
+    "durationSec": 1427
   },
   {
     "episode": 350,
@@ -20505,7 +20511,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=350&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792260708,
-    "durationSec": 0
+    "durationSec": 1427
   },
   {
     "episode": 352,
@@ -20513,7 +20519,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=352&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792260708,
-    "durationSec": 0
+    "durationSec": 1427
   },
   {
     "episode": 353,
@@ -20753,7 +20759,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=400&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792260709,
-    "durationSec": 0
+    "durationSec": 1426
   },
   {
     "episode": 402,
@@ -21225,7 +21231,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=398&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792261704,
-    "durationSec": 0
+    "durationSec": 1426
   },
   {
     "episode": 399,
@@ -21825,7 +21831,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=493&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792261705,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 495,
@@ -22801,7 +22807,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=601&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262697,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 602,
@@ -22881,7 +22887,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=614&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 616,
@@ -23433,7 +23439,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=689&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1495
   },
   {
     "episode": 691,
@@ -23441,7 +23447,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=691&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1495
   },
   {
     "episode": 692,
@@ -23489,7 +23495,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=698&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 699,
@@ -23497,7 +23503,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=699&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 700,
@@ -23505,7 +23511,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=700&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 701,
@@ -23513,7 +23519,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=701&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 702,
@@ -23521,7 +23527,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=702&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 703,
@@ -23529,7 +23535,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=703&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 704,
@@ -23537,7 +23543,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=704&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792262698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 706,
@@ -24473,7 +24479,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Persona99&anime_id=235&episode=813&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Persona99",
     "date": 1792263700,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 815,
@@ -25706,7 +25712,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=107&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1677666989,
-    "durationSec": 0,
+    "durationSec": 1424,
     "translationId": 195
   },
   {
@@ -28687,7 +28693,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=472&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1760947318,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -29416,7 +29422,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=617&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1762430758,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30235,7 +30241,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=741&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1762893692,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30244,7 +30250,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=742&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1762893692,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30253,7 +30259,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=743&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1762893692,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30262,7 +30268,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=744&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1762893692,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30271,7 +30277,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=745&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1762893692,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30280,7 +30286,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=747&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1762893692,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30289,7 +30295,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=748&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1762893692,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30415,7 +30421,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=728&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1762894644,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30775,7 +30781,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=783&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1763334969,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -30919,7 +30925,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=195&season=1&episode=782&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1763335919,
-    "durationSec": 0,
+    "durationSec": 1480,
     "translationId": 195
   },
   {
@@ -34656,7 +34662,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=646&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792252699,
-    "durationSec": 0
+    "durationSec": 1495
   },
   {
     "episode": 647,
@@ -34664,7 +34670,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=647&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792252699,
-    "durationSec": 0
+    "durationSec": 1495
   },
   {
     "episode": 648,
@@ -34672,7 +34678,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=648&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792252699,
-    "durationSec": 0
+    "durationSec": 1495
   },
   {
     "episode": 649,
@@ -34808,7 +34814,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=671&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792252699,
-    "durationSec": 0
+    "durationSec": 1473
   },
   {
     "episode": 672,
@@ -34816,7 +34822,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=672&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792252699,
-    "durationSec": 0
+    "durationSec": 1473
   },
   {
     "episode": 673,
@@ -34824,7 +34830,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=673&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792252699,
-    "durationSec": 0
+    "durationSec": 1463
   },
   {
     "episode": 675,
@@ -35520,7 +35526,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=705&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792253693,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 706,
@@ -36952,7 +36958,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=954&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792253693,
-    "durationSec": 0
+    "durationSec": 1425
   },
   {
     "episode": 955,
@@ -36960,7 +36966,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=955&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792253693,
-    "durationSec": 0
+    "durationSec": 1424
   },
   {
     "episode": 956,
@@ -38368,7 +38374,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=1131&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792254698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 1132,
@@ -38376,7 +38382,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=1132&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792254698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 1133,
@@ -38384,7 +38390,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=1133&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792254698,
-    "durationSec": 0
+    "durationSec": 1425
   },
   {
     "episode": 1137,
@@ -38392,7 +38398,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=1137&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792254698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 1138,
@@ -38400,7 +38406,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=1138&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792254698,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 1141,
@@ -38624,7 +38630,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=1130&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792255693,
-    "durationSec": 0
+    "durationSec": 1469
   },
   {
     "episode": 1134,
@@ -38632,7 +38638,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=1134&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792255693,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 1140,
@@ -38760,7 +38766,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=953&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792260709,
-    "durationSec": 0
+    "durationSec": 1425
   },
   {
     "episode": 944,
@@ -38792,7 +38798,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=1139&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792261705,
-    "durationSec": 0
+    "durationSec": 1425
   },
   {
     "episode": 459,
@@ -38800,7 +38806,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=235&episode=459&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792264697,
-    "durationSec": 0
+    "durationSec": 1480
   },
   {
     "episode": 1217,
@@ -40986,7 +40992,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/35068/22df9cdc28101f4acf4fb57ac537dcd5/720p?translations=false&only_episode=true&only_season=true&episode=659",
     "date": 1674774649,
-    "durationSec": 0
+    "durationSec": 1495
   },
   {
     "episode": 660,
@@ -40994,7 +41000,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/35068/22df9cdc28101f4acf4fb57ac537dcd5/720p?translations=false&only_episode=true&only_season=true&episode=660",
     "date": 1674774649,
-    "durationSec": 0
+    "durationSec": 1495
   },
   {
     "episode": 661,
@@ -52045,5 +52051,14 @@
     "iframeUrl": "https://kodikplayer.com/season/56093/78f9b039b795e4cb1a3b7291824c1dc5/720p?translations=false&only_episode=true&only_season=true&episode=1073",
     "date": 1676141727,
     "durationSec": 1480
+  },
+  {
+    "episode": 1078,
+    "dub": "Озвучка AniRise",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=ef4e606cded26cd32a974b969a1179&translation=205&season=1&episode=1078&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1688492939,
+    "durationSec": 0,
+    "translationId": 205
   }
 ]
