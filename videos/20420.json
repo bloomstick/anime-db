@@ -113,7 +113,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123751/37ecf83b9e63006b512f6125581bca04/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1797369030,
-    "durationSec": 1371
+    "durationSec": 1371,
+    "openingTime": 43,
+    "openingLength": 89,
+    "endingTime": 1274,
+    "endingLength": 89
   },
   {
     "episode": 1,
@@ -209,6 +213,102 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791993377,
+    "durationSec": 1370,
+    "openingTime": 79,
+    "openingLength": 69,
+    "endingTime": 1307,
+    "endingLength": 44
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792598004,
+    "durationSec": 1370,
+    "openingTime": 42,
+    "openingLength": 89,
+    "endingTime": 1273,
+    "endingLength": 89
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793192749,
+    "durationSec": 1370,
+    "openingTime": 68,
+    "openingLength": 89,
+    "endingTime": 1293,
+    "endingLength": 59
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793794247,
+    "durationSec": 1370,
+    "openingTime": 84,
+    "openingLength": 89,
+    "endingTime": 1294,
+    "endingLength": 59
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794401345,
+    "durationSec": 1370
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794992325,
+    "durationSec": 1370
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795595931,
+    "durationSec": 1370
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796214017,
+    "durationSec": 1370
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796831159,
+    "durationSec": 1370
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка AniDUB",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1797413047,
+    "durationSec": 1370
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка AniStar",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123748/4fd55ad07f72f78bf9b15e435d04b281/720p?translations=false&only_episode=true&only_season=true&episode=1",
@@ -301,98 +401,6 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=59415&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1792557445,
-    "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791993377,
-    "durationSec": 1370,
-    "openingTime": 79,
-    "openingLength": 69,
-    "endingTime": 1307,
-    "endingLength": 44
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792598004,
-    "durationSec": 1370,
-    "openingTime": 42,
-    "openingLength": 89,
-    "endingTime": 1273,
-    "endingLength": 89
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793192749,
-    "durationSec": 1370,
-    "openingTime": 68,
-    "openingLength": 89,
-    "endingTime": 1293,
-    "endingLength": 59
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793794247,
-    "durationSec": 1370
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794401345,
-    "durationSec": 1370
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794992325,
-    "durationSec": 1370
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795595931,
-    "durationSec": 1370
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1796214017,
-    "durationSec": 1370
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=9",
-    "date": 1796831159,
-    "durationSec": 1370
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123776/14002c1ebdbaefa6dfad34394322661d/720p?translations=false&only_episode=true&only_season=true&episode=10",
-    "date": 1797413047,
     "durationSec": 0
   },
   {

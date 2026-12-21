@@ -210,6 +210,14 @@
     "durationSec": 1398
   },
   {
+    "episode": 27,
+    "dub": "Озвучка Animy",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/119356/70729c2521d9c743cd0bf7d44c996d87/720p?translations=false&only_episode=true&only_season=true&episode=27",
+    "date": 1797685573,
+    "durationSec": 977
+  },
+  {
     "episode": 1,
     "dub": "Озвучка AniStar",
     "player": "Плеер Kodik",
@@ -522,6 +530,16 @@
     "endingLength": 189
   },
   {
+    "episode": 27,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/119409/36eb138775e83cbcbc7e727d9b7e48ed/720p?translations=false&only_episode=true&only_season=true&episode=27",
+    "date": 1797668168,
+    "durationSec": 1246,
+    "endingTime": 1145,
+    "endingLength": 89
+  },
+  {
     "episode": 1,
     "dub": "Озвучка AniStar",
     "player": "Плеер CVH",
@@ -757,7 +775,17 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=64398&episode=26&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1797069052,
-    "durationSec": 1693
+    "durationSec": 1693,
+    "endingTime": 1566,
+    "endingLength": 64
+  },
+  {
+    "episode": 27,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=64398&episode=27&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1797665823,
+    "durationSec": 1035
   },
   {
     "episode": 1,
@@ -968,6 +996,14 @@
     "durationSec": 1693
   },
   {
+    "episode": 27,
+    "dub": "Озвучка AniMy / RuChiMe",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=64398&episode=27&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
+    "date": 1797697572,
+    "durationSec": 1002
+  },
+  {
     "episode": 1,
     "dub": "Озвучка AnimeVost",
     "player": "Плеер CVH",
@@ -1174,6 +1210,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64398&episode=26&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
     "date": 1797094887,
     "durationSec": 1804
+  },
+  {
+    "episode": 27,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=64398&episode=27&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1797704495,
+    "durationSec": 1034
   },
   {
     "episode": 1,
@@ -1555,7 +1599,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=HORIZON&anime_id=64398&episode=14&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+HORIZON",
     "date": 1790269359,
-    "durationSec": 1271
+    "durationSec": 1271,
+    "openingTime": 0,
+    "openingLength": 99,
+    "endingTime": 1208,
+    "endingLength": 54
   },
   {
     "episode": 15,
