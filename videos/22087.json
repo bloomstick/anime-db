@@ -53,7 +53,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123105/9297fa0b3a24d0e838aca1f7f0fbc5e3/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1794648888,
-    "durationSec": 0
+    "durationSec": 1431
   },
   {
     "episode": 8,
@@ -85,6 +85,14 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123105/9297fa0b3a24d0e838aca1f7f0fbc5e3/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1797070116,
+    "durationSec": 1431
+  },
+  {
+    "episode": 12,
+    "dub": "Субтитры Crunchyroll",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123105/9297fa0b3a24d0e838aca1f7f0fbc5e3/720p?translations=false&only_episode=true&only_season=true&episode=12",
+    "date": 1797680992,
     "durationSec": 0
   },
   {
@@ -165,6 +173,22 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=SubVost&anime_id=63157&episode=10&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+SubVost",
     "date": 1796487362,
+    "durationSec": 0
+  },
+  {
+    "episode": 11,
+    "dub": "Субтитры SubVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=SubVost&anime_id=63157&episode=11&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+SubVost",
+    "date": 1797624148,
+    "durationSec": 0
+  },
+  {
+    "episode": 12,
+    "dub": "Субтитры SubVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=SubVost&anime_id=63157&episode=12&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+SubVost",
+    "date": 1797644992,
     "durationSec": 0
   }
 ]

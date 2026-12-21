@@ -878,7 +878,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/121933/7db5cb28e289c91dc5af5087a8649a67/720p?translations=false&only_episode=true&only_season=true&episode=15",
     "date": 1792596540,
-    "durationSec": 1217
+    "durationSec": 1217,
+    "openingTime": 0,
+    "openingLength": 99,
+    "endingTime": 1115,
+    "endingLength": 89
   },
   {
     "episode": 16,

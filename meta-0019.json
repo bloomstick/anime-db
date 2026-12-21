@@ -1,86 +1,5 @@
 [
   {
-    "id": 22745,
-    "slugUrl": "dream:22745",
-    "name": "Проект А-ко",
-    "rusName": "Проект А-ко",
-    "engName": "Księżniczka z Alfa Sydney",
-    "coverUrl": "",
-    "coverFallbackUrl": "",
-    "status": "released",
-    "sourceTag": "dream",
-    "rating": 6.83333333320834,
-    "votes": 24,
-    "typeLabel": "movie",
-    "year": "1986",
-    "seasonIndex": 2,
-    "ageRating": "R+",
-    "description": "",
-    "genres": [
-      "Экшен",
-      "Приключения",
-      "Комедия",
-      "Фантастика",
-      "Меха",
-      "Супер сила"
-    ],
-    "genreIds": [
-      1,
-      2,
-      4,
-      24,
-      18,
-      31
-    ],
-    "tags": [],
-    "tagIds": [],
-    "anotherName": "",
-    "ruNames": [
-      "Проект А-ко"
-    ],
-    "enNames": [
-      "Księżniczka z Alfa Sydney",
-      "Project A-ko",
-      "Project A-ko: Contains Nudity",
-      "Project Aiko",
-      "Project Ako",
-      "Projecte A-ko",
-      "Projekt A-ko",
-      "Proyecto A-Ko",
-      "Proyecto A-ko",
-      "Super Nova",
-      "pako",
-      "projectako"
-    ],
-    "shikimoriId": 212,
-    "malId": 212,
-    "isAgeRestricted": true,
-    "isLicensed": false,
-    "blockedIn": [],
-    "licenseNameRu": "",
-    "licensors": [],
-    "producers": [
-      "appp",
-      "arts pro",
-      "discotek media",
-      "soeishinsha",
-      "sōeishinsha"
-    ],
-    "updatedAtSec": 1674776125,
-    "lastAirDateSec": 519739200,
-    "bannerUrl": "",
-    "studio": "APPP",
-    "director": "Нисидзима Кацухико",
-    "sourceWork": "Оригинальная идея",
-    "releaseDate": "1986-01-01",
-    "episodeDates": [
-      1674776125
-    ],
-    "totalEpisodes": 1,
-    "airedEpisodes": 1,
-    "yummyAlias": "proekt-a-ko-film"
-  },
-  {
     "id": 22746,
     "slugUrl": "dream:22746",
     "name": "Меццо: Игра со смертью",
@@ -42074,5 +41993,73 @@
     "totalEpisodes": 12,
     "airedEpisodes": 12,
     "yummyAlias": "udar-krovi-ova-4"
+  },
+  {
+    "id": 23802,
+    "slugUrl": "dream:23802",
+    "name": "Мастера Меча Онлайн: Алисизация — Война в Подмирье. Отражение",
+    "rusName": "Мастера Меча Онлайн: Алисизация — Война в Подмирье. Отражение",
+    "engName": "Sword Art Online: Alicization Recap",
+    "coverUrl": "",
+    "coverFallbackUrl": "",
+    "status": "released",
+    "sourceTag": "dream",
+    "rating": 7.98828124989456,
+    "votes": 256,
+    "typeLabel": "special",
+    "year": "2019",
+    "seasonIndex": 4,
+    "ageRating": "R-17+",
+    "description": "Полноигровой шлем запирает тысячи игроков внутри виртуальной твердыни Айнкрад: гибель в игре означает гибель в настоящем мире. Кирито и Асуна выходят из этой ловушки, но новые миры франшизы — от Плавучего града до фронтов Алисизации — снова ставят их жизни на кон. Сериал, спин-оффы и фильмы рисуют игры, где виртуальность дороже любой настоящей жизни.",
+    "genres": [
+      "Экшен",
+      "Приключения",
+      "Фэнтези"
+    ],
+    "genreIds": [
+      1,
+      2,
+      10
+    ],
+    "tags": [],
+    "tagIds": [],
+    "anotherName": "Sword Art Online: Alicization Recap / Sword Art Online: Alicization - War of Underworld Episode 0",
+    "ruNames": [
+      "Мастера Меча Онлайн: Алисизация — Война в Подмирье. Отражение"
+    ],
+    "enNames": [
+      "Sword Art Online: Alicization Recap",
+      "Sword Art Online: Alicization - War of Underworld Episode 0",
+      "Sword Art Online: Alicization - Reflection",
+      "Sword Art Online: Alicization - War of Underworld - Zenhansen Soushuuhen Tokuban “Reflection”",
+      "Sword Art Online: Alicization - War of Underworld - Zenhansen Sōshūhen Tokuban “Reflection”",
+      "Sword Art Online: Alicization Episode 24.5",
+      "ソードアート・オンライン アリシゼーション War of Underworld 前半戦総集編特番「リフレクション」",
+      "ソードアート・オンライン アリシゼーション リフレクション"
+    ],
+    "shikimoriId": 40489,
+    "malId": 40489,
+    "isAgeRestricted": true,
+    "isLicensed": false,
+    "blockedIn": [],
+    "licenseNameRu": "",
+    "licensors": [],
+    "producers": [
+      "aniplex",
+      "egg firm"
+    ],
+    "updatedAtSec": 1758479216,
+    "lastAirDateSec": 1570363200,
+    "bannerUrl": "",
+    "studio": "A-1 Pictures",
+    "director": "",
+    "sourceWork": "Ранобэ",
+    "releaseDate": "2019-01-01",
+    "episodeDates": [
+      1758479216
+    ],
+    "totalEpisodes": 1,
+    "airedEpisodes": 1,
+    "yummyAlias": "mastera-mecha-onlayn-alisizatsiya-voyna-podmire-otrazhenie"
   }
 ]

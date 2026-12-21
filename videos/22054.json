@@ -360,6 +360,14 @@
     "durationSec": 1448
   },
   {
+    "episode": 46,
+    "dub": "Субтитры SubVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=SubVost&anime_id=63042&episode=46&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+SubVost",
+    "date": 1797864793,
+    "durationSec": 0
+  },
+  {
     "episode": 24,
     "dub": "Субтитры AhsataNikaer",
     "player": "Плеер CVH",
@@ -720,6 +728,14 @@
     "durationSec": 0
   },
   {
+    "episode": 46,
+    "dub": "Субтитры AhsataNikaer",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AhsataNikaer&anime_id=63042&episode=46&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+AhsataNikaer",
+    "date": 1797754940,
+    "durationSec": 0
+  },
+  {
     "episode": 1,
     "dub": "Субтитры Crunchyroll",
     "player": "Плеер Kodik",
@@ -953,7 +969,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/117190/c0a3527c2d0ba89e8668bcb5cc964da3/720p?translations=false&only_episode=true&only_season=true&episode=21",
     "date": 1782114892,
-    "durationSec": 1448
+    "durationSec": 1448,
+    "openingTime": 116,
+    "openingLength": 89,
+    "endingTime": 1328,
+    "endingLength": 89
   },
   {
     "episode": 22,
