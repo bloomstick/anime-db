@@ -798,7 +798,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123195/8ade4a470e19fb4468710f9d2a492970/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1797862443,
-    "durationSec": 1452
+    "durationSec": 1452,
+    "endingTime": 1432,
+    "endingLength": 19
   },
   {
     "episode": 1,
@@ -1073,7 +1075,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123224/0ce8a655c5969e2c7d7565ef8069bd12/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1797798313,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "openingTime": 260,
+    "openingLength": 69,
+    "endingTime": 1339,
+    "endingLength": 89
   },
   {
     "episode": 1,
@@ -1636,7 +1642,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=DEEP&anime_id=61967&episode=12&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+DEEP",
     "date": 1797758890,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "openingTime": 259,
+    "openingLength": 89,
+    "endingTime": 1363,
+    "endingLength": 49
   },
   {
     "episode": 1,
@@ -1756,7 +1766,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123260/1f47b5e9a090f94b5bbeadec4aa6e500/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1797231480,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "endingTime": 1334,
+    "endingLength": 19
   },
   {
     "episode": 12,
@@ -1899,6 +1911,14 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Mirano&anime_id=61967&episode=9&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+Mirano",
     "date": 1797503665,
+    "durationSec": 0
+  },
+  {
+    "episode": 10,
+    "dub": "Дубляж Mirano",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Mirano&anime_id=61967&episode=10&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+Mirano",
+    "date": 1797965911,
     "durationSec": 0
   },
   {

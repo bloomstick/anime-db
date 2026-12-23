@@ -63,7 +63,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123214/9956b43c8347b3f08c410ae8a0fb1e5b/720p?translations=false&only_episode=true&only_season=true&episode=6",
     "date": 1794162931,
-    "durationSec": 1415
+    "durationSec": 1415,
+    "openingTime": 40,
+    "openingLength": 89,
+    "endingTime": 1190,
+    "endingLength": 99
   },
   {
     "episode": 7,
@@ -512,7 +516,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123262/13b042aff6543f390a2a6b39f0eeb35c/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1797848699,
-    "durationSec": 0
+    "durationSec": 1415
   },
   {
     "episode": 1,
@@ -802,7 +806,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=16e19686b3a90827e33539e1898db4&translation=340&season=2&episode=11&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881931,
-    "durationSec": 0,
+    "durationSec": 1417,
     "translationId": 340
   },
   {
@@ -1447,7 +1451,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123306/386622e2400ec0b6c5a74b4d38aedf63/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1797785467,
-    "durationSec": 0
+    "durationSec": 1438
   },
   {
     "episode": 8,
@@ -1455,7 +1459,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123306/386622e2400ec0b6c5a74b4d38aedf63/720p?translations=false&only_episode=true&only_season=true&episode=8",
     "date": 1797856946,
-    "durationSec": 0
+    "durationSec": 1438
   },
   {
     "episode": 1,
