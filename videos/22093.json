@@ -432,6 +432,15 @@
   {
     "episode": 1,
     "dub": "Озвучка Dream Cast",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=904f6e77ffcdf82a47ce32ae0d0277&translation=215&season=2&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1797884809,
+    "durationSec": 0,
+    "translationId": 215
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Dream Cast",
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=dreamcast&anime_id=63181&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
     "date": 1791101599,
@@ -941,7 +950,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123123/9b8d0cd2dd1a3ed6040a6d4953a349e2/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1795894865,
-    "durationSec": 1392
+    "durationSec": 1392,
+    "openingTime": 129,
+    "openingLength": 89,
+    "endingTime": 1336,
+    "endingLength": 44
   },
   {
     "episode": 10,
@@ -1165,6 +1178,15 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=904f6e77ffcdf82a47ce32ae0d0277&translation=340&season=2&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1797884809,
+    "durationSec": 0,
+    "translationId": 340
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка Silver AniAge",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=1",
@@ -1234,5 +1256,23 @@
     "iframeUrl": "https://kodikplayer.com/season/123596/8ab238b045cb8bcf3b5733e7a8b18838/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1797451737,
     "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Дублированная",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=904f6e77ffcdf82a47ce32ae0d0277&translation=66&season=2&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1797884809,
+    "durationSec": 0,
+    "translationId": 66
+  },
+  {
+    "episode": 1,
+    "dub": "Субтитры",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=904f6e77ffcdf82a47ce32ae0d0277&translation=79&season=2&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1797884809,
+    "durationSec": 0,
+    "translationId": 79
   }
 ]

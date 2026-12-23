@@ -10881,7 +10881,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/107924/45485e1a6350ef4094ac304a171c5a4b/720p?translations=false&only_episode=true&only_season=true&episode=238",
     "date": 1794333495,
-    "durationSec": 1178
+    "durationSec": 1178,
+    "endingTime": 1047,
+    "endingLength": 14
   },
   {
     "episode": 239,
@@ -10889,7 +10891,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/107924/45485e1a6350ef4094ac304a171c5a4b/720p?translations=false&only_episode=true&only_season=true&episode=239",
     "date": 1794333495,
-    "durationSec": 1200
+    "durationSec": 1200,
+    "openingTime": 0,
+    "openingLength": 49,
+    "endingTime": 1070,
+    "endingLength": 14
   },
   {
     "episode": 240,
@@ -10905,7 +10911,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/107924/45485e1a6350ef4094ac304a171c5a4b/720p?translations=false&only_episode=true&only_season=true&episode=241",
     "date": 1794333495,
-    "durationSec": 1208
+    "durationSec": 1208,
+    "openingTime": 0,
+    "openingLength": 99,
+    "endingTime": 1076,
+    "endingLength": 14
   },
   {
     "episode": 242,

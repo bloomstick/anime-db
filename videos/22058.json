@@ -2452,7 +2452,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/121798/13f899a804cf6381aef617ccce4f5361/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1789577432,
-    "durationSec": 1436
+    "durationSec": 1436,
+    "openingTime": 133,
+    "openingLength": 39,
+    "endingTime": 1391,
+    "endingLength": 24
   },
   {
     "episode": 12,
@@ -2748,6 +2752,14 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Kazoku+Project&anime_id=63061&episode=23&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Kazoku+Project",
     "date": 1797411967,
+    "durationSec": 0
+  },
+  {
+    "episode": 24,
+    "dub": "Озвучка Kazoku Project",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Kazoku+Project&anime_id=63061&episode=24&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Kazoku+Project",
+    "date": 1797980295,
     "durationSec": 0
   },
   {
