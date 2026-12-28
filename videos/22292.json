@@ -204,6 +204,18 @@
     "endingLength": 89
   },
   {
+    "episode": 5,
+    "dub": "Озвучка Flowers Media",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Flowers+Media&anime_id=63832&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Flowers+Media",
+    "date": 1788114287,
+    "durationSec": 1447,
+    "openingTime": 193,
+    "openingLength": 89,
+    "endingTime": 1349,
+    "endingLength": 89
+  },
+  {
     "episode": 6,
     "dub": "Озвучка Flowers Media",
     "player": "Плеер CVH",
@@ -238,18 +250,6 @@
     "openingLength": 64,
     "endingTime": 1390,
     "endingLength": 24
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Flowers Media",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Flowers+Media&anime_id=63832&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Flowers+Media",
-    "date": 1788114287,
-    "durationSec": 1447,
-    "openingTime": 193,
-    "openingLength": 89,
-    "endingTime": 1349,
-    "endingLength": 89
   },
   {
     "episode": 9,
@@ -1416,7 +1416,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=51dd773c544b1592c5025c2992dd1d&translation=304&season=2&episode=12&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797884809,
-    "durationSec": 0,
+    "durationSec": 1432,
     "translationId": 304
   },
   {
@@ -1425,7 +1425,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=51dd773c544b1592c5025c2992dd1d&translation=304&season=2&episode=13&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797884809,
-    "durationSec": 0,
+    "durationSec": 1434,
     "translationId": 304
   },
   {
@@ -2387,6 +2387,8 @@
     "iframeUrl": "https://kodikplayer.com/season/121153/d6a80f1da843f857c2d0ca3175543ff3/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1790605934,
     "durationSec": 1432,
+    "openingTime": 101,
+    "openingLength": 54,
     "endingTime": 1247,
     "endingLength": 99
   },

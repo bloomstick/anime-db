@@ -123,7 +123,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/100182/1e893e335665b8cfe49e9b849133eb9a/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1718550025,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1324,
+    "endingLength": 89
   },
   {
     "episode": 12,
@@ -144,15 +148,6 @@
     "iframeUrl": "https://kodikplayer.com/season/100182/1e893e335665b8cfe49e9b849133eb9a/720p?translations=false&only_episode=true&only_season=true&episode=13",
     "date": 1719956244,
     "durationSec": 1420
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniDUB",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=b916b7787c375e66bee4f4fc613c53&translation=9&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1712666407,
-    "durationSec": 1420,
-    "translationId": 9
   },
   {
     "episode": 1,

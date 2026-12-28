@@ -8824,68 +8824,6 @@
     "yummyAlias": "ya-opozdal-v-tvoyu-zhizn"
   },
   {
-    "id": 19536,
-    "slugUrl": "dream:19536",
-    "name": "Всё взорвётся! Койори-чан",
-    "rusName": "Всё взорвётся! Койори-чан",
-    "engName": "Solved with a Bang! Koyori-chan",
-    "coverUrl": "",
-    "coverFallbackUrl": "",
-    "status": "ongoing",
-    "sourceTag": "dream",
-    "rating": 4.52631578931579,
-    "votes": 19,
-    "typeLabel": "ona",
-    "year": "2023",
-    "seasonIndex": 3,
-    "ageRating": "PG-13",
-    "description": "",
-    "genres": [
-      "Комедия"
-    ],
-    "genreIds": [
-      4
-    ],
-    "tags": [],
-    "tagIds": [],
-    "anotherName": "Решено на ура! Коёри",
-    "ruNames": [
-      "Всё взорвётся! Койори-чан",
-      "Всё взрывается! Коёри"
-    ],
-    "enNames": [
-      "Solved with a Bang! Koyori-chan",
-      "Решено на ура! Коёри",
-      "なんでも爆解！こよりチャン"
-    ],
-    "shikimoriId": 56993,
-    "malId": 56993,
-    "isAgeRestricted": false,
-    "isLicensed": false,
-    "blockedIn": [],
-    "licenseNameRu": "",
-    "licensors": [],
-    "producers": [],
-    "updatedAtSec": 1730116468,
-    "lastAirDateSec": 0,
-    "bannerUrl": "",
-    "studio": "Hololive Production",
-    "director": "",
-    "sourceWork": "Оригинальная идея",
-    "releaseDate": "2023-01-01",
-    "episodeDates": [
-      1730116468,
-      1730116468,
-      1730116468,
-      1730116468,
-      1730116468,
-      1730116468
-    ],
-    "totalEpisodes": 0,
-    "airedEpisodes": 6,
-    "yummyAlias": "vse-vzorvetsya-koyori-chan"
-  },
-  {
     "id": 19539,
     "slugUrl": "dream:19539",
     "name": "Детектив Пикачу: Великолепная утренняя рутина",
@@ -16149,7 +16087,7 @@
       "aniplex",
       "hayate"
     ],
-    "updatedAtSec": 1797443465,
+    "updatedAtSec": 1798048125,
     "lastAirDateSec": 0,
     "bannerUrl": "",
     "studio": "Arvo Animation",
@@ -16167,10 +16105,11 @@
       1795628490,
       1796234334,
       1796839049,
-      1797443465
+      1797443465,
+      1798048125
     ],
     "totalEpisodes": 0,
-    "airedEpisodes": 11,
+    "airedEpisodes": 12,
     "yummyAlias": "magiya-vernuvshegosya-dolzhna-bit-osobennoy-2"
   },
   {
@@ -20360,7 +20299,8 @@
     "tagIds": [],
     "anotherName": "Science SARU x MBS: Аниме-проект оригинальных короткометражек! / Ookuninushi to Sukunabikona / MOON / Panteon no Tori",
     "ruNames": [
-      "Science SARU x MBS: Крупномасштабная операция!"
+      "Science SARU x MBS: Крупномасштабная операция!",
+      "Луна"
     ],
     "enNames": [
       "Science SARU x MBS: Аниме-проект оригинальных короткометражек!",
@@ -20373,7 +20313,8 @@
       "オオクニヌシとスクナビコナ",
       "サイエンスSARU×MBS オリジナルショートアニメ大作戦!",
       "サイエンスSARU×MBS オリジナルショートアニメ大作戦！",
-      "パンテオンの鳥"
+      "パンテオンの鳥",
+      "Minna no Uta"
     ],
     "shikimoriId": 58006,
     "malId": 58006,
@@ -20383,7 +20324,9 @@
     "licenseNameRu": "",
     "licensors": [],
     "producers": [
-      "mainichi broadcasting system"
+      "mainichi broadcasting system",
+      "nhk",
+      "pony canyon"
     ],
     "updatedAtSec": 1776243740,
     "lastAirDateSec": 1711108800,
@@ -20398,7 +20341,7 @@
       1776243740,
       1776243740
     ],
-    "totalEpisodes": 4,
+    "totalEpisodes": 1,
     "airedEpisodes": 4,
     "yummyAlias": "science-saru-mbs-originalnaya-korotkometrazhnaya-anime-strategiya"
   },
@@ -25415,6 +25358,9 @@
       "unlimited produce by tms",
       "vap"
     ],
+    "officialLinks": {
+      "deep": "https://deep-ent.ru/anime/sem-smertnyh-grehov-znamenie-svyashennoj-vojny"
+    },
     "updatedAtSec": 1735476960,
     "lastAirDateSec": 1735473600,
     "bannerUrl": "",
@@ -25833,7 +25779,7 @@
     "officialLinks": {
       "deep": "https://deep-ent.ru/anime/sasaki-i-pi"
     },
-    "updatedAtSec": 1797430633,
+    "updatedAtSec": 1798035433,
     "lastAirDateSec": 0,
     "bannerUrl": "",
     "studio": "SILVER LINK.",
@@ -25851,10 +25797,11 @@
       1795615183,
       1796224107,
       1796823816,
-      1797430633
+      1797430633,
+      1798035433
     ],
     "totalEpisodes": 12,
-    "airedEpisodes": 11,
+    "airedEpisodes": 12,
     "yummyAlias": "sasaki-pi-2"
   },
   {
@@ -36987,7 +36934,7 @@
     "officialLinks": {
       "wink": "https://wink.ru/series/adskiy-uchitel-nube-year-2025"
     },
-    "updatedAtSec": 1774617581,
+    "updatedAtSec": 1758736102,
     "lastAirDateSec": 1758715200,
     "bannerUrl": "",
     "studio": "Studio Kai",
@@ -37007,23 +36954,10 @@
       1756921184,
       1757526644,
       1758130334,
-      1758736102,
-      1769379464,
-      1769379464,
-      1769379464,
-      1769812854,
-      1770326930,
-      1770915403,
-      1771871918,
-      1772215174,
-      1772694612,
-      1773494458,
-      1774106066,
-      1774617581,
-      1774617581
+      1758736102
     ],
     "totalEpisodes": 13,
-    "airedEpisodes": 26,
+    "airedEpisodes": 13,
     "yummyAlias": "adskiy-uchitel-nube-2025"
   },
   {
@@ -37955,7 +37889,7 @@
       "iqiyi",
       "soyep"
     ],
-    "updatedAtSec": 1797861811,
+    "updatedAtSec": 1798447335,
     "lastAirDateSec": 0,
     "bannerUrl": "",
     "studio": "Suoyi Technology",
@@ -38205,10 +38139,12 @@
       1796983628,
       1797242481,
       1797583230,
-      1797861811
+      1797861811,
+      1798198188,
+      1798447335
     ],
     "totalEpisodes": 300,
-    "airedEpisodes": 243,
+    "airedEpisodes": 245,
     "yummyAlias": "kontinent-sily-i-duha"
   },
   {
@@ -40291,7 +40227,7 @@
       "pony canyon"
     ],
     "officialLinks": {
-      "deep": "https://deep-ent.ru/anime/ataka-titanov"
+      "deep": "https://deep-ent.ru/anime/ataka-titanov-ova"
     },
     "updatedAtSec": 1742020750,
     "lastAirDateSec": 1731067200,
@@ -41486,5 +41422,74 @@
     "totalEpisodes": 24,
     "airedEpisodes": 24,
     "yummyAlias": "drakon-radzha-2"
+  },
+  {
+    "id": 20518,
+    "slugUrl": "dream:20518",
+    "name": "Бананя: Вокруг света",
+    "rusName": "Бананя: Вокруг света",
+    "engName": "Bananya Around the World",
+    "coverUrl": "",
+    "coverFallbackUrl": "",
+    "status": "released",
+    "sourceTag": "dream",
+    "rating": 6.32692307665384,
+    "votes": 52,
+    "typeLabel": "ona",
+    "year": "2024",
+    "seasonIndex": 4,
+    "ageRating": "G",
+    "description": "Короткие зарисовки о котятах, живущих в бананах. Их повседневные приключения — смешные и трогательные мини-истории.",
+    "genres": [],
+    "genreIds": [],
+    "tags": [],
+    "tagIds": [],
+    "anotherName": "",
+    "ruNames": [
+      "Бананя: Вокруг света"
+    ],
+    "enNames": [
+      "Bananya Around the World",
+      "ばなにゃ あらうんど ざ わーるど",
+      "Bananya : Around the World",
+      "Bananya Season 3",
+      "香蕉喵遊世界"
+    ],
+    "shikimoriId": 59666,
+    "malId": 59666,
+    "isAgeRestricted": false,
+    "isLicensed": false,
+    "blockedIn": [],
+    "licenseNameRu": "",
+    "licensors": [],
+    "producers": [
+      "dax production",
+      "tms music"
+    ],
+    "updatedAtSec": 1734417006,
+    "lastAirDateSec": 1734350400,
+    "bannerUrl": "",
+    "studio": "Lesprit",
+    "director": "Ятате Кё",
+    "sourceWork": "Оригинальная идея",
+    "releaseDate": "2024-01-01",
+    "episodeDates": [
+      1728902004,
+      1728902004,
+      1728902004,
+      1728902004,
+      1731318506,
+      1731318506,
+      1731319444,
+      1731319444,
+      1734417006,
+      1734417006,
+      1734417006,
+      1734417006,
+      1734417006
+    ],
+    "totalEpisodes": 13,
+    "airedEpisodes": 13,
+    "yummyAlias": "bananya-vokrug-sveta"
   }
 ]

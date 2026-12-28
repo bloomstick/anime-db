@@ -222,6 +222,8 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=63751&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
     "date": 1794759366,
     "durationSec": 1487,
+    "openingTime": 129,
+    "openingLength": 89,
     "endingTime": 1456,
     "endingLength": 19
   },
@@ -255,7 +257,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=63751&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
     "date": 1796574551,
-    "durationSec": 1488
+    "durationSec": 1488,
+    "openingTime": 102,
+    "openingLength": 39,
+    "endingTime": 1436,
+    "endingLength": 24
   },
   {
     "episode": 11,
@@ -395,7 +401,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123205/0ddc9e877e211d7cd31a63c05d73698c/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1797181070,
-    "durationSec": 1485
+    "durationSec": 1485,
+    "openingTime": 89,
+    "openingLength": 89,
+    "endingTime": 1340,
+    "endingLength": 19
   },
   {
     "episode": 12,
@@ -412,6 +422,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=DEEP&anime_id=63751&episode=1&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+DEEP",
     "date": 1794424199,
     "durationSec": 1445
+  },
+  {
+    "episode": 2,
+    "dub": "Субтитры DEEP",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=DEEP&anime_id=63751&episode=2&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+DEEP",
+    "date": 1794425210,
+    "durationSec": 1485
   },
   {
     "episode": 3,
@@ -444,14 +462,6 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=DEEP&anime_id=63751&episode=6&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+DEEP",
     "date": 1794424199,
     "durationSec": 1482
-  },
-  {
-    "episode": 2,
-    "dub": "Субтитры DEEP",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=DEEP&anime_id=63751&episode=2&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+DEEP",
-    "date": 1794425210,
-    "durationSec": 1485
   },
   {
     "episode": 7,
@@ -580,6 +590,86 @@
     "iframeUrl": "https://kodikplayer.com/season/125008/003560d92b0037b4bfe538a14dc5049e/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1796577167,
     "durationSec": 1487
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка ShiModzi Dub Studio",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=ShiModzi+Dub+Studio&anime_id=63751&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+ShiModzi+Dub+Studio",
+    "date": 1798326619,
+    "durationSec": 0
   },
   {
     "episode": 1,

@@ -539,7 +539,11 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9bc6fda5279189966592ec6b752abe&translation=66&season=1&episode=6&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1677776354,
     "durationSec": 1272,
-    "translationId": 66
+    "translationId": 66,
+    "openingTime": 86,
+    "openingLength": 44,
+    "endingTime": 1205,
+    "endingLength": 59
   },
   {
     "episode": 7,
@@ -548,7 +552,11 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9bc6fda5279189966592ec6b752abe&translation=66&season=1&episode=7&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1677776354,
     "durationSec": 1268,
-    "translationId": 66
+    "translationId": 66,
+    "openingTime": 68,
+    "openingLength": 39,
+    "endingTime": 1203,
+    "endingLength": 54
   },
   {
     "episode": 8,
@@ -557,7 +565,11 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9bc6fda5279189966592ec6b752abe&translation=66&season=1&episode=8&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1677776354,
     "durationSec": 1286,
-    "translationId": 66
+    "translationId": 66,
+    "openingTime": 17,
+    "openingLength": 89,
+    "endingTime": 1220,
+    "endingLength": 19
   },
   {
     "episode": 9,
@@ -584,7 +596,11 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9bc6fda5279189966592ec6b752abe&translation=66&season=1&episode=11&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1677776354,
     "durationSec": 1259,
-    "translationId": 66
+    "translationId": 66,
+    "openingTime": 0,
+    "openingLength": 139,
+    "endingTime": 1190,
+    "endingLength": 44
   },
   {
     "episode": 12,
@@ -593,7 +609,9 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=9bc6fda5279189966592ec6b752abe&translation=66&season=1&episode=12&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1677776354,
     "durationSec": 1283,
-    "translationId": 66
+    "translationId": 66,
+    "endingTime": 1215,
+    "endingLength": 19
   },
   {
     "episode": 13,
@@ -1291,6 +1309,8 @@
     "iframeUrl": "https://kodikplayer.com/season/46882/d3a610fc9bee08db0122a733c6117f75/720p?translations=false&only_episode=true&only_season=true&episode=32",
     "date": 1674827225,
     "durationSec": 1285,
+    "openingTime": 0,
+    "openingLength": 119,
     "endingTime": 1221,
     "endingLength": 54
   },
@@ -1300,7 +1320,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/46882/d3a610fc9bee08db0122a733c6117f75/720p?translations=false&only_episode=true&only_season=true&episode=33",
     "date": 1674827225,
-    "durationSec": 1245
+    "durationSec": 1245,
+    "endingTime": 1218,
+    "endingLength": 14
   },
   {
     "episode": 34,
@@ -1336,7 +1358,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/46882/d3a610fc9bee08db0122a733c6117f75/720p?translations=false&only_episode=true&only_season=true&episode=38",
     "date": 1674827225,
-    "durationSec": 1285
+    "durationSec": 1285,
+    "endingTime": 1220,
+    "endingLength": 19
   },
   {
     "episode": 39,
@@ -1380,7 +1404,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/46882/d3a610fc9bee08db0122a733c6117f75/720p?translations=false&only_episode=true&only_season=true&episode=45",
     "date": 1674827225,
-    "durationSec": 2334
+    "durationSec": 2334,
+    "endingTime": 2308,
+    "endingLength": 14
   },
   {
     "episode": 47,

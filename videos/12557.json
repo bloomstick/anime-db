@@ -97,7 +97,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/90811/aae5bc8d7d7f96433a51783d048c0a6e/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1704934419,
-    "durationSec": 1392
+    "durationSec": 1392,
+    "openingTime": 0,
+    "openingLength": 104,
+    "endingTime": 1106,
+    "endingLength": 269
   },
   {
     "episode": 10,
@@ -158,28 +162,10 @@
   {
     "episode": 1,
     "dub": "Озвучка AniStar",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=8b0476839bdc8bfc7af5296222cd17&translation=158&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1683492086,
-    "durationSec": 0,
-    "translationId": 158
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=8b0476839bdc8bfc7af5296222cd17&translation=158&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1683492086,
-    "durationSec": 0,
-    "translationId": 158
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniStar",
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=41220&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1756098248,
-    "durationSec": 0
+    "durationSec": 18982
   },
   {
     "episode": 1,
@@ -576,51 +562,6 @@
   {
     "episode": 1,
     "dub": "Озвучка ПВА ШОУ",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=8b0476839bdc8bfc7af5296222cd17&translation=259&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1694045604,
-    "durationSec": 0,
-    "translationId": 259
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка ПВА ШОУ",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=8b0476839bdc8bfc7af5296222cd17&translation=259&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1694045604,
-    "durationSec": 0,
-    "translationId": 259
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка ПВА ШОУ",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=8b0476839bdc8bfc7af5296222cd17&translation=259&season=1&episode=3&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1695164421,
-    "durationSec": 0,
-    "translationId": 259
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка ПВА ШОУ",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=8b0476839bdc8bfc7af5296222cd17&translation=259&season=1&episode=4&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1695662953,
-    "durationSec": 0,
-    "translationId": 259
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка ПВА ШОУ",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=8b0476839bdc8bfc7af5296222cd17&translation=259&season=1&episode=5&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1696113876,
-    "durationSec": 0,
-    "translationId": 259
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка ПВА ШОУ",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/94228/5f1300c6c00ed89e7f25e62a35ff1f21/720p?translations=false&only_episode=true&only_season=true&episode=1",
     "date": 1694004615,
@@ -672,32 +613,6 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/93824/9693547870f3cfd745a8b3c7adaebc5c/720p?translations=false&only_episode=true&only_season=true&episode=2",
     "date": 1692556668,
-    "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Люб. Многоголосый",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=8b0476839bdc8bfc7af5296222cd17&translation=123&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1694045604,
-    "durationSec": 0,
-    "translationId": 123
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Люб. Многоголосый",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=8b0476839bdc8bfc7af5296222cd17&translation=123&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1694045604,
-    "durationSec": 0,
-    "translationId": 123
-  },
-  {
-    "episode": 1,
-    "dub": "Субтитры Noplex Team",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/93530/c8d40cc3372abb193414b2b0a0ac4825/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1691344704,
     "durationSec": 0
   }
 ]
