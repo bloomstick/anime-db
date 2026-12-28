@@ -304,6 +304,14 @@
     "durationSec": 1113
   },
   {
+    "episode": 39,
+    "dub": "Озвучка Animy",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/118551/960219211fa742b48af6fb45f283bc4e/720p?translations=false&only_episode=true&only_season=true&episode=39",
+    "date": 1798115005,
+    "durationSec": 860
+  },
+  {
     "episode": 1,
     "dub": "Озвучка AniStar",
     "player": "Плеер Kodik",
@@ -715,7 +723,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/118565/53d9790654061d539fd05dc50842e333/720p?translations=false&only_episode=true&only_season=true&episode=35",
     "date": 1795701372,
-    "durationSec": 1372
+    "durationSec": 1372,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1269,
+    "endingLength": 89
   },
   {
     "episode": 36,
@@ -723,7 +735,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/118565/53d9790654061d539fd05dc50842e333/720p?translations=false&only_episode=true&only_season=true&episode=36",
     "date": 1796302980,
-    "durationSec": 1179
+    "durationSec": 1179,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1023,
+    "endingLength": 59
   },
   {
     "episode": 37,
@@ -742,20 +758,12 @@
     "durationSec": 1393
   },
   {
-    "episode": 7,
+    "episode": 39,
     "dub": "Озвучка AniStar",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
-    "date": 1778803001,
-    "durationSec": 1205
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
-    "date": 1779405891,
-    "durationSec": 0
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/118565/53d9790654061d539fd05dc50842e333/720p?translations=false&only_episode=true&only_season=true&episode=39",
+    "date": 1798117768,
+    "durationSec": 1151
   },
   {
     "episode": 1,
@@ -803,6 +811,22 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1779982396,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1778803001,
+    "durationSec": 1205
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1779405891,
     "durationSec": 0
   },
   {
@@ -954,6 +978,14 @@
     "durationSec": 918
   },
   {
+    "episode": 27,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=27&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1793875472,
+    "durationSec": 947
+  },
+  {
     "episode": 28,
     "dub": "Озвучка AniStar",
     "player": "Плеер CVH",
@@ -984,14 +1016,6 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=31&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1793269555,
     "durationSec": 1168
-  },
-  {
-    "episode": 27,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=27&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
-    "date": 1793875472,
-    "durationSec": 947
   },
   {
     "episode": 32,
@@ -1048,6 +1072,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=38&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1797496662,
     "durationSec": 1165
+  },
+  {
+    "episode": 39,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=61557&episode=39&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1798114990,
+    "durationSec": 912
   },
   {
     "episode": 1,
@@ -1356,6 +1388,14 @@
     "durationSec": 1137
   },
   {
+    "episode": 39,
+    "dub": "Озвучка AniMy / RuChiMe",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniMy+%2F+RuChiMe&anime_id=61557&episode=39&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniMy+%2F+RuChiMe",
+    "date": 1798098484,
+    "durationSec": 884
+  },
+  {
     "episode": 1,
     "dub": "Озвучка ПВА ШОУ",
     "player": "Плеер Kodik",
@@ -1655,7 +1695,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/118661/5fe0b802632662e4b1ea3c20687c027c/720p?translations=false&only_episode=true&only_season=true&episode=37",
     "date": 1797874360,
-    "durationSec": 0
+    "durationSec": 963
   },
   {
     "episode": 1,
@@ -1842,14 +1882,6 @@
     "durationSec": 944
   },
   {
-    "episode": 26,
-    "dub": "Озвучка ПВА ШОУ",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=26&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
-    "date": 1790756776,
-    "durationSec": 890
-  },
-  {
     "episode": 24,
     "dub": "Озвучка ПВА ШОУ",
     "player": "Плеер CVH",
@@ -1866,20 +1898,12 @@
     "durationSec": 930
   },
   {
-    "episode": 29,
+    "episode": 26,
     "dub": "Озвучка ПВА ШОУ",
     "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=29&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
-    "date": 1792937838,
-    "durationSec": 920
-  },
-  {
-    "episode": 30,
-    "dub": "Озвучка ПВА ШОУ",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=30&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
-    "date": 1793034692,
-    "durationSec": 889
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=26&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
+    "date": 1790756776,
+    "durationSec": 890
   },
   {
     "episode": 27,
@@ -1896,6 +1920,22 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=28&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
     "date": 1793270549,
     "durationSec": 904
+  },
+  {
+    "episode": 29,
+    "dub": "Озвучка ПВА ШОУ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=29&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
+    "date": 1792937838,
+    "durationSec": 920
+  },
+  {
+    "episode": 30,
+    "dub": "Озвучка ПВА ШОУ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=30&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
+    "date": 1793034692,
+    "durationSec": 889
   },
   {
     "episode": 31,
@@ -1927,6 +1967,30 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=34&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
     "date": 1796715623,
+    "durationSec": 0
+  },
+  {
+    "episode": 35,
+    "dub": "Озвучка ПВА ШОУ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=35&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
+    "date": 1798210749,
+    "durationSec": 0
+  },
+  {
+    "episode": 36,
+    "dub": "Озвучка ПВА ШОУ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=36&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
+    "date": 1798210345,
+    "durationSec": 0
+  },
+  {
+    "episode": 37,
+    "dub": "Озвучка ПВА ШОУ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3&anime_id=61557&episode=37&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9F%D0%92%D0%90+%D0%A8%D0%9E%D0%A3",
+    "date": 1798209919,
     "durationSec": 0
   },
   {

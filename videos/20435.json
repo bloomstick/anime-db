@@ -3131,7 +3131,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/111690/f0d4bb37a37940c4343a2880df8a825f/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1759396433,
-    "durationSec": 1440
+    "durationSec": 1440,
+    "openingTime": 70,
+    "openingLength": 89,
+    "endingTime": 1338,
+    "endingLength": 24
   },
   {
     "episode": 13,
@@ -3283,7 +3287,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/112009/e861205225b18ba7e62782b241e1c7a2/720p?translations=false&only_episode=true&only_season=true&episode=4",
     "date": 1757573982,
-    "durationSec": 1440
+    "durationSec": 1440,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1341,
+    "endingLength": 29
   },
   {
     "episode": 5,
@@ -4163,51 +4171,11 @@
     "durationSec": 0
   },
   {
-    "episode": 1,
-    "dub": "Озвучка DOBROVOICE",
+    "episode": 10,
+    "dub": "Озвучка TapTapDub",
     "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/112062/0f2c00f155443514a42b3ae20b16247b/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1752561977,
-    "durationSec": 1445
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка DOBROVOICE",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/112062/0f2c00f155443514a42b3ae20b16247b/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1753685397,
-    "durationSec": 0
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка DOBROVOICE",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/112062/0f2c00f155443514a42b3ae20b16247b/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1756363501,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка DOBROVOICE",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/112062/0f2c00f155443514a42b3ae20b16247b/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1757921515,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка DOBROVOICE",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/112062/0f2c00f155443514a42b3ae20b16247b/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1778754327,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка DOBROVOICE",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/112062/0f2c00f155443514a42b3ae20b16247b/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1778841990,
+    "iframeUrl": "https://kodikplayer.com/season/112062/0f2c00f155443514a42b3ae20b16247b/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1797544979,
     "durationSec": 0
   }
 ]

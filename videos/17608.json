@@ -178,6 +178,18 @@
     "endingLength": 89
   },
   {
+    "episode": 16,
+    "dub": "Озвучка РуАниме / DEEP",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92711/9ebfe50b6715709e39ff95747b862b43/720p?translations=false&only_episode=true&only_season=true&episode=16",
+    "date": 1732192003,
+    "durationSec": 1253,
+    "openingTime": 0,
+    "openingLength": 134,
+    "endingTime": 1116,
+    "endingLength": 119
+  },
+  {
     "episode": 17,
     "dub": "Озвучка РуАниме / DEEP",
     "player": "Плеер Kodik",
@@ -199,6 +211,30 @@
     "openingTime": 0,
     "openingLength": 169,
     "endingTime": 1110,
+    "endingLength": 114
+  },
+  {
+    "episode": 19,
+    "dub": "Озвучка РуАниме / DEEP",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92711/9ebfe50b6715709e39ff95747b862b43/720p?translations=false&only_episode=true&only_season=true&episode=19",
+    "date": 1732192003,
+    "durationSec": 1235,
+    "openingTime": 0,
+    "openingLength": 124,
+    "endingTime": 1099,
+    "endingLength": 119
+  },
+  {
+    "episode": 20,
+    "dub": "Озвучка РуАниме / DEEP",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92711/9ebfe50b6715709e39ff95747b862b43/720p?translations=false&only_episode=true&only_season=true&episode=20",
+    "date": 1732192003,
+    "durationSec": 1212,
+    "openingTime": 0,
+    "openingLength": 134,
+    "endingTime": 1077,
     "endingLength": 114
   },
   {
@@ -451,42 +487,6 @@
     "openingTime": 0,
     "openingLength": 124,
     "endingTime": 1124,
-    "endingLength": 114
-  },
-  {
-    "episode": 16,
-    "dub": "Озвучка РуАниме / DEEP",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/92711/9ebfe50b6715709e39ff95747b862b43/720p?translations=false&only_episode=true&only_season=true&episode=16",
-    "date": 1732192003,
-    "durationSec": 1253,
-    "openingTime": 0,
-    "openingLength": 134,
-    "endingTime": 1116,
-    "endingLength": 119
-  },
-  {
-    "episode": 19,
-    "dub": "Озвучка РуАниме / DEEP",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/92711/9ebfe50b6715709e39ff95747b862b43/720p?translations=false&only_episode=true&only_season=true&episode=19",
-    "date": 1732192003,
-    "durationSec": 1235,
-    "openingTime": 0,
-    "openingLength": 124,
-    "endingTime": 1099,
-    "endingLength": 119
-  },
-  {
-    "episode": 20,
-    "dub": "Озвучка РуАниме / DEEP",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/92711/9ebfe50b6715709e39ff95747b862b43/720p?translations=false&only_episode=true&only_season=true&episode=20",
-    "date": 1732192003,
-    "durationSec": 1212,
-    "openingTime": 0,
-    "openingLength": 134,
-    "endingTime": 1077,
     "endingLength": 114
   },
   {
@@ -2199,7 +2199,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/92711/9ebfe50b6715709e39ff95747b862b43/720p?translations=false&only_episode=true&only_season=true&episode=184",
     "date": 1797949087,
-    "durationSec": 1240
+    "durationSec": 1240,
+    "openingTime": 0,
+    "openingLength": 139,
+    "endingTime": 1220,
+    "endingLength": 19
   },
   {
     "episode": 1,
@@ -2639,7 +2643,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1307,
     "translationId": 260
   },
   {
@@ -2648,7 +2652,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1305,
     "translationId": 260
   },
   {
@@ -2657,7 +2661,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=3&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1298,
     "translationId": 260
   },
   {
@@ -2666,7 +2670,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=4&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1269,
     "translationId": 260
   },
   {
@@ -2675,7 +2679,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=5&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1307,
     "translationId": 260
   },
   {
@@ -2684,7 +2688,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=6&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1307,
     "translationId": 260
   },
   {
@@ -2693,7 +2697,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=7&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1295,
     "translationId": 260
   },
   {
@@ -2702,7 +2706,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=8&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1315,
     "translationId": 260
   },
   {
@@ -2711,7 +2715,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=9&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1304,
     "translationId": 260
   },
   {
@@ -2720,7 +2724,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=10&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1330,
     "translationId": 260
   },
   {
@@ -2729,7 +2733,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=11&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1256,
     "translationId": 260
   },
   {
@@ -2738,7 +2742,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=12&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1275,
     "translationId": 260
   },
   {
@@ -2747,7 +2751,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=13&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1290,
     "translationId": 260
   },
   {
@@ -2756,7 +2760,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=14&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1329,
     "translationId": 260
   },
   {
@@ -2765,7 +2769,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=15&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1314,
     "translationId": 260
   },
   {
@@ -2819,7 +2823,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=21&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1294,
     "translationId": 260
   },
   {
@@ -2828,7 +2832,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=22&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1273,
     "translationId": 260
   },
   {
@@ -2837,7 +2841,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=23&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1269,
     "translationId": 260
   },
   {
@@ -2846,7 +2850,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=24&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1282,
     "translationId": 260
   },
   {
@@ -2855,7 +2859,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=25&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1272,
     "translationId": 260
   },
   {
@@ -2864,7 +2868,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=26&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1261,
     "translationId": 260
   },
   {
@@ -2873,7 +2877,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=27&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1285,
     "translationId": 260
   },
   {
@@ -2882,7 +2886,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=28&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1291,
     "translationId": 260
   },
   {
@@ -2891,7 +2895,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=29&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1274,
     "translationId": 260
   },
   {
@@ -2900,7 +2904,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=30&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1295,
     "translationId": 260
   },
   {
@@ -2909,7 +2913,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=31&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1329,
     "translationId": 260
   },
   {
@@ -2918,7 +2922,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=32&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1288,
     "translationId": 260
   },
   {
@@ -2927,7 +2931,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=33&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1280,
     "translationId": 260
   },
   {
@@ -2936,7 +2940,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=34&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1316,
     "translationId": 260
   },
   {
@@ -2945,7 +2949,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=35&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1328,
     "translationId": 260
   },
   {
@@ -2954,7 +2958,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=36&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1274,
     "translationId": 260
   },
   {
@@ -2963,7 +2967,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=37&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1258,
     "translationId": 260
   },
   {
@@ -2972,7 +2976,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=38&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1321,
     "translationId": 260
   },
   {
@@ -2981,7 +2985,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=39&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1304,
     "translationId": 260
   },
   {
@@ -2990,7 +2994,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=40&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1297,
     "translationId": 260
   },
   {
@@ -2999,7 +3003,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=41&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1318,
     "translationId": 260
   },
   {
@@ -3008,7 +3012,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=42&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1311,
     "translationId": 260
   },
   {
@@ -3017,7 +3021,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=43&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1288,
     "translationId": 260
   },
   {
@@ -3026,7 +3030,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=44&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1276,
     "translationId": 260
   },
   {
@@ -3035,7 +3039,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=45&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1310,
     "translationId": 260
   },
   {
@@ -3044,7 +3048,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=46&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1351,
     "translationId": 260
   },
   {
@@ -3053,7 +3057,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=47&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1286,
     "translationId": 260
   },
   {
@@ -3062,7 +3066,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=48&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1284,
     "translationId": 260
   },
   {
@@ -3071,7 +3075,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=49&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1350,
     "translationId": 260
   },
   {
@@ -3080,7 +3084,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=50&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1286,
     "translationId": 260
   },
   {
@@ -3089,7 +3093,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=51&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1315,
     "translationId": 260
   },
   {
@@ -3098,7 +3102,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=52&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1317,
     "translationId": 260
   },
   {
@@ -3107,7 +3111,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=53&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1281,
     "translationId": 260
   },
   {
@@ -3116,7 +3120,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=54&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1279,
     "translationId": 260
   },
   {
@@ -3125,7 +3129,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=55&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1281,
     "translationId": 260
   },
   {
@@ -3134,7 +3138,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=56&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1310,
     "translationId": 260
   },
   {
@@ -3143,7 +3147,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=57&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1309,
     "translationId": 260
   },
   {
@@ -3152,7 +3156,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=58&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1269,
     "translationId": 260
   },
   {
@@ -3161,7 +3165,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=59&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1283,
     "translationId": 260
   },
   {
@@ -3170,7 +3174,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=60&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1339,
     "translationId": 260
   },
   {
@@ -3179,7 +3183,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=61&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1273,
     "translationId": 260
   },
   {
@@ -3188,7 +3192,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=62&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1268,
     "translationId": 260
   },
   {
@@ -3197,7 +3201,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=63&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1313,
     "translationId": 260
   },
   {
@@ -3206,7 +3210,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=64&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1286,
     "translationId": 260
   },
   {
@@ -3215,7 +3219,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=65&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1343,
     "translationId": 260
   },
   {
@@ -3224,7 +3228,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=66&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1324,
     "translationId": 260
   },
   {
@@ -3233,7 +3237,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=67&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1322,
     "translationId": 260
   },
   {
@@ -3242,7 +3246,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=68&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1302,
     "translationId": 260
   },
   {
@@ -3251,7 +3255,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=69&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1323,
     "translationId": 260
   },
   {
@@ -3260,7 +3264,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=70&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1341,
     "translationId": 260
   },
   {
@@ -3269,7 +3273,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=71&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1299,
     "translationId": 260
   },
   {
@@ -3278,7 +3282,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=72&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1351,
     "translationId": 260
   },
   {
@@ -3287,7 +3291,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=73&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1338,
     "translationId": 260
   },
   {
@@ -3296,7 +3300,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=74&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1279,
     "translationId": 260
   },
   {
@@ -3305,7 +3309,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=75&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1304,
     "translationId": 260
   },
   {
@@ -3314,7 +3318,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=76&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1324,
     "translationId": 260
   },
   {
@@ -3323,7 +3327,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=77&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1314,
     "translationId": 260
   },
   {
@@ -3332,7 +3336,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=78&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1337,
     "translationId": 260
   },
   {
@@ -3341,7 +3345,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=79&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1309,
     "translationId": 260
   },
   {
@@ -3350,7 +3354,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=80&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1288,
     "translationId": 260
   },
   {
@@ -3359,7 +3363,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=81&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1290,
     "translationId": 260
   },
   {
@@ -3368,7 +3372,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=82&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1260,
     "translationId": 260
   },
   {
@@ -3377,7 +3381,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=83&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1290,
     "translationId": 260
   },
   {
@@ -3386,7 +3390,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=84&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1301,
     "translationId": 260
   },
   {
@@ -3395,7 +3399,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=85&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1289,
     "translationId": 260
   },
   {
@@ -3404,7 +3408,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=86&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1297,
     "translationId": 260
   },
   {
@@ -3413,7 +3417,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=87&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1260,
     "translationId": 260
   },
   {
@@ -3422,7 +3426,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=88&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1291,
     "translationId": 260
   },
   {
@@ -3431,7 +3435,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=89&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1275,
     "translationId": 260
   },
   {
@@ -3440,7 +3444,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=90&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1300,
     "translationId": 260
   },
   {
@@ -3449,7 +3453,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=91&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1274,
     "translationId": 260
   },
   {
@@ -3458,7 +3462,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=92&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1293,
     "translationId": 260
   },
   {
@@ -3467,7 +3471,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=93&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1291,
     "translationId": 260
   },
   {
@@ -3476,7 +3480,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=94&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1291,
     "translationId": 260
   },
   {
@@ -3485,7 +3489,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=95&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1290,
     "translationId": 260
   },
   {
@@ -3494,7 +3498,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=96&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1274,
     "translationId": 260
   },
   {
@@ -3503,7 +3507,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=97&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1275,
     "translationId": 260
   },
   {
@@ -3512,7 +3516,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=98&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1272,
     "translationId": 260
   },
   {
@@ -3521,7 +3525,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=99&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1345,
     "translationId": 260
   },
   {
@@ -3530,7 +3534,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=100&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1556,
     "translationId": 260
   },
   {
@@ -3539,7 +3543,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=101&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1264,
     "translationId": 260
   },
   {
@@ -3548,7 +3552,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=102&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1309,
     "translationId": 260
   },
   {
@@ -3557,7 +3561,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=103&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1342,
     "translationId": 260
   },
   {
@@ -3566,7 +3570,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=104&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1260,
     "translationId": 260
   },
   {
@@ -3575,7 +3579,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=105&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1287,
     "translationId": 260
   },
   {
@@ -3584,7 +3588,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=106&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1282,
     "translationId": 260
   },
   {
@@ -3593,7 +3597,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=107&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1335,
     "translationId": 260
   },
   {
@@ -3602,7 +3606,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=108&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1317,
     "translationId": 260
   },
   {
@@ -3611,7 +3615,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=109&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1398,
     "translationId": 260
   },
   {
@@ -3620,7 +3624,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=110&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1292,
     "translationId": 260
   },
   {
@@ -3629,7 +3633,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=111&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1299,
     "translationId": 260
   },
   {
@@ -3638,7 +3642,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=112&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1308,
     "translationId": 260
   },
   {
@@ -3647,7 +3651,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=113&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1325,
     "translationId": 260
   },
   {
@@ -3656,7 +3660,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=114&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1320,
     "translationId": 260
   },
   {
@@ -3665,7 +3669,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=115&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1340,
     "translationId": 260
   },
   {
@@ -3674,7 +3678,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=116&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1333,
     "translationId": 260
   },
   {
@@ -3683,7 +3687,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=117&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1287,
     "translationId": 260
   },
   {
@@ -3692,7 +3696,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=118&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1304,
     "translationId": 260
   },
   {
@@ -3701,7 +3705,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=119&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1323,
     "translationId": 260
   },
   {
@@ -3710,7 +3714,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=120&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1290,
     "translationId": 260
   },
   {
@@ -3719,7 +3723,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=121&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1288,
     "translationId": 260
   },
   {
@@ -3728,7 +3732,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=122&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1322,
     "translationId": 260
   },
   {
@@ -3737,7 +3741,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=123&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1305,
     "translationId": 260
   },
   {
@@ -3746,7 +3750,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=124&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1306,
     "translationId": 260
   },
   {
@@ -3755,7 +3759,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=125&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1292,
     "translationId": 260
   },
   {
@@ -3764,7 +3768,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=126&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1300,
     "translationId": 260
   },
   {
@@ -3773,7 +3777,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=127&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1346,
     "translationId": 260
   },
   {
@@ -3782,7 +3786,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=128&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1317,
     "translationId": 260
   },
   {
@@ -3791,7 +3795,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=129&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1313,
     "translationId": 260
   },
   {
@@ -3800,7 +3804,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=130&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1286,
     "translationId": 260
   },
   {
@@ -3809,7 +3813,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=131&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1306,
     "translationId": 260
   },
   {
@@ -3818,7 +3822,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=132&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1296,
     "translationId": 260
   },
   {
@@ -3827,7 +3831,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=133&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1343,
     "translationId": 260
   },
   {
@@ -3836,7 +3840,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=134&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1291,
     "translationId": 260
   },
   {
@@ -3845,7 +3849,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=135&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1288,
     "translationId": 260
   },
   {
@@ -3854,7 +3858,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=136&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1289,
     "translationId": 260
   },
   {
@@ -3863,7 +3867,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=137&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1322,
     "translationId": 260
   },
   {
@@ -3872,7 +3876,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=138&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1280,
     "translationId": 260
   },
   {
@@ -3881,7 +3885,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=139&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1312,
     "translationId": 260
   },
   {
@@ -3890,7 +3894,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=140&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1345,
     "translationId": 260
   },
   {
@@ -3899,7 +3903,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=141&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1325,
     "translationId": 260
   },
   {
@@ -3908,7 +3912,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=142&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1315,
     "translationId": 260
   },
   {
@@ -3917,7 +3921,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=143&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1275,
     "translationId": 260
   },
   {
@@ -3926,7 +3930,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=144&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1273,
     "translationId": 260
   },
   {
@@ -3935,7 +3939,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=145&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1222,
     "translationId": 260
   },
   {
@@ -3953,7 +3957,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=147&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1208,
     "translationId": 260
   },
   {
@@ -3962,7 +3966,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=148&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1228,
     "translationId": 260
   },
   {
@@ -3971,7 +3975,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=149&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1253,
     "translationId": 260
   },
   {
@@ -3980,7 +3984,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=150&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1227,
     "translationId": 260
   },
   {
@@ -4025,7 +4029,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=155&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1243,
     "translationId": 260
   },
   {
@@ -4034,7 +4038,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=156&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1210,
     "translationId": 260
   },
   {
@@ -4043,7 +4047,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=157&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1071,
     "translationId": 260
   },
   {
@@ -4052,7 +4056,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=158&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1042,
     "translationId": 260
   },
   {
@@ -4061,7 +4065,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=159&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1076,
     "translationId": 260
   },
   {
@@ -4070,7 +4074,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=160&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1228,
     "translationId": 260
   },
   {
@@ -4079,7 +4083,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=161&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1229,
     "translationId": 260
   },
   {
@@ -4088,7 +4092,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=162&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1260,
     "translationId": 260
   },
   {
@@ -4097,7 +4101,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=163&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1096,
     "translationId": 260
   },
   {
@@ -4106,7 +4110,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=164&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1075,
     "translationId": 260
   },
   {
@@ -4115,7 +4119,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=165&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1133,
     "translationId": 260
   },
   {
@@ -4124,7 +4128,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=166&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1104,
     "translationId": 260
   },
   {
@@ -4133,7 +4137,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=167&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1222,
     "translationId": 260
   },
   {
@@ -4142,7 +4146,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=168&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1206,
     "translationId": 260
   },
   {
@@ -4151,7 +4155,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=169&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1274,
     "translationId": 260
   },
   {
@@ -4160,7 +4164,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=170&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1243,
     "translationId": 260
   },
   {
@@ -4169,7 +4173,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=171&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1232,
     "translationId": 260
   },
   {
@@ -4178,7 +4182,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=172&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1212,
     "translationId": 260
   },
   {
@@ -4187,7 +4191,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=173&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1260,
     "translationId": 260
   },
   {
@@ -4196,7 +4200,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=174&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1232,
     "translationId": 260
   },
   {
@@ -4205,7 +4209,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=175&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1217,
     "translationId": 260
   },
   {
@@ -4214,7 +4218,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=176&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1253,
     "translationId": 260
   },
   {
@@ -4224,6 +4228,69 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=177&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
     "durationSec": 1219,
+    "translationId": 260
+  },
+  {
+    "episode": 178,
+    "dub": "Озвучка DEEP",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=178&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1798207933,
+    "durationSec": 1219,
+    "translationId": 260
+  },
+  {
+    "episode": 179,
+    "dub": "Озвучка DEEP",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=179&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1798207933,
+    "durationSec": 1212,
+    "translationId": 260
+  },
+  {
+    "episode": 180,
+    "dub": "Озвучка DEEP",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=180&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1798207933,
+    "durationSec": 1250,
+    "translationId": 260
+  },
+  {
+    "episode": 181,
+    "dub": "Озвучка DEEP",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=181&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1798207933,
+    "durationSec": 1245,
+    "translationId": 260
+  },
+  {
+    "episode": 182,
+    "dub": "Озвучка DEEP",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=182&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1798207933,
+    "durationSec": 1224,
+    "translationId": 260
+  },
+  {
+    "episode": 183,
+    "dub": "Озвучка DEEP",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=183&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1798207933,
+    "durationSec": 1255,
+    "translationId": 260
+  },
+  {
+    "episode": 184,
+    "dub": "Озвучка DEEP",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=184&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1798207933,
+    "durationSec": 1240,
     "translationId": 260
   },
   {
@@ -5757,6 +5824,22 @@
     "openingLength": 124,
     "endingTime": 1216,
     "endingLength": 69
+  },
+  {
+    "episode": 129,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92007/ee316100598e4e7a4479d92102a70864/720p?translations=false&only_episode=true&only_season=true&episode=129",
+    "date": 1798303362,
+    "durationSec": 0
+  },
+  {
+    "episode": 130,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92007/ee316100598e4e7a4479d92102a70864/720p?translations=false&only_episode=true&only_season=true&episode=130",
+    "date": 1798303362,
+    "durationSec": 1287
   },
   {
     "episode": 1,
@@ -9324,7 +9407,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/114719/7d3fca0e55ce6a95b3288037b89adc4b/720p?translations=false&only_episode=true&only_season=true&episode=182",
     "date": 1796479984,
-    "durationSec": 1181
+    "durationSec": 1181,
+    "openingTime": 0,
+    "openingLength": 99,
+    "endingTime": 1076,
+    "endingLength": 24
   },
   {
     "episode": 183,
@@ -9341,6 +9428,14 @@
     "iframeUrl": "https://kodikplayer.com/season/114719/7d3fca0e55ce6a95b3288037b89adc4b/720p?translations=false&only_episode=true&only_season=true&episode=184",
     "date": 1797684643,
     "durationSec": 1197
+  },
+  {
+    "episode": 185,
+    "dub": "Озвучка AniMaunt",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/114719/7d3fca0e55ce6a95b3288037b89adc4b/720p?translations=false&only_episode=true&only_season=true&episode=185",
+    "date": 1798292774,
+    "durationSec": 1239
   },
   {
     "episode": 1,
@@ -12650,44 +12745,12 @@
     "durationSec": 1304
   },
   {
-    "episode": 33,
-    "dub": "Озвучка SHIZA Project",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=33",
-    "date": 1710916985,
-    "durationSec": 1280
-  },
-  {
-    "episode": 34,
-    "dub": "Озвучка SHIZA Project",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=34",
-    "date": 1711498979,
-    "durationSec": 0
-  },
-  {
-    "episode": 35,
-    "dub": "Озвучка SHIZA Project",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=35",
-    "date": 1711498979,
-    "durationSec": 0
-  },
-  {
     "episode": 9,
     "dub": "Озвучка SHIZA Project",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=9",
     "date": 1711778764,
     "durationSec": 1331
-  },
-  {
-    "episode": 36,
-    "dub": "Озвучка SHIZA Project",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=36",
-    "date": 1711778764,
-    "durationSec": 0
   },
   {
     "episode": 10,
@@ -12871,6 +12934,38 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=32",
     "date": 1719165553,
+    "durationSec": 0
+  },
+  {
+    "episode": 33,
+    "dub": "Озвучка SHIZA Project",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=33",
+    "date": 1710916985,
+    "durationSec": 1280
+  },
+  {
+    "episode": 34,
+    "dub": "Озвучка SHIZA Project",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=34",
+    "date": 1711498979,
+    "durationSec": 0
+  },
+  {
+    "episode": 35,
+    "dub": "Озвучка SHIZA Project",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=35",
+    "date": 1711498979,
+    "durationSec": 0
+  },
+  {
+    "episode": 36,
+    "dub": "Озвучка SHIZA Project",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92268/3971a9beff0acc8a096297dae8e77bfd/720p?translations=false&only_episode=true&only_season=true&episode=36",
+    "date": 1711778764,
     "durationSec": 0
   },
   {

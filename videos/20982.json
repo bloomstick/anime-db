@@ -359,7 +359,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/120971/548e8880171c729fd0c97c141cb65eb4/720p?translations=false&only_episode=true&only_season=true&episode=1",
     "date": 1783111625,
-    "durationSec": 1234
+    "durationSec": 1234,
+    "openingTime": 0,
+    "openingLength": 194,
+    "endingTime": 1450,
+    "endingLength": 24
   },
   {
     "episode": 2,
@@ -487,7 +491,9 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80&anime_id=60636&episode=3&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
     "date": 1789141857,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "endingTime": 1441,
+    "endingLength": 14
   },
   {
     "episode": 4,
@@ -766,6 +772,16 @@
     "endingLength": 14
   },
   {
+    "episode": 9,
+    "dub": "Озвучка Dream Cast",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=60636&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
+    "date": 1793402470,
+    "durationSec": 1617,
+    "endingTime": 1594,
+    "endingLength": 19
+  },
+  {
     "episode": 10,
     "dub": "Озвучка Dream Cast",
     "player": "Плеер CVH",
@@ -776,16 +792,6 @@
     "openingLength": 89,
     "endingTime": 1326,
     "endingLength": 49
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка Dream Cast",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=Dream+Cast&anime_id=60636&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Dream+Cast",
-    "date": 1793402470,
-    "durationSec": 1617,
-    "endingTime": 1594,
-    "endingLength": 19
   },
   {
     "episode": 1,

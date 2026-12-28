@@ -125,7 +125,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123163/78f774805adb85df1b8689d38d7d962d/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1797099468,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "openingTime": 35,
+    "openingLength": 89,
+    "endingTime": 1328,
+    "endingLength": 89
   },
   {
     "episode": 12,
@@ -369,7 +373,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123131/436de930668176daa9d95424b5abfe36/720p?translations=false&only_episode=true&only_season=true&episode=4",
     "date": 1792861101,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 5,
@@ -377,7 +381,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123131/436de930668176daa9d95424b5abfe36/720p?translations=false&only_episode=true&only_season=true&episode=5",
     "date": 1793467398,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 6,

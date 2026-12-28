@@ -54,7 +54,9 @@
     "iframeUrl": "https://alloha.yani.tv/?token_movie=621046177c2214c608afcef26ac2b5&translation=9&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1677765763,
     "durationSec": 3611,
-    "translationId": 9
+    "translationId": 9,
+    "endingTime": 3448,
+    "endingLength": 24
   },
   {
     "episode": 2,
@@ -123,14 +125,6 @@
   },
   {
     "episode": 1,
-    "dub": "Озвучка AniStar",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/video/52890/7ecd2e03708046e18be72c7e0d856e37/720p?translations=false&only_episode=true&only_season=true",
-    "date": 1674472543,
-    "durationSec": 4570
-  },
-  {
-    "episode": 1,
     "dub": "Озвучка AniStar Многоголосый",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/video/52890/7ecd2e03708046e18be72c7e0d856e37/720p?translations=false&only_episode=true&only_season=true",
@@ -155,27 +149,19 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка Amazing Dubbing",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/video/64181/9127013835d015f26e5448b4898f70b0/720p?translations=false&only_episode=true&only_season=true",
+    "date": 1674472543,
+    "durationSec": 4571
+  },
+  {
+    "episode": 1,
     "dub": "Субтитры Sergey Ejnpo",
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?world_art=9600&token=8b5512267a2a52e9de06d67d342e0c&translation=79&season=null&episode=1&hidden=translation,season,episode",
     "date": 0,
     "durationSec": 0,
     "translationId": 79
-  },
-  {
-    "episode": 1,
-    "dub": "Субтитры Sergey Ejnpo",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/video/53183/003cf10920d86a2a58947e99685f5bf3/720p",
-    "date": 0,
-    "durationSec": 4762
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Amazing Dubbing",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/video/64181/9127013835d015f26e5448b4898f70b0/720p?translations=false&only_episode=true&only_season=true",
-    "date": 1674472543,
-    "durationSec": 4571
   }
 ]
