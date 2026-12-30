@@ -30,6 +30,8 @@
     "iframeUrl": "https://yummyplayer.me/player/24914/3?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163540,
     "durationSec": 1371,
+    "openingTime": 143,
+    "openingLength": 89,
     "endingTime": 1277,
     "endingLength": 89
   },
@@ -62,6 +64,8 @@
     "iframeUrl": "https://yummyplayer.me/player/24914/6?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163540,
     "durationSec": 1371,
+    "openingTime": 66,
+    "openingLength": 54,
     "endingTime": 1351,
     "endingLength": 19
   },
@@ -1418,7 +1422,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/24914/2?default_audio=367997&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163540,
-    "durationSec": 0
+    "durationSec": 1372
   },
   {
     "episode": 3,
@@ -1426,7 +1430,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/24914/3?default_audio=367997&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163540,
-    "durationSec": 0
+    "durationSec": 1371
   },
   {
     "episode": 4,
@@ -1962,7 +1966,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/24914/5?default_audio=113&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163540,
-    "durationSec": 0
+    "durationSec": 1371
   },
   {
     "episode": 6,
@@ -1978,7 +1982,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/24914/7?default_audio=113&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163540,
-    "durationSec": 0
+    "durationSec": 1371
   },
   {
     "episode": 8,
@@ -2202,7 +2206,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/24914/5?default_audio=162873&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163540,
-    "durationSec": 0
+    "durationSec": 1371
   },
   {
     "episode": 6,
@@ -2535,6 +2539,286 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/1?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 1371
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/2?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 1372
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/3?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 1371
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/4?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/5?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 1371
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/6?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 1371
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/7?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 1371
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/8?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 1371
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/9?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 1371
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/10?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 0
+  },
+  {
+    "episode": 11,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/11?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798163540,
+    "durationSec": 1371
+  },
+  {
+    "episode": 12,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/24914/12?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798606793,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1791101527,
+    "durationSec": 1371
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1793379148,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1793381231,
+    "durationSec": 1371
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1793729856,
+    "durationSec": 1371
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1794224519,
+    "durationSec": 1371
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1795082211,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1795499122,
+    "durationSec": 1371
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1796560667,
+    "durationSec": 1371
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1796951900,
+    "durationSec": 0
+  },
+  {
+    "episode": 11,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=11&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1797504671,
+    "durationSec": 1371
+  },
+  {
+    "episode": 12,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=12&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
+    "date": 1798576967,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791093625,
+    "durationSec": 1371,
+    "openingTime": 174,
+    "openingLength": 89,
+    "endingTime": 1275,
+    "endingLength": 89
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1791717021,
+    "durationSec": 1372,
+    "openingTime": 63,
+    "openingLength": 44,
+    "endingTime": 1345,
+    "endingLength": 14
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793374749,
+    "durationSec": 1371,
+    "openingTime": 144,
+    "openingLength": 44,
+    "endingTime": 1278,
+    "endingLength": 89
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793374749,
+    "durationSec": 1371,
+    "openingTime": 61,
+    "openingLength": 89,
+    "endingTime": 1309,
+    "endingLength": 44
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1793730964,
+    "durationSec": 1371,
+    "openingTime": 143,
+    "openingLength": 89,
+    "endingTime": 1302,
+    "endingLength": 49
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794228955,
+    "durationSec": 1371,
+    "openingTime": 66,
+    "openingLength": 54,
+    "endingTime": 1274,
+    "endingLength": 89
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795505169,
+    "durationSec": 1371
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1795505169,
+    "durationSec": 1371
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Закадровый Отдел",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1796829326,
+    "durationSec": 1371
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка JAM",
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/24914/1?default_audio=261&hide=audioSelector%2CepisodeSelector&parent_origin=*",
@@ -2740,6 +3024,8 @@
     "iframeUrl": "https://kodikplayer.com/season/123314/dca05b49cdb34eb7b946e243c61bcc49/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1796761499,
     "durationSec": 1394,
+    "openingTime": 37,
+    "openingLength": 229,
     "endingTime": 1300,
     "endingLength": 89
   },
@@ -2757,7 +3043,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123314/dca05b49cdb34eb7b946e243c61bcc49/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1797969796,
-    "durationSec": 0
+    "durationSec": 1394
   },
   {
     "episode": 1,
@@ -2975,7 +3261,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80&anime_id=62922&episode=12&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+%D0%9C%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80",
     "date": 1797706461,
-    "durationSec": 1371
+    "durationSec": 1371,
+    "openingTime": 66,
+    "openingLength": 89,
+    "endingTime": 1298,
+    "endingLength": 54
   },
   {
     "episode": 1,
@@ -3168,270 +3458,6 @@
     "iframeUrl": "https://yummyplayer.me/player/24914/12?default_audio=original&default_subs=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163540,
     "durationSec": 519
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/1?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 1371
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/2?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 0
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/3?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/4?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/5?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/6?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/7?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 0
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/8?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 1371
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/9?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 1371
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/10?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 0
-  },
-  {
-    "episode": 11,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/24914/11?default_audio=453137&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798163540,
-    "durationSec": 1371
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1791101527,
-    "durationSec": 1371
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1793379148,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1793381231,
-    "durationSec": 1371
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1793729856,
-    "durationSec": 1371
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1794224519,
-    "durationSec": 1371
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1795082211,
-    "durationSec": 0
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1795499122,
-    "durationSec": 1371
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1796560667,
-    "durationSec": 1371
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1796951900,
-    "durationSec": 0
-  },
-  {
-    "episode": 11,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB&anime_id=62922&episode=11&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%97%D0%B0%D0%BA%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%D1%8B%D0%B9+%D0%9E%D1%82%D0%B4%D0%B5%D0%BB",
-    "date": 1797504671,
-    "durationSec": 1371
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791093625,
-    "durationSec": 1371,
-    "openingTime": 174,
-    "openingLength": 89,
-    "endingTime": 1275,
-    "endingLength": 89
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1791717021,
-    "durationSec": 1372,
-    "openingTime": 63,
-    "openingLength": 44,
-    "endingTime": 1345,
-    "endingLength": 14
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793374749,
-    "durationSec": 1371,
-    "openingTime": 144,
-    "openingLength": 44,
-    "endingTime": 1278,
-    "endingLength": 89
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793374749,
-    "durationSec": 1371,
-    "openingTime": 61,
-    "openingLength": 89,
-    "endingTime": 1309,
-    "endingLength": 44
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1793730964,
-    "durationSec": 1371,
-    "openingTime": 143,
-    "openingLength": 89,
-    "endingTime": 1302,
-    "endingLength": 49
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794228955,
-    "durationSec": 1371,
-    "openingTime": 66,
-    "openingLength": 54,
-    "endingTime": 1274,
-    "endingLength": 89
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795505169,
-    "durationSec": 1371
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1795505169,
-    "durationSec": 1371
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка Закадровый Отдел",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123146/f5ee794ec6e9469638d165ed51cf6941/720p?translations=false&only_episode=true&only_season=true&episode=10",
-    "date": 1796829326,
-    "durationSec": 1371
   },
   {
     "episode": 1,

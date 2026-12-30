@@ -453,7 +453,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123785/dcc25df92a67bf5a6506b065b6220413/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1797662671,
-    "durationSec": 1428
+    "durationSec": 1428,
+    "endingTime": 1358,
+    "endingLength": 49
   },
   {
     "episode": 11,
@@ -669,7 +671,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/23364/10?default_audio=113&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797919729,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 11,

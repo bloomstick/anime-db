@@ -373,7 +373,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=SubVost&anime_id=63042&episode=47&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+SubVost",
     "date": 1798426578,
-    "durationSec": 0
+    "durationSec": 1448
   },
   {
     "episode": 1,
@@ -381,7 +381,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AhsataNikaer&anime_id=63042&episode=1&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+AhsataNikaer",
     "date": 1797183088,
-    "durationSec": 0
+    "durationSec": 1448
   },
   {
     "episode": 2,
@@ -709,7 +709,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AhsataNikaer&anime_id=63042&episode=42&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+AhsataNikaer",
     "date": 1797183088,
-    "durationSec": 0
+    "durationSec": 1448
   },
   {
     "episode": 43,
@@ -717,7 +717,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AhsataNikaer&anime_id=63042&episode=43&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+AhsataNikaer",
     "date": 1797183088,
-    "durationSec": 0
+    "durationSec": 1448
   },
   {
     "episode": 44,
@@ -725,7 +725,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AhsataNikaer&anime_id=63042&episode=44&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+AhsataNikaer",
     "date": 1797183088,
-    "durationSec": 0
+    "durationSec": 1448
   },
   {
     "episode": 45,
@@ -733,7 +733,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AhsataNikaer&anime_id=63042&episode=45&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+AhsataNikaer",
     "date": 1797182099,
-    "durationSec": 0
+    "durationSec": 1448
   },
   {
     "episode": 46,
@@ -741,7 +741,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AhsataNikaer&anime_id=63042&episode=46&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+AhsataNikaer",
     "date": 1797754940,
-    "durationSec": 0
+    "durationSec": 1448
   },
   {
     "episode": 47,
@@ -969,7 +969,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/117190/c0a3527c2d0ba89e8668bcb5cc964da3/720p?translations=false&only_episode=true&only_season=true&episode=19",
     "date": 1780932001,
-    "durationSec": 1448
+    "durationSec": 1448,
+    "openingTime": 54,
+    "openingLength": 89,
+    "endingTime": 1332,
+    "endingLength": 104
   },
   {
     "episode": 20,

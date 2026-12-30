@@ -451,7 +451,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/116991/6048e469c537b8303d54a7fa99a2e9ac/720p?translations=false&only_episode=true&only_season=true&episode=48",
     "date": 1798262415,
-    "durationSec": 1051
+    "durationSec": 1051,
+    "endingTime": 993,
+    "endingLength": 39
   },
   {
     "episode": 49,
@@ -1001,7 +1003,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/116608/e61f83693f642f2613096f4c530953b4/720p?translations=false&only_episode=true&only_season=true&episode=43",
     "date": 1797824880,
-    "durationSec": 1242
+    "durationSec": 1242,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1176,
+    "endingLength": 49
   },
   {
     "episode": 6,
