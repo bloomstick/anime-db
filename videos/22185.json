@@ -1441,7 +1441,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/121304/e3dc1c277748129e9164204617c79de2/720p?translations=false&only_episode=true&only_season=true&episode=19",
     "date": 1794698468,
-    "durationSec": 1377
+    "durationSec": 1377,
+    "endingTime": 1308,
+    "endingLength": 49
   },
   {
     "episode": 20,
@@ -1449,7 +1451,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/121304/e3dc1c277748129e9164204617c79de2/720p?translations=false&only_episode=true&only_season=true&episode=20",
     "date": 1795036894,
-    "durationSec": 1377
+    "durationSec": 1377,
+    "openingTime": 48,
+    "openingLength": 44,
+    "endingTime": 1313,
+    "endingLength": 54
   },
   {
     "episode": 21,

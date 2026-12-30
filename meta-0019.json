@@ -1,80 +1,5 @@
 [
   {
-    "id": 22748,
-    "slugUrl": "dream:22748",
-    "name": "Счастливый урок OVA-1",
-    "rusName": "Счастливый урок OVA-1",
-    "engName": "Happy Lesson OVA",
-    "coverUrl": "",
-    "coverFallbackUrl": "",
-    "status": "released",
-    "sourceTag": "dream",
-    "rating": 6.31578947368421,
-    "votes": 19,
-    "typeLabel": "ova",
-    "year": "2001",
-    "seasonIndex": 3,
-    "ageRating": "PG-13",
-    "description": "",
-    "genres": [
-      "Комедия",
-      "Романтика",
-      "Гарем",
-      "Школа"
-    ],
-    "genreIds": [
-      4,
-      22,
-      35,
-      23
-    ],
-    "tags": [],
-    "tagIds": [],
-    "anotherName": "Happy Lesson OVA",
-    "ruNames": [
-      "Счастливый урок OVA-1",
-      "Счастливый урок OVA"
-    ],
-    "enNames": [
-      "Happy Lesson OVA",
-      "HAPPY☆LESSON",
-      "HAPPY☆LESSON OVA",
-      "HLOVA",
-      "Happy Lesson",
-      "Happy Lesson OVA: Mama Mia!",
-      "Happy☆Lesson Ovas",
-      "ハッピー・レッスン",
-      "歡樂課程OVA版"
-    ],
-    "shikimoriId": 259,
-    "malId": 259,
-    "isAgeRestricted": false,
-    "isLicensed": false,
-    "blockedIn": [],
-    "licenseNameRu": "",
-    "licensors": [],
-    "producers": [
-      "kss"
-    ],
-    "updatedAtSec": 1674776204,
-    "lastAirDateSec": 1053691200,
-    "bannerUrl": "",
-    "studio": "Studio Hibari",
-    "director": "Хосикава Такафуми",
-    "sourceWork": "Оригинальная идея",
-    "releaseDate": "2001-01-01",
-    "episodeDates": [
-      1674776204,
-      1674776204,
-      1674776204,
-      1674776204,
-      1674776204
-    ],
-    "totalEpisodes": 5,
-    "airedEpisodes": 5,
-    "yummyAlias": "schastlivyy-urok-ova-1"
-  },
-  {
     "id": 22749,
     "slugUrl": "dream:22749",
     "name": "Счастливый урок",
@@ -38080,9 +38005,6 @@
     "licenseNameRu": "",
     "licensors": [],
     "producers": [],
-    "officialLinks": {
-      "ivi": "https://www.ivi.ru/watch/relife"
-    },
     "updatedAtSec": 1703716960,
     "lastAirDateSec": 1521633600,
     "bannerUrl": "",
@@ -42044,5 +41966,78 @@
     "totalEpisodes": 13,
     "airedEpisodes": 13,
     "yummyAlias": "argonavis-iz-ura-mechte"
+  },
+  {
+    "id": 23807,
+    "slugUrl": "dream:23807",
+    "name": "Судьба/Великий приказ: Вавилония  — Рекапы",
+    "rusName": "Судьба/Великий приказ: Вавилония  — Рекапы",
+    "engName": "Fate/Grand Order: Absolute Demonic Front - Babylonia Recaps",
+    "coverUrl": "",
+    "coverFallbackUrl": "",
+    "status": "released",
+    "sourceTag": "dream",
+    "rating": 6.07692307679485,
+    "votes": 78,
+    "typeLabel": "special",
+    "year": "2019",
+    "seasonIndex": 4,
+    "ageRating": "PG-13",
+    "description": "Войны за Святой Грааль собирают магов и героев-слуг из разных веков: побеждающей стороне обещано исполнение одного желания. Три маршрута «Ночи схватки», приквел «Начало», «Апокриф» и мобильная эпопея «Великий приказ» разворачивают одну и ту же систему призыва в разных войнах и городах.",
+    "genres": [
+      "Экшен",
+      "Фэнтези",
+      "Сверхъестественное"
+    ],
+    "genreIds": [
+      1,
+      10,
+      37
+    ],
+    "tags": [],
+    "tagIds": [],
+    "anotherName": "Fate/Grand Order: Zettai Majuu Sensen Babylonia Soushuuhen",
+    "ruNames": [
+      "Судьба/Великий приказ: Вавилония  — Рекапы",
+      "Судьба/Великий приказ: Вавилония — Рекапы"
+    ],
+    "enNames": [
+      "Fate/Grand Order: Absolute Demonic Front - Babylonia Recaps",
+      "Fate/Grand Order: Zettai Majuu Sensen Babylonia Soushuuhen",
+      "Fate/Grand Order -絶対魔獣戦線バビロニア-",
+      "Fate/Grand Order -絶対魔獣戦線バビロニア- 総集編",
+      "Fate/Grand Order Absolute Demonic Front: Babylonia Recaps",
+      "Fate/Grand Order: Zettai Majū Sensen Babylonia Sōshūhen",
+      "Fate/Grand Order: Zettai Majuu Sensen Babylonia Recaps",
+      "Fate/Grand Order: Zettai Majuu Sensen Babylonia Summary"
+    ],
+    "shikimoriId": 40761,
+    "malId": 40761,
+    "isAgeRestricted": false,
+    "isLicensed": false,
+    "blockedIn": [
+      "RU"
+    ],
+    "licenseNameRu": "",
+    "licensors": [],
+    "producers": [
+      "aniplex",
+      "delightworks"
+    ],
+    "updatedAtSec": 1677445146,
+    "lastAirDateSec": 1580558400,
+    "bannerUrl": "",
+    "studio": "CloverWorks",
+    "director": "",
+    "sourceWork": "Игра",
+    "releaseDate": "2019-01-01",
+    "episodeDates": [
+      1674776092,
+      1677445146,
+      1677445146
+    ],
+    "totalEpisodes": 3,
+    "airedEpisodes": 3,
+    "yummyAlias": "sudba-velikiy-prikaz-vaviloniya-rekapy"
   }
 ]

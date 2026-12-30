@@ -10051,70 +10051,6 @@
     "yummyAlias": "van-pis-priklyucheniya-doktora-choppera-poslednyaya-vsemirnaya-translyaciya-geniya"
   },
   {
-    "id": 22030,
-    "slugUrl": "dream:22030",
-    "name": "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни",
-    "rusName": "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни",
-    "engName": "Tensei Elf ni Yoru 900-nen no Yuukyuu Musouki",
-    "coverUrl": "",
-    "coverFallbackUrl": "",
-    "status": "announcement",
-    "sourceTag": "dream",
-    "rating": 0.0,
-    "votes": 8,
-    "typeLabel": "tv",
-    "year": "2027",
-    "seasonIndex": 1,
-    "ageRating": "Unknown",
-    "description": "",
-    "genres": [],
-    "genreIds": [],
-    "tags": [],
-    "tagIds": [],
-    "anotherName": "Tensei Elf ni Yoru 900-nen no Yuukyuu Musouki / Reincarnated Elf",
-    "ruNames": [
-      "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни"
-    ],
-    "enNames": [
-      "Tensei Elf ni Yoru 900-nen no Yuukyuu Musouki",
-      "Reincarnated Elf",
-      "Majutsu o Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-      "Majutsu o Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyō de Ikeru Densetsu to Naru",
-      "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf",
-      "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to naru",
-      "Moteamashita Jumyou de Ikeru Densetsu to Naru",
-      "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life",
-      "The Reincarnated Elf Left on a Journey to Master His Magic",
-      "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
-      "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
-      "持て余した寿命で生ける伝説となる"
-    ],
-    "shikimoriId": 62978,
-    "malId": 62978,
-    "isAgeRestricted": false,
-    "isLicensed": false,
-    "blockedIn": [],
-    "licenseNameRu": "",
-    "licensors": [],
-    "producers": [
-      "asmik ace"
-    ],
-    "officialLinks": {
-      "deep": "https://deep-ent.ru/anime/elf-reinkarnator-dostigshij-vershin-magii-stal-zhivoj-legendoj"
-    },
-    "updatedAtSec": 0,
-    "lastAirDateSec": 0,
-    "bannerUrl": "",
-    "studio": "Studio Palette",
-    "director": "Инаба Юки",
-    "sourceWork": "Ранобэ",
-    "releaseDate": "",
-    "episodeDates": [],
-    "totalEpisodes": 0,
-    "airedEpisodes": 0,
-    "yummyAlias": "elf-reinkarnator-dostigshiy-vershin-magii-stal-zhivoy-legendoy-blagodarya-svoey-dolgoy-zhizni"
-  },
-  {
     "id": 22031,
     "slugUrl": "dream:22031",
     "name": "Слёзы Бога",
@@ -10315,6 +10251,9 @@
     "producers": [
       "infinite"
     ],
+    "officialLinks": {
+      "deep": "https://deep-ent.ru/anime/raz-uzh-my-risuem"
+    },
     "updatedAtSec": 0,
     "lastAirDateSec": 0,
     "bannerUrl": "",
@@ -11863,7 +11802,7 @@
     "producers": [
       "remow"
     ],
-    "updatedAtSec": 1797866113,
+    "updatedAtSec": 1798471370,
     "lastAirDateSec": 0,
     "bannerUrl": "",
     "studio": "Satelight",
@@ -11879,10 +11818,11 @@
       1794843817,
       1796655113,
       1797261736,
-      1797866113
+      1797866113,
+      1798471370
     ],
     "totalEpisodes": 0,
-    "airedEpisodes": 9,
+    "airedEpisodes": 10,
     "yummyAlias": "psayren"
   },
   {
@@ -12055,7 +11995,7 @@
     "producers": [
       "kadokawa"
     ],
-    "updatedAtSec": 1796966376,
+    "updatedAtSec": 1798485510,
     "lastAirDateSec": 0,
     "bannerUrl": "",
     "studio": "ENGI",
@@ -12097,10 +12037,12 @@
       1795026375,
       1795371493,
       1796032941,
-      1796966376
+      1796966376,
+      1798485510,
+      1798485510
     ],
     "totalEpisodes": 0,
-    "airedEpisodes": 35,
+    "airedEpisodes": 37,
     "yummyAlias": "progulki-malenkoy-akuly-2"
   },
   {
@@ -18962,7 +18904,7 @@
     "licenseNameRu": "",
     "licensors": [],
     "producers": [],
-    "updatedAtSec": 1797952354,
+    "updatedAtSec": 1798572346,
     "lastAirDateSec": 0,
     "bannerUrl": "",
     "studio": "Bandai Namco Pictures",
@@ -18980,10 +18922,11 @@
       1795534047,
       1796137888,
       1797347232,
-      1797952354
+      1797952354,
+      1798572346
     ],
     "totalEpisodes": 0,
-    "airedEpisodes": 11,
+    "airedEpisodes": 12,
     "yummyAlias": "battle-spirits-re-zekkai-no-kuu"
   },
   {
@@ -19175,6 +19118,9 @@
     "licenseNameRu": "",
     "licensors": [],
     "producers": [],
+    "officialLinks": {
+      "deep": "https://deep-ent.ru/anime/ya-poluchil-chiterskie-sposobnosti-v-drugom-mire"
+    },
     "updatedAtSec": 0,
     "lastAirDateSec": 0,
     "bannerUrl": "",
@@ -19744,6 +19690,9 @@
     "producers": [
       "animationid"
     ],
+    "officialLinks": {
+      "deep": "https://deep-ent.ru/anime/saved-by-the-ice-cold-princes-embrace"
+    },
     "updatedAtSec": 1790102152,
     "lastAirDateSec": 1790078400,
     "bannerUrl": "",
@@ -21115,7 +21064,7 @@
     "licenseNameRu": "",
     "licensors": [],
     "producers": [],
-    "updatedAtSec": 1797013523,
+    "updatedAtSec": 1798568138,
     "lastAirDateSec": 0,
     "bannerUrl": "",
     "studio": "Akatsuki Media Studio",
@@ -21131,10 +21080,11 @@
       1794776308,
       1794839582,
       1795377613,
-      1797013523
+      1797013523,
+      1798568138
     ],
     "totalEpisodes": 0,
-    "airedEpisodes": 9,
+    "airedEpisodes": 10,
     "yummyAlias": "tanuki-i-lis"
   },
   {
@@ -23647,6 +23597,7 @@
     "licensors": [],
     "producers": [],
     "officialLinks": {
+      "deep": "https://deep-ent.ru/anime/kanan-do-chyortikov-prosta",
       "wink": "https://wink.ru/series/kanan-do-chertikov-prosta-year-2026"
     },
     "updatedAtSec": 0,
@@ -33458,5 +33409,80 @@
     "totalEpisodes": 13,
     "airedEpisodes": 13,
     "yummyAlias": "mecco-igra-so-smertyu"
+  },
+  {
+    "id": 22748,
+    "slugUrl": "dream:22748",
+    "name": "Счастливый урок OVA-1",
+    "rusName": "Счастливый урок OVA-1",
+    "engName": "Happy Lesson OVA",
+    "coverUrl": "",
+    "coverFallbackUrl": "",
+    "status": "released",
+    "sourceTag": "dream",
+    "rating": 6.31578947368421,
+    "votes": 19,
+    "typeLabel": "ova",
+    "year": "2001",
+    "seasonIndex": 3,
+    "ageRating": "PG-13",
+    "description": "",
+    "genres": [
+      "Комедия",
+      "Романтика",
+      "Гарем",
+      "Школа"
+    ],
+    "genreIds": [
+      4,
+      22,
+      35,
+      23
+    ],
+    "tags": [],
+    "tagIds": [],
+    "anotherName": "Happy Lesson OVA",
+    "ruNames": [
+      "Счастливый урок OVA-1",
+      "Счастливый урок OVA"
+    ],
+    "enNames": [
+      "Happy Lesson OVA",
+      "HAPPY☆LESSON",
+      "HAPPY☆LESSON OVA",
+      "HLOVA",
+      "Happy Lesson",
+      "Happy Lesson OVA: Mama Mia!",
+      "Happy☆Lesson Ovas",
+      "ハッピー・レッスン",
+      "歡樂課程OVA版"
+    ],
+    "shikimoriId": 259,
+    "malId": 259,
+    "isAgeRestricted": false,
+    "isLicensed": false,
+    "blockedIn": [],
+    "licenseNameRu": "",
+    "licensors": [],
+    "producers": [
+      "kss"
+    ],
+    "updatedAtSec": 1674776204,
+    "lastAirDateSec": 1053691200,
+    "bannerUrl": "",
+    "studio": "Studio Hibari",
+    "director": "Хосикава Такафуми",
+    "sourceWork": "Оригинальная идея",
+    "releaseDate": "2001-01-01",
+    "episodeDates": [
+      1674776204,
+      1674776204,
+      1674776204,
+      1674776204,
+      1674776204
+    ],
+    "totalEpisodes": 5,
+    "airedEpisodes": 5,
+    "yummyAlias": "schastlivyy-urok-ova-1"
   }
 ]

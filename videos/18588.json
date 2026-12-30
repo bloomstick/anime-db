@@ -53,7 +53,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/16828/7?default_audio=231&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881242,
-    "durationSec": 0
+    "durationSec": 1430
   },
   {
     "episode": 8,
@@ -221,7 +221,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123291/9c44178791c7bd67a14d02c3f6bdd752/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1797273657,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "openingTime": 0,
+    "openingLength": 64,
+    "endingTime": 1410,
+    "endingLength": 19
   },
   {
     "episode": 12,
@@ -381,7 +385,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/16828/7?default_audio=491&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881242,
-    "durationSec": 0
+    "durationSec": 1430
   },
   {
     "episode": 8,
@@ -389,7 +393,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/16828/8?default_audio=491&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881242,
-    "durationSec": 0
+    "durationSec": 1430
   },
   {
     "episode": 9,
@@ -397,7 +401,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/16828/9?default_audio=491&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881242,
-    "durationSec": 0
+    "durationSec": 1430
   },
   {
     "episode": 10,
@@ -971,7 +975,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123316/a5782d9c6882987d8ada307ab2d55e83/720p?translations=false&only_episode=true&only_season=true&episode=2",
     "date": 1792124672,
-    "durationSec": 1430
+    "durationSec": 1430,
+    "openingTime": 44,
+    "openingLength": 89,
+    "endingTime": 1324,
+    "endingLength": 89
   },
   {
     "episode": 3,
@@ -1734,6 +1742,14 @@
     "durationSec": 0
   },
   {
+    "episode": 8,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/16828/8?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798520210,
+    "durationSec": 0
+  },
+  {
     "episode": 1,
     "dub": "Озвучка AniLibria",
     "player": "Плеер Kodik",
@@ -1788,5 +1804,13 @@
     "iframeUrl": "https://kodikplayer.com/season/123992/d0fc9266b188be0ea6800e0b4d80c42d/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1796441475,
     "durationSec": 1430
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123992/d0fc9266b188be0ea6800e0b4d80c42d/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1798483752,
+    "durationSec": 0
   }
 ]

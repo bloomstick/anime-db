@@ -1581,7 +1581,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/14472/16?default_audio=91&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798126099,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 17,
@@ -1605,7 +1605,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/14472/19?default_audio=91&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798135823,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 20,
@@ -1621,7 +1621,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/14472/21?default_audio=91&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798135823,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 22,
@@ -2778,6 +2778,14 @@
     "durationSec": 0
   },
   {
+    "episode": 22,
+    "dub": "Озвучка Fronda Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/121202/d205b6d0bb861a8b63d18580c0f94700/720p?translations=false&only_episode=true&only_season=true&episode=22",
+    "date": 1798483741,
+    "durationSec": 0
+  },
+  {
     "episode": 1,
     "dub": "Дубляж Fronda Studio",
     "player": "Плеер Yummy",
@@ -2936,6 +2944,22 @@
     "iframeUrl": "https://yummyplayer.me/player/14472/20?default_audio=230&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798135823,
     "durationSec": 1420
+  },
+  {
+    "episode": 21,
+    "dub": "Дубляж Fronda Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/14472/21?default_audio=230&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798476934,
+    "durationSec": 0
+  },
+  {
+    "episode": 22,
+    "dub": "Дубляж Fronda Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/14472/22?default_audio=230&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798520209,
+    "durationSec": 0
   },
   {
     "episode": 1,

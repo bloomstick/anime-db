@@ -2206,6 +2206,14 @@
     "endingLength": 19
   },
   {
+    "episode": 185,
+    "dub": "Озвучка РуАниме / DEEP",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/92711/9ebfe50b6715709e39ff95747b862b43/720p?translations=false&only_episode=true&only_season=true&episode=185",
+    "date": 1798643267,
+    "durationSec": 1246
+  },
+  {
     "episode": 1,
     "dub": "Озвучка РуАниме / DEEP",
     "player": "Плеер CVH",
@@ -3993,7 +4001,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=151&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1213,
     "translationId": 260
   },
   {
@@ -4002,7 +4010,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=152&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1235,
     "translationId": 260
   },
   {
@@ -4011,7 +4019,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=153&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1210,
     "translationId": 260
   },
   {
@@ -4020,7 +4028,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=4c9e1388f2e0fa9a27c89d385d8d38&translation=260&season=2&episode=154&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881244,
-    "durationSec": 0,
+    "durationSec": 1233,
     "translationId": 260
   },
   {
@@ -9427,7 +9435,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/114719/7d3fca0e55ce6a95b3288037b89adc4b/720p?translations=false&only_episode=true&only_season=true&episode=184",
     "date": 1797684643,
-    "durationSec": 1197
+    "durationSec": 1197,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1092,
+    "endingLength": 14
   },
   {
     "episode": 185,
@@ -9435,7 +9447,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/114719/7d3fca0e55ce6a95b3288037b89adc4b/720p?translations=false&only_episode=true&only_season=true&episode=185",
     "date": 1798292774,
-    "durationSec": 1239
+    "durationSec": 1239,
+    "endingTime": 1172,
+    "endingLength": 19
   },
   {
     "episode": 1,

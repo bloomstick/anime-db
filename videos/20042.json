@@ -1093,7 +1093,7 @@
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=0b89053fc2c47ec87fb4e9d4f74f33&translation=30&season=2&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
     "date": 1797881238,
-    "durationSec": 0,
+    "durationSec": 2840,
     "translationId": 30
   },
   {
@@ -1222,6 +1222,14 @@
   },
   {
     "episode": 1,
+    "dub": "Дубляж AniStar",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/12095/1?default_audio=113&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797998236,
+    "durationSec": 2840
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка AniStar",
     "player": "Плеер Alloha",
     "iframeUrl": "https://alloha.yani.tv/?token_movie=0b89053fc2c47ec87fb4e9d4f74f33&translation=158&season=2&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
@@ -1235,14 +1243,6 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=58518&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1791532440,
-    "durationSec": 2840
-  },
-  {
-    "episode": 1,
-    "dub": "Дубляж AniStar",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/12095/1?default_audio=113&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797998236,
     "durationSec": 2840
   },
   {

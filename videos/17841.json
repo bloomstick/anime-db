@@ -17,7 +17,11 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/10267/2?default_audio=201&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797995512,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 112,
+    "openingLength": 69,
+    "endingTime": 1351,
+    "endingLength": 19
   },
   {
     "episode": 3,
@@ -25,7 +29,11 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/10267/3?default_audio=201&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797995512,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 70,
+    "openingLength": 89,
+    "endingTime": 1320,
+    "endingLength": 89
   },
   {
     "episode": 4,
@@ -33,7 +41,11 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/10267/4?default_audio=201&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797995512,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 182,
+    "openingLength": 89,
+    "endingTime": 1320,
+    "endingLength": 19
   },
   {
     "episode": 5,
@@ -365,7 +377,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123410/bf8c7639eb83c11cdc3757672c9c0e74/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1798367068,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "endingTime": 1318,
+    "endingLength": 89
   },
   {
     "episode": 12,
@@ -373,7 +387,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123410/bf8c7639eb83c11cdc3757672c9c0e74/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1798367068,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "endingTime": 1345,
+    "endingLength": 54
   },
   {
     "episode": 1,
@@ -1063,7 +1079,9 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123388/0a0d0641f6e35c2d5e06e91a560b5afe/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1798037271,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "endingTime": 1381,
+    "endingLength": 19
   },
   {
     "episode": 1,
@@ -1591,7 +1609,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123632/70368de01d5f9351e352293b6aae488c/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1798387857,
-    "durationSec": 0
+    "durationSec": 1421
   },
   {
     "episode": 1,

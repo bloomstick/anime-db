@@ -408,6 +408,8 @@
     "iframeUrl": "https://kodikplayer.com/season/121730/3f39c7f30f2989b645e416467ed64730/720p?translations=false&only_episode=true&only_season=true&episode=17",
     "date": 1792885896,
     "durationSec": 1122,
+    "openingTime": 0,
+    "openingLength": 99,
     "endingTime": 1027,
     "endingLength": 14
   },
@@ -429,7 +431,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/121730/3f39c7f30f2989b645e416467ed64730/720p?translations=false&only_episode=true&only_season=true&episode=19",
     "date": 1794120691,
-    "durationSec": 1143
+    "durationSec": 1143,
+    "openingTime": 0,
+    "openingLength": 44,
+    "endingTime": 1029,
+    "endingLength": 24
   },
   {
     "episode": 20,
@@ -1344,5 +1350,14 @@
     "iframeUrl": "https://kodikplayer.com/season/122521/cf8875e412f524d4efdfa8f3f8cd04f6/720p?translations=false&only_episode=true&only_season=true&episode=1",
     "date": 1788525234,
     "durationSec": 0
+  },
+  {
+    "episode": 24,
+    "dub": "Озвучка Не требуется",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=6a3a82eec603499e7cc938299422e4&translation=82&season=1&episode=24&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1797870181,
+    "durationSec": 0,
+    "translationId": 82
   }
 ]

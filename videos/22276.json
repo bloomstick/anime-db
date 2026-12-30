@@ -361,7 +361,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=63801&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
     "date": 1797086917,
-    "durationSec": 1440
+    "durationSec": 1440,
+    "openingTime": 40,
+    "openingLength": 89,
+    "endingTime": 1312,
+    "endingLength": 24
   },
   {
     "episode": 11,
@@ -425,7 +429,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/27396/6?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163541,
-    "durationSec": 0
+    "durationSec": 1454
   },
   {
     "episode": 7,
@@ -433,7 +437,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/27396/7?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163541,
-    "durationSec": 0
+    "durationSec": 1438
   },
   {
     "episode": 8,
@@ -1849,7 +1853,7 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniBaza&anime_id=63801&episode=12&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniBaza",
     "date": 1797980339,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 1,
@@ -2449,7 +2453,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/27396/6?default_audio=176637&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163541,
-    "durationSec": 0
+    "durationSec": 1454
   },
   {
     "episode": 7,
@@ -3438,6 +3442,14 @@
     "durationSec": 0
   },
   {
+    "episode": 9,
+    "dub": "Озвучка Fronda Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/27396/9?default_audio=230&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798520214,
+    "durationSec": 0
+  },
+  {
     "episode": 1,
     "dub": "Озвучка Fronda Studio",
     "player": "Плеер Kodik",
@@ -3502,12 +3514,20 @@
     "durationSec": 0
   },
   {
+    "episode": 9,
+    "dub": "Озвучка Fronda Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123925/2d18a5349b5b2ea2f67c0aa01f7b40e4/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1798483795,
+    "durationSec": 0
+  },
+  {
     "episode": 1,
     "dub": "Озвучка JAM",
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/27396/1?default_audio=261&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798163541,
-    "durationSec": 0
+    "durationSec": 1436
   },
   {
     "episode": 2,

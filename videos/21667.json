@@ -300,6 +300,18 @@
     "endingLength": 19
   },
   {
+    "episode": 26,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/121824/6444bc156a5ead6dabe1255b9c514a6e/720p?translations=false&only_episode=true&only_season=true&episode=26",
+    "date": 1798568803,
+    "durationSec": 1148,
+    "openingTime": 17,
+    "openingLength": 114,
+    "endingTime": 1128,
+    "endingLength": 14
+  },
+  {
     "episode": 1,
     "dub": "Озвучка AniStar",
     "player": "Плеер CVH",
@@ -502,6 +514,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=62248&episode=25&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
     "date": 1797954262,
     "durationSec": 929
+  },
+  {
+    "episode": 26,
+    "dub": "Озвучка AniStar",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniStar&anime_id=62248&episode=26&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniStar",
+    "date": 1798562901,
+    "durationSec": 930
   },
   {
     "episode": 1,
@@ -939,6 +959,14 @@
     "endingLength": 19
   },
   {
+    "episode": 26,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/121860/d7e67c34c0af1efad3983b49b2201add/720p?translations=false&only_episode=true&only_season=true&episode=26",
+    "date": 1798620659,
+    "durationSec": 918
+  },
+  {
     "episode": 1,
     "dub": "Озвучка AnimeVost",
     "player": "Плеер CVH",
@@ -1157,6 +1185,14 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=62248&episode=25&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
     "date": 1798012501,
     "durationSec": 920
+  },
+  {
+    "episode": 26,
+    "dub": "Озвучка AnimeVost",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AnimeVost&anime_id=62248&episode=26&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AnimeVost",
+    "date": 1798577352,
+    "durationSec": 918
   },
   {
     "episode": 1,
@@ -1422,7 +1458,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/121823/5d842a2c1f967956f34210d410ac9f70/720p?translations=false&only_episode=true&only_season=true&episode=23",
     "date": 1797415800,
-    "durationSec": 1352
+    "durationSec": 1352,
+    "openingTime": 0,
+    "openingLength": 109,
+    "endingTime": 1218,
+    "endingLength": 29
   },
   {
     "episode": 24,
@@ -1435,6 +1475,22 @@
     "openingLength": 129,
     "endingTime": 1183,
     "endingLength": 14
+  },
+  {
+    "episode": 25,
+    "dub": "Озвучка FumoDub",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/121823/5d842a2c1f967956f34210d410ac9f70/720p?translations=false&only_episode=true&only_season=true&episode=25",
+    "date": 1798635233,
+    "durationSec": 0
+  },
+  {
+    "episode": 26,
+    "dub": "Озвучка FumoDub",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/121823/5d842a2c1f967956f34210d410ac9f70/720p?translations=false&only_episode=true&only_season=true&episode=26",
+    "date": 1798635233,
+    "durationSec": 1154
   },
   {
     "episode": 1,
@@ -1759,6 +1815,14 @@
     "iframeUrl": "https://kodikplayer.com/season/121849/55ecb0f5912a804f6f0eec0c44eb7353/720p?translations=false&only_episode=true&only_season=true&episode=12",
     "date": 1796933524,
     "durationSec": 1163
+  },
+  {
+    "episode": 13,
+    "dub": "Озвучка HORIZON",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/121849/55ecb0f5912a804f6f0eec0c44eb7353/720p?translations=false&only_episode=true&only_season=true&episode=13",
+    "date": 1798466086,
+    "durationSec": 1115
   },
   {
     "episode": 1,

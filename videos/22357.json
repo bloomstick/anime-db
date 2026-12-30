@@ -795,7 +795,9 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/28159/12?default_audio=458070&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1798433637,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "endingTime": 1400,
+    "endingLength": 19
   },
   {
     "episode": 2,
@@ -803,7 +805,11 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=NDA+Studio&anime_id=64084&episode=2&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+NDA+Studio",
     "date": 1796287975,
-    "durationSec": 1422
+    "durationSec": 1422,
+    "openingTime": 0,
+    "openingLength": 179,
+    "endingTime": 1326,
+    "endingLength": 89
   },
   {
     "episode": 3,

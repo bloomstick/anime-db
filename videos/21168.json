@@ -265,7 +265,11 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/2?default_audio=367997&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881241,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 72,
+    "openingLength": 89,
+    "endingTime": 1303,
+    "endingLength": 104
   },
   {
     "episode": 3,
@@ -330,6 +334,382 @@
     "iframeUrl": "https://yummyplayer.me/player/18411/10?default_audio=367997&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797940928,
     "durationSec": 1420
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791907771,
+    "durationSec": 1423
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792530850,
+    "durationSec": 1421,
+    "openingTime": 74,
+    "openingLength": 89,
+    "endingTime": 1401,
+    "endingLength": 19
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793121332,
+    "durationSec": 1424,
+    "openingTime": 107,
+    "openingLength": 89,
+    "endingTime": 1357,
+    "endingLength": 54
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793721777,
+    "durationSec": 1421,
+    "openingTime": 29,
+    "openingLength": 89,
+    "endingTime": 1343,
+    "endingLength": 39
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794331669,
+    "durationSec": 1421,
+    "openingTime": 128,
+    "openingLength": 89,
+    "endingTime": 1350,
+    "endingLength": 59
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794931318,
+    "durationSec": 1424,
+    "openingTime": 79,
+    "openingLength": 89,
+    "endingTime": 1321,
+    "endingLength": 89
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795535427,
+    "durationSec": 1421,
+    "openingTime": 37,
+    "openingLength": 89,
+    "endingTime": 1401,
+    "endingLength": 19
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796173674,
+    "durationSec": 1421,
+    "openingTime": 0,
+    "openingLength": 89,
+    "endingTime": 1406,
+    "endingLength": 14
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796737635,
+    "durationSec": 1421,
+    "openingTime": 156,
+    "openingLength": 89,
+    "endingTime": 1319,
+    "endingLength": 89
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1797941410,
+    "durationSec": 1421
+  },
+  {
+    "episode": 11,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=11",
+    "date": 1798572314,
+    "durationSec": 1421
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/1?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 1422
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/2?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 1420
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/3?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 1423
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/4?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 1420
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/5?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 1420
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/6?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 1423
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/7?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 1420
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/8?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 1420
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/9?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 1420
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/10?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797940928,
+    "durationSec": 1420
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1791989090,
+    "durationSec": 1423,
+    "translationId": 340,
+    "endingTime": 1379,
+    "endingLength": 24
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1792574955,
+    "durationSec": 1421,
+    "translationId": 340,
+    "openingTime": 71,
+    "openingLength": 89,
+    "endingTime": 1342,
+    "endingLength": 44
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=3&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1793722457,
+    "durationSec": 1424,
+    "translationId": 340
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=4&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1793722457,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=5&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1794405560,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=6&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1794998852,
+    "durationSec": 1424,
+    "translationId": 340
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=7&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1795541360,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=8&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1796290399,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=9&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1796822376,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер Alloha",
+    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=10&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
+    "date": 1797953200,
+    "durationSec": 1421,
+    "translationId": 340
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1793621175,
+    "durationSec": 1423
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1793621175,
+    "durationSec": 1421
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1793621175,
+    "durationSec": 1424
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1793978563,
+    "durationSec": 1421
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1794405179,
+    "durationSec": 1421
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1795097182,
+    "durationSec": 1424
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1795701330,
+    "durationSec": 1421
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1797085907,
+    "durationSec": 1421
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1797086897,
+    "durationSec": 1421
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка AniLibria",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
+    "date": 1798011705,
+    "durationSec": 1421
   },
   {
     "episode": 1,
@@ -569,7 +949,11 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123561/6eeac6bbd81c7d6ed498ac784efcab34/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1797682823,
-    "durationSec": 1420
+    "durationSec": 1420,
+    "openingTime": 96,
+    "openingLength": 89,
+    "endingTime": 1320,
+    "endingLength": 89
   },
   {
     "episode": 11,
@@ -1905,7 +2289,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123540/d1ac9b2be9c457f8f124148de26debc4/720p?translations=false&only_episode=true&only_season=true&episode=2",
     "date": 1792213756,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 3,
@@ -1913,7 +2297,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123540/d1ac9b2be9c457f8f124148de26debc4/720p?translations=false&only_episode=true&only_season=true&episode=3",
     "date": 1792818872,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 4,
@@ -1921,7 +2305,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123540/d1ac9b2be9c457f8f124148de26debc4/720p?translations=false&only_episode=true&only_season=true&episode=4",
     "date": 1793423393,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 5,
@@ -1929,7 +2313,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123540/d1ac9b2be9c457f8f124148de26debc4/720p?translations=false&only_episode=true&only_season=true&episode=5",
     "date": 1794047506,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 6,
@@ -1937,7 +2321,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123540/d1ac9b2be9c457f8f124148de26debc4/720p?translations=false&only_episode=true&only_season=true&episode=6",
     "date": 1794633297,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 7,
@@ -1945,7 +2329,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123540/d1ac9b2be9c457f8f124148de26debc4/720p?translations=false&only_episode=true&only_season=true&episode=7",
     "date": 1795237679,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 8,
@@ -1953,7 +2337,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123540/d1ac9b2be9c457f8f124148de26debc4/720p?translations=false&only_episode=true&only_season=true&episode=8",
     "date": 1795867326,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 9,
@@ -1969,7 +2353,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123540/d1ac9b2be9c457f8f124148de26debc4/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1797773557,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 11,
@@ -1977,7 +2361,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123540/d1ac9b2be9c457f8f124148de26debc4/720p?translations=false&only_episode=true&only_season=true&episode=11",
     "date": 1798262410,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 1,
@@ -2073,7 +2457,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/1?default_audio=48&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881241,
-    "durationSec": 0
+    "durationSec": 1422
   },
   {
     "episode": 2,
@@ -2297,6 +2681,174 @@
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=SubVost&anime_id=61014&episode=11&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+SubVost",
     "date": 1798226696,
     "durationSec": 1420
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791789895,
+    "durationSec": 1422
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792469269,
+    "durationSec": 1420
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793022237,
+    "durationSec": 1423
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793627981,
+    "durationSec": 1420
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794294058,
+    "durationSec": 1420
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1794899863,
+    "durationSec": 1423
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795633539,
+    "durationSec": 1420
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796109458,
+    "durationSec": 1420
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796798159,
+    "durationSec": 1420
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1798011791,
+    "durationSec": 1420
+  },
+  {
+    "episode": 11,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=11",
+    "date": 1798528020,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/1?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/2?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/3?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/4?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/5?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/6?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/7?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/8?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/9?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка New Horizons Studio",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/10?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798011916,
+    "durationSec": 0
   },
   {
     "episode": 1,
@@ -2740,6 +3292,94 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1791977604,
+    "durationSec": 1425
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792605760,
+    "durationSec": 1420
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793198507,
+    "durationSec": 1423
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1793825607,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794330751,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1795030476,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1795550106,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1796214016,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1796835743,
+    "durationSec": 1420
+  },
+  {
+    "episode": 10,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=10",
+    "date": 1798040971,
+    "durationSec": 0
+  },
+  {
+    "episode": 11,
+    "dub": "Озвучка Youkai Studio",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=11",
+    "date": 1798616582,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка AniHope",
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123877/7d1038b6bf8c9e7653493fa2f349b602/720p?translations=false&only_episode=true&only_season=true&episode=1",
@@ -2904,534 +3544,6 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/10?default_audio=156080&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797981551,
-    "durationSec": 1420
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/1?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 1422
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/2?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 1420
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/3?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 1423
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/4?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 1420
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/5?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 1420
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/6?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 1423
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/7?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 1420
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/8?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 1420
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/9?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 1420
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/10?default_audio=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797940928,
-    "durationSec": 1420
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=1&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1791989090,
-    "durationSec": 1423,
-    "translationId": 340,
-    "endingTime": 1379,
-    "endingLength": 24
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=2&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1792574955,
-    "durationSec": 1421,
-    "translationId": 340,
-    "openingTime": 71,
-    "openingLength": 89,
-    "endingTime": 1342,
-    "endingLength": 44
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=3&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1793722457,
-    "durationSec": 1424,
-    "translationId": 340
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=4&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1793722457,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=5&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1794405560,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=6&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1794998852,
-    "durationSec": 1424,
-    "translationId": 340
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=7&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1795541360,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=8&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1796290399,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=9&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1796822376,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Alloha",
-    "iframeUrl": "https://alloha.yani.tv/?token_movie=70b23d993b196465f4942cd127e7b7&translation=340&season=1&episode=10&token=8b5512267a2a52e9de06d67d342e0c&hidden=translation,season,episode",
-    "date": 1797953200,
-    "durationSec": 1421,
-    "translationId": 340
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791907771,
-    "durationSec": 1423
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792530850,
-    "durationSec": 1421,
-    "openingTime": 74,
-    "openingLength": 89,
-    "endingTime": 1401,
-    "endingLength": 19
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793121332,
-    "durationSec": 1424,
-    "openingTime": 107,
-    "openingLength": 89,
-    "endingTime": 1357,
-    "endingLength": 54
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793721777,
-    "durationSec": 1421,
-    "openingTime": 29,
-    "openingLength": 89,
-    "endingTime": 1343,
-    "endingLength": 39
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794331669,
-    "durationSec": 1421,
-    "openingTime": 128,
-    "openingLength": 89,
-    "endingTime": 1350,
-    "endingLength": 59
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794931318,
-    "durationSec": 1424,
-    "openingTime": 79,
-    "openingLength": 89,
-    "endingTime": 1321,
-    "endingLength": 89
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795535427,
-    "durationSec": 1421,
-    "openingTime": 37,
-    "openingLength": 89,
-    "endingTime": 1401,
-    "endingLength": 19
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1796173674,
-    "durationSec": 1421,
-    "openingTime": 0,
-    "openingLength": 89,
-    "endingTime": 1406,
-    "endingLength": 14
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=9",
-    "date": 1796737635,
-    "durationSec": 1421,
-    "openingTime": 156,
-    "openingLength": 89,
-    "endingTime": 1319,
-    "endingLength": 89
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123729/ea905ce46a48ce744f9f91e2ca9d1796/720p?translations=false&only_episode=true&only_season=true&episode=10",
-    "date": 1797941410,
-    "durationSec": 1421
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1793621175,
-    "durationSec": 1423
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1793621175,
-    "durationSec": 1421
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1793621175,
-    "durationSec": 1424
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1793978563,
-    "durationSec": 1421
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1794405179,
-    "durationSec": 1421
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1795097182,
-    "durationSec": 1424
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1795701330,
-    "durationSec": 1421
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1797085907,
-    "durationSec": 1421
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1797086897,
-    "durationSec": 1421
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка AniLibria",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=AniLiberty&anime_id=61014&episode=10&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniLibria",
-    "date": 1798011705,
-    "durationSec": 1421
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/1?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/2?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/3?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/4?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/5?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/6?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/7?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/8?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/9?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/10?default_audio=199166&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1798011916,
-    "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791789895,
-    "durationSec": 1422
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792469269,
-    "durationSec": 1420
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793022237,
-    "durationSec": 1423
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793627981,
-    "durationSec": 1420
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794294058,
-    "durationSec": 1420
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1794899863,
-    "durationSec": 1423
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795633539,
-    "durationSec": 1420
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1796109458,
-    "durationSec": 1420
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=9",
-    "date": 1796798159,
-    "durationSec": 1420
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка New Horizons Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123668/0b4c8ca2b363aa27105898700af0c479/720p?translations=false&only_episode=true&only_season=true&episode=10",
-    "date": 1798011791,
     "durationSec": 1420
   },
   {
@@ -3770,7 +3882,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/1?default_audio=421240&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881241,
-    "durationSec": 0
+    "durationSec": 1422
   },
   {
     "episode": 2,
@@ -4082,7 +4194,7 @@
     "player": "Плеер Kodik",
     "iframeUrl": "https://kodikplayer.com/season/123746/1b5f4294b6ccac4a8e4c4c42ce306317/720p?translations=false&only_episode=true&only_season=true&episode=10",
     "date": 1798306650,
-    "durationSec": 0
+    "durationSec": 1426
   },
   {
     "episode": 1,
@@ -4338,7 +4450,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/3?default_audio=original&default_subs=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881241,
-    "durationSec": 0
+    "durationSec": 1423
   },
   {
     "episode": 4,
@@ -4346,7 +4458,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/4?default_audio=original&default_subs=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881241,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 5,
@@ -4354,7 +4466,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/5?default_audio=original&default_subs=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881241,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 6,
@@ -4362,7 +4474,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/6?default_audio=original&default_subs=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881241,
-    "durationSec": 0
+    "durationSec": 1423
   },
   {
     "episode": 7,
@@ -4370,7 +4482,7 @@
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/7?default_audio=original&default_subs=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797881241,
-    "durationSec": 0
+    "durationSec": 1420
   },
   {
     "episode": 8,
@@ -4395,86 +4507,6 @@
     "iframeUrl": "https://yummyplayer.me/player/18411/10?default_audio=original&default_subs=84&hide=audioSelector%2CepisodeSelector&parent_origin=*",
     "date": 1797940928,
     "durationSec": 1420
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1791977604,
-    "durationSec": 1425
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792605760,
-    "durationSec": 1420
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793198507,
-    "durationSec": 1423
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1793825607,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794330751,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1795030476,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1795550106,
-    "durationSec": 0
-  },
-  {
-    "episode": 8,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=8",
-    "date": 1796214016,
-    "durationSec": 0
-  },
-  {
-    "episode": 9,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=9",
-    "date": 1796835743,
-    "durationSec": 1420
-  },
-  {
-    "episode": 10,
-    "dub": "Озвучка Youkai Studio",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/123768/e9a9ef68319f933c044b08b97ce920d5/720p?translations=false&only_episode=true&only_season=true&episode=10",
-    "date": 1798040971,
-    "durationSec": 0
   },
   {
     "episode": 1,
@@ -4718,6 +4750,214 @@
   },
   {
     "episode": 1,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/1?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/2?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/3?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/4?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/5?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/6?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/7?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1797881241,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/8?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798520211,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Yummy",
+    "iframeUrl": "https://yummyplayer.me/player/18411/9?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
+    "date": 1798520211,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=1",
+    "date": 1792696704,
+    "durationSec": 1421
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=2",
+    "date": 1792696704,
+    "durationSec": 0
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=3",
+    "date": 1793451862,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=4",
+    "date": 1794090442,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=5",
+    "date": 1794655307,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=6",
+    "date": 1795813239,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=7",
+    "date": 1796847325,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=8",
+    "date": 1798483759,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер Kodik",
+    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=9",
+    "date": 1798483759,
+    "durationSec": 0
+  },
+  {
+    "episode": 2,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
+    "date": 1797099843,
+    "durationSec": 0
+  },
+  {
+    "episode": 3,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
+    "date": 1797099843,
+    "durationSec": 0
+  },
+  {
+    "episode": 4,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
+    "date": 1797099843,
+    "durationSec": 0
+  },
+  {
+    "episode": 5,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
+    "date": 1797099843,
+    "durationSec": 0
+  },
+  {
+    "episode": 6,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
+    "date": 1797100839,
+    "durationSec": 0
+  },
+  {
+    "episode": 7,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
+    "date": 1797099843,
+    "durationSec": 0
+  },
+  {
+    "episode": 8,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=8&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
+    "date": 1798477091,
+    "durationSec": 0
+  },
+  {
+    "episode": 9,
+    "dub": "Озвучка Оканэ",
+    "player": "Плеер CVH",
+    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=9&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
+    "date": 1798477091,
+    "durationSec": 0
+  },
+  {
+    "episode": 1,
     "dub": "Озвучка DreamyVoice",
     "player": "Плеер Yummy",
     "iframeUrl": "https://yummyplayer.me/player/18411/1?default_audio=162873&hide=audioSelector%2CepisodeSelector&parent_origin=*",
@@ -4882,166 +5122,6 @@
     "player": "Плеер CVH",
     "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=DreamyVoice&anime_id=61014&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+DreamyVoice",
     "date": 1798146541,
-    "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/1?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/2?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/3?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/4?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/5?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/6?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Yummy",
-    "iframeUrl": "https://yummyplayer.me/player/18411/7?default_audio=662&hide=audioSelector%2CepisodeSelector&parent_origin=*",
-    "date": 1797881241,
-    "durationSec": 0
-  },
-  {
-    "episode": 1,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=1",
-    "date": 1792696704,
-    "durationSec": 1421
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=2",
-    "date": 1792696704,
-    "durationSec": 0
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=3",
-    "date": 1793451862,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=4",
-    "date": 1794090442,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=5",
-    "date": 1794655307,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=6",
-    "date": 1795813239,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер Kodik",
-    "iframeUrl": "https://kodikplayer.com/season/124001/8f22b00dd94627258933234bec0c97b2/720p?translations=false&only_episode=true&only_season=true&episode=7",
-    "date": 1796847325,
-    "durationSec": 0
-  },
-  {
-    "episode": 2,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=2&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
-    "date": 1797099843,
-    "durationSec": 0
-  },
-  {
-    "episode": 3,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=3&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
-    "date": 1797099843,
-    "durationSec": 0
-  },
-  {
-    "episode": 4,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=4&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
-    "date": 1797099843,
-    "durationSec": 0
-  },
-  {
-    "episode": 5,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=5&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
-    "date": 1797099843,
-    "durationSec": 0
-  },
-  {
-    "episode": 6,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=6&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
-    "date": 1797100839,
-    "durationSec": 0
-  },
-  {
-    "episode": 7,
-    "dub": "Озвучка Оканэ",
-    "player": "Плеер CVH",
-    "iframeUrl": "https://ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D&anime_id=61014&episode=7&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+%D0%9E%D0%BA%D0%B0%D0%BD%D1%8D",
-    "date": 1797099843,
     "durationSec": 0
   }
 ]
